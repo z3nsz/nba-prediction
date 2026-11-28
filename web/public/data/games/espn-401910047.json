@@ -1,8 +1,8 @@
 {
  "id": "espn-401910047",
- "computed_et": "2026-11-28T16:41",
- "final": false,
- "report": "2026-11-28_04_30PM",
+ "computed_et": "2026-11-28T17:01",
+ "final": true,
+ "report": "2026-11-28_05_00PM",
  "cutoff_et": "2026-11-28T17:00",
  "elo_home_win_prob": 0.809,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 2.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 2.9979,
+  "exp_missing_minutes_diff": 4.6209,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": 1.0913,
+  "exp_missing_value_diff": 1.1426,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -50,18 +50,18 @@
     "exp_missing_minutes": 6.0
    },
    {
-    "player": "Allen, Grayson",
-    "status": "Probable",
-    "avg_minutes": 27.2,
-    "p_play": 0.886,
-    "exp_missing_minutes": 3.1
-   },
-   {
     "player": "Kalkbrenner, Ryan",
     "status": "Available",
     "avg_minutes": 17.6,
     "p_play": 0.836,
     "exp_missing_minutes": 2.9
+   },
+   {
+    "player": "Allen, Grayson",
+    "status": "Available",
+    "avg_minutes": 27.2,
+    "p_play": 0.946,
+    "exp_missing_minutes": 1.5
    },
    {
     "player": "Boswell, Kylan",
