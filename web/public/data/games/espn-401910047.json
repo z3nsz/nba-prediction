@@ -1,8 +1,8 @@
 {
  "id": "espn-401910047",
- "computed_et": "2026-11-28T09:05",
+ "computed_et": "2026-11-28T16:41",
  "final": false,
- "report": "2026-11-28_09_00AM",
+ "report": "2026-11-28_04_30PM",
  "cutoff_et": "2026-11-28T17:00",
  "elo_home_win_prob": 0.809,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 2.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": 2.9979,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 1.0913,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -36,13 +36,6 @@
     "exp_missing_minutes": 29.6
    },
    {
-    "player": "Allen, Grayson",
-    "status": "Questionable",
-    "avg_minutes": 27.2,
-    "p_play": 0.459,
-    "exp_missing_minutes": 14.7
-   },
-   {
     "player": "Hall, PJ",
     "status": "Out",
     "avg_minutes": 6.0,
@@ -57,11 +50,18 @@
     "exp_missing_minutes": 6.0
    },
    {
-    "player": "Kalkbrenner, Ryan",
+    "player": "Allen, Grayson",
     "status": "Probable",
+    "avg_minutes": 27.2,
+    "p_play": 0.886,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Kalkbrenner, Ryan",
+    "status": "Available",
     "avg_minutes": 17.6,
-    "p_play": 0.905,
-    "exp_missing_minutes": 1.7
+    "p_play": 0.836,
+    "exp_missing_minutes": 2.9
    },
    {
     "player": "Boswell, Kylan",
@@ -87,7 +87,43 @@
   "point_diff_last10": -11.2,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Traore, Nolan",
+    "status": "Out",
+    "avg_minutes": 22.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 22.3
+   },
+   {
+    "player": "Wagner, Moritz",
+    "status": "Out",
+    "avg_minutes": 17.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.1
+   },
+   {
+    "player": "Powell, Drake",
+    "status": "Out",
+    "avg_minutes": 7.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.2
+   },
+   {
+    "player": "Jefferson, Joshua",
+    "status": "Out",
+    "avg_minutes": 4.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.0
+   },
+   {
+    "player": "Bilodeau, Tyler",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
  }
 }
