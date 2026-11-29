@@ -1,8 +1,8 @@
 {
  "id": "espn-401910057",
- "computed_et": "2026-11-29T06:48",
+ "computed_et": "2026-11-29T16:40",
  "final": false,
- "report": "2026-11-28_11_45PM",
+ "report": "2026-11-29_04_30PM",
  "cutoff_et": "2026-11-29T17:00",
  "elo_home_win_prob": 0.507,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -76.6814,
+  "exp_missing_minutes_diff": -50.6839,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -9.0982,
+  "exp_missing_value_diff": -9.8034,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -44,24 +44,24 @@
    },
    {
     "player": "Walter, Ja'Kobe",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 31.3,
-    "p_play": 0.426,
-    "exp_missing_minutes": 18.0
+    "p_play": 0.753,
+    "exp_missing_minutes": 7.7
    },
    {
     "player": "Murray-Boyles, Collin",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 23.7,
-    "p_play": 0.508,
-    "exp_missing_minutes": 11.7
+    "p_play": 0.86,
+    "exp_missing_minutes": 3.3
    },
    {
     "player": "Quickley, Immanuel",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 32.4,
-    "p_play": 0.683,
-    "exp_missing_minutes": 10.3
+    "p_play": 0.912,
+    "exp_missing_minutes": 2.8
    },
    {
     "player": "Bittle, Nate",

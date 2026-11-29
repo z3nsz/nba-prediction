@@ -1,8 +1,8 @@
 {
  "id": "espn-401910051",
- "computed_et": "2026-11-29T06:48",
- "final": false,
- "report": "2026-11-28_11_45PM",
+ "computed_et": "2026-11-29T16:40",
+ "final": true,
+ "report": "2026-11-29_03_00PM",
  "cutoff_et": "2026-11-29T15:00",
  "elo_home_win_prob": 0.505,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -109.1862,
+  "exp_missing_minutes_diff": -109.4596,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -4.1988,
+  "exp_missing_value_diff": -4.22,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -44,10 +44,10 @@
    },
    {
     "player": "Edey, Zach",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 19.7,
-    "p_play": 0.014,
-    "exp_missing_minutes": 19.4
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.7
    },
    {
     "player": "Pippen Jr., Scotty",
