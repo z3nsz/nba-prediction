@@ -1,0 +1,129 @@
+{
+ "id": "espn-401910060",
+ "computed_et": "2026-11-29T06:48",
+ "final": false,
+ "report": "2026-11-28_11_45PM",
+ "cutoff_et": "2026-11-29T20:00",
+ "elo_home_win_prob": 0.247,
+ "inputs": {
+  "elo_diff": -294.0634,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -20.6,
+  "win_pct_last10_diff": -0.6,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 2.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 66.2482,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 9.2977,
+  "exp_stars_missing_diff": 0.9999
+ },
+ "home": {
+  "team": "SAC",
+  "elo": 1305.5,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -12.0,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Mogbo, Jonathan",
+    "status": "Out",
+    "avg_minutes": 14.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.2
+   },
+   {
+    "player": "LaVine, Zach",
+    "status": "Questionable",
+    "avg_minutes": 32.5,
+    "p_play": 0.778,
+    "exp_missing_minutes": 7.2
+   },
+   {
+    "player": "Pedulla, Sean",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Raynaud, Maxime",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Simmons, Ben",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MIN",
+  "elo": 1599.6,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 8.6,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Edwards, Anthony",
+    "status": "Out",
+    "avg_minutes": 33.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.7
+   },
+   {
+    "player": "Ball, LaMelo",
+    "status": "Out",
+    "avg_minutes": 28.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.5
+   },
+   {
+    "player": "Clark, Jaylen",
+    "status": "Out",
+    "avg_minutes": 13.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.6
+   },
+   {
+    "player": "Gobert, Rudy",
+    "status": "Questionable",
+    "avg_minutes": 29.7,
+    "p_play": 0.739,
+    "exp_missing_minutes": 7.8
+   },
+   {
+    "player": "Beringer, Joan",
+    "status": "Available",
+    "avg_minutes": 16.8,
+    "p_play": 0.877,
+    "exp_missing_minutes": 2.1
+   },
+   {
+    "player": "Zikarsky, Rocco",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "DiVincenzo, Donte",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
