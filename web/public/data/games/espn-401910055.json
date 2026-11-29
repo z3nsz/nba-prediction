@@ -1,8 +1,8 @@
 {
  "id": "espn-401910055",
- "computed_et": "2026-11-29T16:40",
- "final": false,
- "report": "2026-11-29_04_30PM",
+ "computed_et": "2026-11-29T17:01",
+ "final": true,
+ "report": "2026-11-29_05_00PM",
  "cutoff_et": "2026-11-29T17:00",
  "elo_home_win_prob": 0.826,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": -37.8528,
+  "exp_missing_minutes_diff": -52.8395,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -7.0929,
+  "exp_missing_value_diff": -6.9247,
   "exp_stars_missing_diff": -0.0
  },
  "home": {
@@ -91,10 +91,10 @@
    },
    {
     "player": "Black, Anthony",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 32.9,
-    "p_play": 0.365,
-    "exp_missing_minutes": 20.9
+    "p_play": 0.821,
+    "exp_missing_minutes": 5.9
    },
    {
     "player": "Castleton, Colin",
@@ -102,20 +102,6 @@
     "avg_minutes": 3.5,
     "p_play": 0.0,
     "exp_missing_minutes": 3.5
-   },
-   {
-    "player": "Isaac, Jonathan",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
-    "player": "Nelson, Izaiyah",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
    },
    {
     "player": "Penda, Noah",
@@ -129,6 +115,20 @@
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.007,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    }
   ]
