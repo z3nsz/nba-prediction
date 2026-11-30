@@ -1,0 +1,43 @@
+{
+ "id": "espn-401910067",
+ "computed_et": "2026-11-30T09:20",
+ "final": false,
+ "report": "2026-11-30_09_15AM",
+ "cutoff_et": "2026-11-30T21:00",
+ "elo_home_win_prob": 0.566,
+ "inputs": {
+  "elo_diff": -54.166,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -2.3,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "SAC",
+  "elo": 1299.0,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -12.3,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ },
+ "away": {
+  "team": "NOP",
+  "elo": 1353.2,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -10.0,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ }
+}
