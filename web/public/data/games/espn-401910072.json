@@ -1,0 +1,94 @@
+{
+ "id": "espn-401910072",
+ "computed_et": "2026-12-01T18:42",
+ "final": false,
+ "report": "2026-12-01_06_30PM",
+ "cutoff_et": "2026-12-01T19:30",
+ "elo_home_win_prob": 0.815,
+ "inputs": {
+  "elo_diff": 157.027,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 11.1,
+  "win_pct_last10_diff": 0.5,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": -1.0,
+  "exp_missing_minutes_diff": 33.5262,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 9.8205,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "HOU",
+  "elo": 1651.4,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 9.7,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "VanVleet, Fred",
+    "status": "Out",
+    "avg_minutes": 30.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.1
+   },
+   {
+    "player": "Crawford, Isaiah",
+    "status": "Out",
+    "avg_minutes": 5.4,
+    "p_play": 0.012,
+    "exp_missing_minutes": 5.3
+   },
+   {
+    "player": "Copeland, Quadir",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Phillips, Julian",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.017,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "TOR",
+  "elo": 1494.4,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -1.4,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barrett, RJ",
+    "status": "Out",
+    "avg_minutes": 34.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.1
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Graves, Allen",
+    "status": "Questionable",
+    "avg_minutes": 18.1,
+    "p_play": 0.511,
+    "exp_missing_minutes": 8.8
+   }
+  ]
+ }
+}
