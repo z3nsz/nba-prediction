@@ -1,8 +1,8 @@
 {
  "id": "espn-401910067",
- "computed_et": "2026-11-30T09:20",
- "final": false,
- "report": "2026-11-30_09_15AM",
+ "computed_et": "2026-11-30T23:59",
+ "final": true,
+ "report": "2026-11-30_09_00PM",
  "cutoff_et": "2026-11-30T21:00",
  "elo_home_win_prob": 0.566,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": 78.9269,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -2.9285,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -26,8 +26,44 @@
   "point_diff_last10": -12.3,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "LaVine, Zach",
+    "status": "Out",
+    "avg_minutes": 32.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.5
+   },
+   {
+    "player": "Mogbo, Jonathan",
+    "status": "Out",
+    "avg_minutes": 14.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.2
+   },
+   {
+    "player": "Pedulla, Sean",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Raynaud, Maxime",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Simmons, Ben",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
  },
  "away": {
   "team": "NOP",
@@ -37,7 +73,64 @@
   "point_diff_last10": -10.0,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Murphy III, Trey",
+    "status": "Out",
+    "avg_minutes": 32.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.9
+   },
+   {
+    "player": "Murray, Dejounte",
+    "status": "Out",
+    "avg_minutes": 31.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.4
+   },
+   {
+    "player": "Jones, Herbert",
+    "status": "Out",
+    "avg_minutes": 25.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.5
+   },
+   {
+    "player": "Missi, Yves",
+    "status": "Out",
+    "avg_minutes": 22.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 22.4
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   },
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Available",
+    "avg_minutes": 14.1,
+    "p_play": 0.821,
+    "exp_missing_minutes": 2.5
+   },
+   {
+    "player": "Mathurin, Bennedict",
+    "status": "Available",
+    "avg_minutes": 15.2,
+    "p_play": 0.919,
+    "exp_missing_minutes": 1.2
+   }
+  ]
  }
 }

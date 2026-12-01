@@ -1,8 +1,8 @@
 {
  "id": "espn-401910065",
- "computed_et": "2026-11-30T09:20",
- "final": false,
- "report": "2026-11-30_09_15AM",
+ "computed_et": "2026-11-30T23:59",
+ "final": true,
+ "report": "2026-11-30_07_00PM",
  "cutoff_et": "2026-11-30T19:00",
  "elo_home_win_prob": 0.418,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.8,
   "rest_days_diff": 2.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": 5.6817,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 4.1656,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -43,18 +43,18 @@
     "exp_missing_minutes": 11.7
    },
    {
-    "player": "Gafford, Daniel",
-    "status": "Questionable",
-    "avg_minutes": 22.4,
-    "p_play": 0.658,
-    "exp_missing_minutes": 7.7
-   },
-   {
     "player": "Lawal, Tobi",
     "status": "Out",
     "avg_minutes": 4.6,
     "p_play": 0.0,
     "exp_missing_minutes": 4.6
+   },
+   {
+    "player": "Gafford, Daniel",
+    "status": "Probable",
+    "avg_minutes": 22.4,
+    "p_play": 0.921,
+    "exp_missing_minutes": 1.8
    },
    {
     "player": "Biberovic, Tarik",
@@ -80,7 +80,36 @@
   "point_diff_last10": 4.1,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "George, Paul",
+    "status": "Out",
+    "avg_minutes": 30.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.0
+   },
+   {
+    "player": "Carter, Devin",
+    "status": "Out",
+    "avg_minutes": 8.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Robinson, Mitchell",
+    "status": "Questionable",
+    "avg_minutes": 17.5,
+    "p_play": 0.687,
+    "exp_missing_minutes": 5.5
+   },
+   {
+    "player": "Mitchell, Dillon",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   }
+  ]
  }
 }
