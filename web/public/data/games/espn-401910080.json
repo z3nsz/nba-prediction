@@ -1,8 +1,8 @@
 {
  "id": "espn-401910080",
- "computed_et": "2026-12-02T16:24",
+ "computed_et": "2026-12-02T18:01",
  "final": false,
- "report": "2026-12-02_04_15PM",
+ "report": "2026-12-02_06_00PM",
  "cutoff_et": "2026-12-02T19:00",
  "elo_home_win_prob": 0.302,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": -27.1601,
+  "exp_missing_minutes_diff": -33.7117,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.8126,
+  "exp_missing_value_diff": 1.4003,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -77,10 +77,10 @@
    },
    {
     "player": "Hart, Josh",
-    "status": "Questionable",
+    "status": "Probable",
     "avg_minutes": 31.1,
-    "p_play": 0.775,
-    "exp_missing_minutes": 7.0
+    "p_play": 0.986,
+    "exp_missing_minutes": 0.4
    }
   ]
  }

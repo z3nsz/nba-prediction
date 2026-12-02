@@ -1,8 +1,8 @@
 {
  "id": "espn-401910077",
- "computed_et": "2026-12-02T16:24",
- "final": false,
- "report": "2026-12-02_04_15PM",
+ "computed_et": "2026-12-02T18:01",
+ "final": true,
+ "report": "2026-12-02_06_00PM",
  "cutoff_et": "2026-12-02T18:00",
  "elo_home_win_prob": 0.644,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": -1.0,
-  "exp_missing_minutes_diff": -81.2639,
+  "exp_missing_minutes_diff": -81.6159,
   "starters_out_diff": -3.0,
-  "exp_missing_value_diff": -15.1034,
+  "exp_missing_value_diff": -15.149,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -37,10 +37,10 @@
    },
    {
     "player": "James, LeBron",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 32.6,
-    "p_play": 0.011,
-    "exp_missing_minutes": 32.2
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.6
    },
    {
     "player": "Embiid, Joel",
