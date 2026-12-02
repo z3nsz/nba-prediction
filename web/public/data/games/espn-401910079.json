@@ -1,8 +1,8 @@
 {
  "id": "espn-401910079",
- "computed_et": "2026-12-02T18:01",
+ "computed_et": "2026-12-02T18:31",
  "final": false,
- "report": "2026-12-02_06_00PM",
+ "report": "2026-12-02_06_30PM",
  "cutoff_et": "2026-12-02T19:00",
  "elo_home_win_prob": 0.594,
  "inputs": {
@@ -97,13 +97,6 @@
     "exp_missing_minutes": 3.5
    },
    {
-    "player": "Isaac, Jonathan",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
     "player": "Nelson, Izaiyah",
     "status": "Out",
     "avg_minutes": 0.0,
@@ -112,6 +105,13 @@
    },
    {
     "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Isaac, Jonathan",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
