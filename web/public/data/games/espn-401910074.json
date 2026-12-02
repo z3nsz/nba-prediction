@@ -1,8 +1,8 @@
 {
  "id": "espn-401910074",
- "computed_et": "2026-12-01T21:01",
- "final": false,
- "report": "2026-12-01_09_00PM",
+ "computed_et": "2026-12-01T22:01",
+ "final": true,
+ "report": "2026-12-01_10_00PM",
  "cutoff_et": "2026-12-01T22:00",
  "elo_home_win_prob": 0.642,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 0.9426,
+  "exp_missing_minutes_diff": 2.5449,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 3.8442,
-  "exp_stars_missing_diff": 0.663
+  "exp_missing_value_diff": 5.687,
+  "exp_stars_missing_diff": 0.8688
  },
  "home": {
   "team": "POR",
@@ -43,6 +43,13 @@
     "exp_missing_minutes": 16.5
    },
    {
+    "player": "Youngblood, Chris",
+    "status": "Out",
+    "avg_minutes": 13.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.5
+   },
+   {
     "player": "Krejci, Vit",
     "status": "Out",
     "avg_minutes": 11.3,
@@ -51,17 +58,10 @@
    },
    {
     "player": "Avdija, Deni",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 31.7,
-    "p_play": 0.663,
-    "exp_missing_minutes": 10.7
-   },
-   {
-    "player": "Youngblood, Chris",
-    "status": "Questionable",
-    "avg_minutes": 13.5,
-    "p_play": 0.365,
-    "exp_missing_minutes": 8.6
+    "p_play": 0.869,
+    "exp_missing_minutes": 4.2
    },
    {
     "player": "Sharpe, Shaedon",
