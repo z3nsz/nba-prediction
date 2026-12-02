@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910077",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T18:00",
+ "elo_home_win_prob": 0.644,
+ "inputs": {
+  "elo_diff": 2.9016,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 3.2,
+  "win_pct_last10_diff": 0.2,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": -1.0,
+  "exp_missing_minutes_diff": -81.2639,
+  "starters_out_diff": -3.0,
+  "exp_missing_value_diff": -15.1034,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "PHI",
+  "elo": 1562.9,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 2.0,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Brown, Jaylen",
+    "status": "Out",
+    "avg_minutes": 33.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.2
+   },
+   {
+    "player": "James, LeBron",
+    "status": "Doubtful",
+    "avg_minutes": 32.6,
+    "p_play": 0.011,
+    "exp_missing_minutes": 32.2
+   },
+   {
+    "player": "Embiid, Joel",
+    "status": "Out",
+    "avg_minutes": 31.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.9
+   },
+   {
+    "player": "Wade, Dean",
+    "status": "Out",
+    "avg_minutes": 26.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.7
+   },
+   {
+    "player": "Barlow, Dominick",
+    "status": "Out",
+    "avg_minutes": 18.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.2
+   },
+   {
+    "player": "Hukporti, Ariel",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "DEN",
+  "elo": 1560.0,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -1.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Braun, Christian",
+    "status": "Questionable",
+    "avg_minutes": 33.3,
+    "p_play": 0.427,
+    "exp_missing_minutes": 19.1
+   },
+   {
+    "player": "Jones, Spencer",
+    "status": "Out",
+    "avg_minutes": 17.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.7
+   },
+   {
+    "player": "Hopkins, Bryce",
+    "status": "Out",
+    "avg_minutes": 13.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.4
+   },
+   {
+    "player": "Whitmore, Cam",
+    "status": "Out",
+    "avg_minutes": 8.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Holmes II, DaRon",
+    "status": "Out",
+    "avg_minutes": 2.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.8
+   }
+  ]
+ }
+}

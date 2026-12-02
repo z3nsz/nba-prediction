@@ -1,0 +1,143 @@
+{
+ "id": "espn-401910076",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T18:00",
+ "elo_home_win_prob": 0.813,
+ "inputs": {
+  "elo_diff": 155.0396,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -3.7,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 1.0,
+  "exp_missing_minutes_diff": -3.7734,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -9.3779,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "DET",
+  "elo": 1655.6,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.5,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Cunningham, Cade",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Duren, Jalen",
+    "status": "Out",
+    "avg_minutes": 19.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.0
+   },
+   {
+    "player": "Huerter, Kevin",
+    "status": "Questionable",
+    "avg_minutes": 27.1,
+    "p_play": 0.539,
+    "exp_missing_minutes": 12.5
+   },
+   {
+    "player": "Reed, Paul",
+    "status": "Questionable",
+    "avg_minutes": 25.9,
+    "p_play": 0.569,
+    "exp_missing_minutes": 11.2
+   },
+   {
+    "player": "Prince, Taurean",
+    "status": "Out",
+    "avg_minutes": 7.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Okorie, Ebuka",
+    "status": "Out",
+    "avg_minutes": 4.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.2
+   },
+   {
+    "player": "Jones, Isaac",
+    "status": "Questionable",
+    "avg_minutes": 2.7,
+    "p_play": 0.506,
+    "exp_missing_minutes": 1.3
+   },
+   {
+    "player": "Onyenso, Ugonna",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MEM",
+  "elo": 1500.5,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 7.2,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Boozer, Cameron",
+    "status": "Out",
+    "avg_minutes": 30.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.3
+   },
+   {
+    "player": "Grant, Jerami",
+    "status": "Out",
+    "avg_minutes": 21.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 21.9
+   },
+   {
+    "player": "Pippen Jr., Scotty",
+    "status": "Out",
+    "avg_minutes": 16.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.0
+   },
+   {
+    "player": "Jackson, GG",
+    "status": "Out",
+    "avg_minutes": 15.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Lopez, Karim",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Saunders, Richie",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

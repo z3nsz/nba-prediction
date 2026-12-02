@@ -1,0 +1,94 @@
+{
+ "id": "espn-401910078",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T18:30",
+ "elo_home_win_prob": 0.86,
+ "inputs": {
+  "elo_diff": 215.5917,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 9.9,
+  "win_pct_last10_diff": 0.2,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 31.5925,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -2.2817,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "BOS",
+  "elo": 1667.7,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 4.3,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Carter, Devin",
+    "status": "Out",
+    "avg_minutes": 8.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Mitchell, Dillon",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   }
+  ]
+ },
+ "away": {
+  "team": "CHA",
+  "elo": 1452.1,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -5.6,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Schroder, Dennis",
+    "status": "Out",
+    "avg_minutes": 30.0,
+    "p_play": 0.014,
+    "exp_missing_minutes": 29.6
+   },
+   {
+    "player": "Hall, PJ",
+    "status": "Out",
+    "avg_minutes": 6.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Knueppel, Kon",
+    "status": "Out",
+    "avg_minutes": 6.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Ajayi, Michael",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Boswell, Kylan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910081",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T19:00",
+ "elo_home_win_prob": 0.295,
+ "inputs": {
+  "elo_diff": -251.4278,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -9.6,
+  "win_pct_last10_diff": -0.4,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -86.0046,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 4.7246,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "NOP",
+  "elo": 1363.8,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -5.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Murray, Dejounte",
+    "status": "Out",
+    "avg_minutes": 31.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.4
+   },
+   {
+    "player": "Jones, Herbert",
+    "status": "Out",
+    "avg_minutes": 25.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.5
+   },
+   {
+    "player": "Mathurin, Bennedict",
+    "status": "Out",
+    "avg_minutes": 14.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.5
+   },
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Questionable",
+    "avg_minutes": 14.1,
+    "p_play": 0.426,
+    "exp_missing_minutes": 8.1
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   },
+   {
+    "player": "Murphy III, Trey",
+    "status": "Probable",
+    "avg_minutes": 32.9,
+    "p_play": 0.932,
+    "exp_missing_minutes": 2.2
+   },
+   {
+    "player": "Missi, Yves",
+    "status": "Probable",
+    "avg_minutes": 22.4,
+    "p_play": 0.921,
+    "exp_missing_minutes": 1.8
+   }
+  ]
+ },
+ "away": {
+  "team": "LAL",
+  "elo": 1615.3,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "James, Bronny",
+    "status": "Out",
+    "avg_minutes": 2.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.6
+   },
+   {
+    "player": "Thybulle, Matisse",
+    "status": "Available",
+    "avg_minutes": 24.5,
+    "p_play": 0.903,
+    "exp_missing_minutes": 2.4
+   },
+   {
+    "player": "Grimes, Quentin",
+    "status": "Available",
+    "avg_minutes": 28.2,
+    "p_play": 0.918,
+    "exp_missing_minutes": 2.3
+   }
+  ]
+ }
+}

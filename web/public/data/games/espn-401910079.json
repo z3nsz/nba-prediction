@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910079",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T19:00",
+ "elo_home_win_prob": 0.594,
+ "inputs": {
+  "elo_diff": -33.8426,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -8.1,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -14.9105,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 7.818,
+  "exp_stars_missing_diff": 0.9999
+ },
+ "home": {
+  "team": "DAL",
+  "elo": 1480.7,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": -5.0,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Martin, Caleb",
+    "status": "Doubtful",
+    "avg_minutes": 22.0,
+    "p_play": 0.014,
+    "exp_missing_minutes": 21.7
+   },
+   {
+    "player": "Sasser, Marcus",
+    "status": "Out",
+    "avg_minutes": 13.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.8
+   },
+   {
+    "player": "de Larrea, Sergio",
+    "status": "Out",
+    "avg_minutes": 11.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Out",
+    "avg_minutes": 4.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.6
+   },
+   {
+    "player": "Biberovic, Tarik",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "ORL",
+  "elo": 1514.5,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.1,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Banchero, Paolo",
+    "status": "Out",
+    "avg_minutes": 33.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.5
+   },
+   {
+    "player": "Castleton, Colin",
+    "status": "Out",
+    "avg_minutes": 3.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.5
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

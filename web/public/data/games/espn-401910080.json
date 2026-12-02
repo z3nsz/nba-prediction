@@ -1,0 +1,87 @@
+{
+ "id": "espn-401910080",
+ "computed_et": "2026-12-02T16:24",
+ "final": false,
+ "report": "2026-12-02_04_15PM",
+ "cutoff_et": "2026-12-02T19:00",
+ "elo_home_win_prob": 0.302,
+ "inputs": {
+  "elo_diff": -245.1652,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -4.5,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 1.0,
+  "exp_missing_minutes_diff": -27.1601,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.8126,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MIL",
+  "elo": 1338.9,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -3.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Jakucionis, Kasparas",
+    "status": "Out",
+    "avg_minutes": 17.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.6
+   },
+   {
+    "player": "Jaquez Jr., Jaime",
+    "status": "Questionable",
+    "avg_minutes": 27.8,
+    "p_play": 0.506,
+    "exp_missing_minutes": 13.7
+   }
+  ]
+ },
+ "away": {
+  "team": "NYK",
+  "elo": 1584.0,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 0.8,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Drummond, Andre",
+    "status": "Out",
+    "avg_minutes": 13.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.7
+   },
+   {
+    "player": "Clarkson, Jordan",
+    "status": "Out",
+    "avg_minutes": 9.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.6
+   },
+   {
+    "player": "Hart, Josh",
+    "status": "Questionable",
+    "avg_minutes": 31.1,
+    "p_play": 0.775,
+    "exp_missing_minutes": 7.0
+   }
+  ]
+ }
+}
