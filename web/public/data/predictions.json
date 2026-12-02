@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-01T19:01",
+ "updated_et": "2026-12-01T19:31",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -7702,9 +7702,9 @@
    "tip_off_et": "2026-12-01T20:30",
    "home": "HOU",
    "away": "TOR",
-   "p_home": 0.7234,
-   "final": false,
-   "report": "2026-12-01_07_00PM",
+   "p_home": 0.7248,
+   "final": true,
+   "report": "2026-12-01_07_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7715,9 +7715,9 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": -0.0362,
     "back_to_back_diff": -0.1956,
-    "exp_missing_minutes_diff": 0.1257,
+    "exp_missing_minutes_diff": 0.1342,
     "starters_out_diff": 0.0,
-    "exp_missing_value_diff": 0.1908,
+    "exp_missing_value_diff": 0.1896,
     "exp_stars_missing_diff": 0.0
    }
   },
@@ -7729,7 +7729,7 @@
    "away": "LAC",
    "p_home": 0.6885,
    "final": false,
-   "report": "2026-12-01_07_00PM",
+   "report": "2026-12-01_07_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7754,7 +7754,7 @@
    "away": "UTA",
    "p_home": 0.6854,
    "final": false,
-   "report": "2026-12-01_07_00PM",
+   "report": "2026-12-01_07_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7779,7 +7779,7 @@
    "away": "MIN",
    "p_home": 0.5818,
    "final": false,
-   "report": "2026-12-01_07_00PM",
+   "report": "2026-12-01_07_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
