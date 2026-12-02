@@ -2913,34 +2913,37 @@ espn-401910072,2026-12-01,HOU,"Copeland, Quadir",Out,2026-12-01_07_30PM,True
 espn-401910072,2026-12-01,HOU,"Crawford, Isaiah",Out,2026-12-01_07_30PM,True
 espn-401910072,2026-12-01,HOU,"Phillips, Julian",Out,2026-12-01_07_30PM,True
 espn-401910072,2026-12-01,HOU,"VanVleet, Fred",Out,2026-12-01_07_30PM,True
-espn-401910073,2026-12-01,LAC,"Beal, Bradley",Out,2026-12-01_07_30PM,False
-espn-401910073,2026-12-01,LAC,"Christie, Cam",Out,2026-12-01_07_30PM,False
-espn-401910073,2026-12-01,LAC,"Martinelli, Nick",Out,2026-12-01_07_30PM,False
-espn-401910073,2026-12-01,LAC,"Miller, Jordan",Out,2026-12-01_07_30PM,False
-espn-401910073,2026-12-01,LAC,"Niederhauser, Yanic Konan",Out,2026-12-01_07_30PM,False
-espn-401910073,2026-12-01,PHX,"Williams, Mark",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Aidoo, Jonas",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Bufkin, Kobe",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Ingram, Harrison",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Jackson Jr., Jaren",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Markkanen, Lauri",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,UTA,"Mykhailiuk, Svi",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Butler III, Jimmy",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Curry, Stephen",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Melton, De'Anthony",Questionable,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Moody, Moses",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Podziemski, Brandin",Questionable,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Porzingis, Kristaps",Out,2026-12-01_07_30PM,False
-espn-401910075,2026-12-01,GSW,"Santos, Gui",Questionable,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,MIN,"Ball, LaMelo",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,MIN,"Beringer, Joan",Available,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,MIN,"Clark, Jaylen",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,MIN,"DiVincenzo, Donte",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,MIN,"Edwards, Anthony",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Avdija, Deni",Questionable,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Krejci, Vit",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Lillard, Damian",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Sharpe, Shaedon",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Williams III, Robert",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Yang, Hansen",Out,2026-12-01_07_30PM,False
-espn-401910074,2026-12-01,POR,"Youngblood, Chris",Questionable,2026-12-01_07_30PM,False
+espn-401910073,2026-12-01,LAC,"Beal, Bradley",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,LAC,"Christie, Cam",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,LAC,"Martinelli, Nick",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,LAC,"Miller, Jordan",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,LAC,"Niederhauser, Yanic Konan",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,PHX,"Reath, Duop",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,PHX,"Spencer, Pat",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,PHX,"Timme, Drew",Out,2026-12-01_08_00PM,True
+espn-401910073,2026-12-01,PHX,"Williams, Mark",Out,2026-12-01_08_00PM,True
+espn-401910075,2026-12-01,UTA,"Aidoo, Jonas",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,UTA,"Bufkin, Kobe",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,UTA,"Ingram, Harrison",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,UTA,"Jackson Jr., Jaren",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,UTA,"Markkanen, Lauri",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,UTA,"Mykhailiuk, Svi",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Butler III, Jimmy",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Curry, Stephen",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Melton, De'Anthony",Questionable,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Moody, Moses",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Podziemski, Brandin",Questionable,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Porzingis, Kristaps",Out,2026-12-01_08_00PM,False
+espn-401910075,2026-12-01,GSW,"Santos, Gui",Questionable,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,MIN,"Ball, LaMelo",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,MIN,"Beringer, Joan",Available,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,MIN,"Clark, Jaylen",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,MIN,"DiVincenzo, Donte",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,MIN,"Edwards, Anthony",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Avdija, Deni",Questionable,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Krejci, Vit",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Lillard, Damian",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Sharpe, Shaedon",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Williams III, Robert",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Yang, Hansen",Out,2026-12-01_08_00PM,False
+espn-401910074,2026-12-01,POR,"Youngblood, Chris",Questionable,2026-12-01_08_00PM,False
