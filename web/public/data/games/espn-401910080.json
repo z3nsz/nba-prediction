@@ -1,8 +1,8 @@
 {
  "id": "espn-401910080",
- "computed_et": "2026-12-02T18:31",
- "final": false,
- "report": "2026-12-02_06_30PM",
+ "computed_et": "2026-12-02T19:01",
+ "final": true,
+ "report": "2026-12-02_07_00PM",
  "cutoff_et": "2026-12-02T19:00",
  "elo_home_win_prob": 0.302,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": -33.7117,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 1.4003,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_minutes_diff": -1.1129,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 8.0059,
+  "exp_stars_missing_diff": 1.0
  },
  "home": {
   "team": "MIL",
@@ -61,6 +61,13 @@
   "back_to_back": true,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Towns, Karl-Anthony",
+    "status": "Out",
+    "avg_minutes": 32.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.6
+   },
    {
     "player": "Drummond, Andre",
     "status": "Out",

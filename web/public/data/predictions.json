@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-02T18:31",
+ "updated_et": "2026-12-02T19:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -7877,9 +7877,9 @@
    "tip_off_et": "2026-12-02T20:00",
    "home": "DAL",
    "away": "ORL",
-   "p_home": 0.5244,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "p_home": 0.5242,
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7890,9 +7890,9 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": -0.0362,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.071,
+    "exp_missing_minutes_diff": -0.0724,
     "starters_out_diff": 0.0303,
-    "exp_missing_value_diff": 0.148,
+    "exp_missing_value_diff": 0.1485,
     "exp_stars_missing_diff": 0.039
    }
   },
@@ -7902,9 +7902,9 @@
    "tip_off_et": "2026-12-02T20:00",
    "home": "MIL",
    "away": "NYK",
-   "p_home": 0.311,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "p_home": 0.3903,
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7915,10 +7915,10 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": 0.0362,
     "back_to_back_diff": 0.1956,
-    "exp_missing_minutes_diff": -0.1605,
-    "starters_out_diff": 0.0,
-    "exp_missing_value_diff": 0.0265,
-    "exp_stars_missing_diff": 0.0
+    "exp_missing_minutes_diff": -0.0053,
+    "starters_out_diff": 0.0303,
+    "exp_missing_value_diff": 0.1516,
+    "exp_stars_missing_diff": 0.039
    }
   },
   {
@@ -7927,9 +7927,9 @@
    "tip_off_et": "2026-12-02T20:00",
    "home": "NOP",
    "away": "LAL",
-   "p_home": 0.2164,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "p_home": 0.209,
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7940,9 +7940,9 @@
     "win_pct_last5_diff": 0.0032,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.4095,
+    "exp_missing_minutes_diff": -0.4573,
     "starters_out_diff": -0.0303,
-    "exp_missing_value_diff": 0.0894,
+    "exp_missing_value_diff": 0.0928,
     "exp_stars_missing_diff": 0.0
    }
   },
@@ -7953,8 +7953,8 @@
    "home": "OKC",
    "away": "BKN",
    "p_home": 0.7889,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -7978,8 +7978,8 @@
    "home": "ATL",
    "away": "IND",
    "p_home": 0.8164,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -8002,9 +8002,9 @@
    "tip_off_et": "2026-12-02T20:00",
    "home": "SAS",
    "away": "TOR",
-   "p_home": 0.8868,
-   "final": false,
-   "report": "2026-12-02_06_30PM",
+   "p_home": 0.9112,
+   "final": true,
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -8015,10 +8015,10 @@
     "win_pct_last5_diff": -0.0,
     "rest_days_diff": 0.0362,
     "back_to_back_diff": 0.1956,
-    "exp_missing_minutes_diff": 0.4119,
-    "starters_out_diff": 0.0303,
-    "exp_missing_value_diff": 0.2202,
-    "exp_stars_missing_diff": 0.0133
+    "exp_missing_minutes_diff": 0.5514,
+    "starters_out_diff": 0.0606,
+    "exp_missing_value_diff": 0.2942,
+    "exp_stars_missing_diff": 0.039
    }
   },
   {
@@ -8029,7 +8029,7 @@
    "away": "SAC",
    "p_home": 0.78,
    "final": false,
-   "report": "2026-12-02_06_30PM",
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -8054,7 +8054,7 @@
    "away": "MIN",
    "p_home": 0.4288,
    "final": false,
-   "report": "2026-12-02_06_30PM",
+   "report": "2026-12-02_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {

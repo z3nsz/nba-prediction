@@ -1,8 +1,8 @@
 {
  "id": "espn-401910088",
- "computed_et": "2026-12-02T18:31",
- "final": false,
- "report": "2026-12-02_06_30PM",
+ "computed_et": "2026-12-02T19:01",
+ "final": true,
+ "report": "2026-12-02_07_00PM",
  "cutoff_et": "2026-12-02T19:00",
  "elo_home_win_prob": 0.853,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 86.5157,
-  "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 11.6314,
-  "exp_stars_missing_diff": 0.342
+  "exp_missing_minutes_diff": 115.8236,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 15.5421,
+  "exp_stars_missing_diff": 0.9999
  },
  "home": {
   "team": "SAS",
@@ -37,20 +37,20 @@
    },
    {
     "player": "Champagnie, Julian",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 27.6,
-    "p_play": 0.592,
-    "exp_missing_minutes": 11.3
+    "p_play": 0.821,
+    "exp_missing_minutes": 4.9
    },
    {
-    "player": "Harris, Tobias",
+    "player": "Quaintance, Jayden",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
-    "player": "Quaintance, Jayden",
+    "player": "Harris, Tobias",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
@@ -68,6 +68,13 @@
   "back_to_back": true,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
    {
     "player": "Barrett, RJ",
     "status": "Out",
@@ -95,13 +102,6 @@
     "avg_minutes": 23.9,
     "p_play": 0.0,
     "exp_missing_minutes": 23.9
-   },
-   {
-    "player": "Barnes, Scottie",
-    "status": "Questionable",
-    "avg_minutes": 34.9,
-    "p_play": 0.658,
-    "exp_missing_minutes": 11.9
    }
   ]
  }
