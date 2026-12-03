@@ -1,8 +1,8 @@
 {
  "id": "espn-401910084",
- "computed_et": "2026-12-02T20:01",
- "final": false,
- "report": "2026-12-02_08_00PM",
+ "computed_et": "2026-12-02T21:31",
+ "final": true,
+ "report": "2026-12-02_09_30PM",
  "cutoff_et": "2026-12-02T21:30",
  "elo_home_win_prob": 0.383,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.6,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 23.448,
+  "exp_missing_minutes_diff": 32.7444,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 8.3847,
+  "exp_missing_value_diff": 8.2675,
   "exp_stars_missing_diff": 0.9999
  },
  "home": {
@@ -29,18 +29,18 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Hachimura, Rui",
+    "status": "Out",
+    "avg_minutes": 30.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.2
+   },
+   {
     "player": "Ingram, Brandon",
     "status": "Out",
     "avg_minutes": 29.8,
     "p_play": 0.0,
     "exp_missing_minutes": 29.8
-   },
-   {
-    "player": "Hachimura, Rui",
-    "status": "Questionable",
-    "avg_minutes": 30.2,
-    "p_play": 0.414,
-    "exp_missing_minutes": 17.7
    },
    {
     "player": "Niederhauser, Yanic Konan",
@@ -83,6 +83,13 @@
     "exp_missing_minutes": 33.7
    },
    {
+    "player": "Gobert, Rudy",
+    "status": "Out",
+    "avg_minutes": 29.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.5
+   },
+   {
     "player": "Ball, LaMelo",
     "status": "Out",
     "avg_minutes": 28.5,
@@ -95,13 +102,6 @@
     "avg_minutes": 13.6,
     "p_play": 0.0,
     "exp_missing_minutes": 13.6
-   },
-   {
-    "player": "Gobert, Rudy",
-    "status": "Questionable",
-    "avg_minutes": 29.5,
-    "p_play": 0.739,
-    "exp_missing_minutes": 7.7
    },
    {
     "player": "DiVincenzo, Donte",
