@@ -1,8 +1,8 @@
 {
  "id": "espn-401909450",
- "computed_et": "2026-12-04T16:57",
- "final": false,
- "report": "2026-12-04_04_45PM",
+ "computed_et": "2026-12-04T18:01",
+ "final": true,
+ "report": "2026-12-04_06_00PM",
  "cutoff_et": "2026-12-04T18:00",
  "elo_home_win_prob": 0.67,
  "inputs": {
@@ -51,9 +51,9 @@
    },
    {
     "player": "Castro, Rafael",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 0.0,
-    "p_play": 0.426,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
@@ -65,9 +65,9 @@
    },
    {
     "player": "Wilson, Jalen",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 0.0,
-    "p_play": 0.365,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    }
   ]
