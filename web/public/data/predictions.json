@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-04T20:31",
+ "updated_et": "2026-12-04T22:34",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -14,11 +14,11 @@
   ]
  },
  "record": {
-  "games": 322,
-  "correct": 202,
-  "accuracy": 0.6273,
-  "log_loss": 0.6338,
-  "brier": 0.2229
+  "games": 323,
+  "correct": 203,
+  "accuracy": 0.6285,
+  "log_loss": 0.6332,
+  "brier": 0.2226
  },
  "games": [
   {
@@ -8155,8 +8155,8 @@
    "p_home": 0.6406,
    "final": true,
    "report": "2026-12-04_06_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 107,
+   "away_score": 98,
    "contributions": {
     "elo_diff": 0.1122,
     "home_court": 0.2167,
