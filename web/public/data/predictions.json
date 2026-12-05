@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-05T16:51",
+ "updated_et": "2026-12-05T18:31",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -8203,8 +8203,8 @@
    "home": "DET",
    "away": "BOS",
    "p_home": 0.371,
-   "final": false,
-   "report": "2026-12-05_04_45PM",
+   "final": true,
+   "report": "2026-12-05_06_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -8229,7 +8229,7 @@
    "away": "MEM",
    "p_home": 0.6663,
    "final": false,
-   "report": "2026-12-05_04_45PM",
+   "report": "2026-12-05_06_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
