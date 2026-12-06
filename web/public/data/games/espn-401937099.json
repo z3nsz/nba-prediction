@@ -1,8 +1,8 @@
 {
  "id": "espn-401937099",
- "computed_et": "2026-12-06T07:32",
+ "computed_et": "2026-12-06T16:47",
  "final": false,
- "report": "2026-12-05_11_45PM",
+ "report": "2026-12-06_04_45PM",
  "cutoff_et": "2026-12-06T17:00",
  "elo_home_win_prob": 0.882,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 0.378,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 1.7843,
+  "exp_missing_minutes_diff": -9.9089,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 1.8635,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -30,10 +30,10 @@
   "injuries": [
    {
     "player": "Anunoby, OG",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 34.1,
-    "p_play": 0.47,
-    "exp_missing_minutes": 18.1
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.1
    },
    {
     "player": "Clarkson, Jordan",
@@ -63,10 +63,10 @@
    },
    {
     "player": "Ayton, Deandre",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 12.3,
-    "p_play": 0.465,
-    "exp_missing_minutes": 6.6
+    "p_play": 0.0,
+    "exp_missing_minutes": 12.3
    },
    {
     "player": "Okpara, Felix",

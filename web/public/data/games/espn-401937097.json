@@ -1,8 +1,8 @@
 {
  "id": "espn-401937097",
- "computed_et": "2026-12-06T07:32",
- "final": false,
- "report": "2026-12-05_11_45PM",
+ "computed_et": "2026-12-06T16:47",
+ "final": true,
+ "report": "2026-12-06_04_00PM",
  "cutoff_et": "2026-12-06T16:00",
  "elo_home_win_prob": 0.633,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -67.5401,
+  "exp_missing_minutes_diff": -65.1316,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -1.1325,
+  "exp_missing_value_diff": -1.2041,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -105,10 +105,10 @@
    },
    {
     "player": "Jakucionis, Kasparas",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 17.6,
-    "p_play": 0.905,
-    "exp_missing_minutes": 1.7
+    "p_play": 0.768,
+    "exp_missing_minutes": 4.1
    },
    {
     "player": "Jones, Kam",
