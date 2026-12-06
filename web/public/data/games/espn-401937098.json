@@ -1,0 +1,115 @@
+{
+ "id": "espn-401937098",
+ "computed_et": "2026-12-06T07:32",
+ "final": false,
+ "report": "2026-12-05_11_45PM",
+ "cutoff_et": "2026-12-06T17:00",
+ "elo_home_win_prob": 0.627,
+ "inputs": {
+  "elo_diff": -9.444,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -6.0,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -6.8571,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -7.6108,
+  "exp_stars_missing_diff": 0.9999
+ },
+ "home": {
+  "team": "CLE",
+  "elo": 1516.5,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -2.8,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Mobley, Evan",
+    "status": "Out",
+    "avg_minutes": 32.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.1
+   },
+   {
+    "player": "Omier, Norchad",
+    "status": "Out",
+    "avg_minutes": 12.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 12.1
+   },
+   {
+    "player": "Allen, Jarrett",
+    "status": "Questionable",
+    "avg_minutes": 28.1,
+    "p_play": 0.65,
+    "exp_missing_minutes": 9.8
+   },
+   {
+    "player": "Tomlin, Nae'Qwan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "ORL",
+  "elo": 1525.9,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.2,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Banchero, Paolo",
+    "status": "Out",
+    "avg_minutes": 33.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.5
+   },
+   {
+    "player": "Morales, Alex",
+    "status": "Out",
+    "avg_minutes": 10.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.2
+   },
+   {
+    "player": "Castleton, Colin",
+    "status": "Out",
+    "avg_minutes": 3.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.5
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

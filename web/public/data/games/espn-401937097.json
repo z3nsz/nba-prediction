@@ -1,0 +1,129 @@
+{
+ "id": "espn-401937097",
+ "computed_et": "2026-12-06T07:32",
+ "final": false,
+ "report": "2026-12-05_11_45PM",
+ "cutoff_et": "2026-12-06T16:00",
+ "elo_home_win_prob": 0.633,
+ "inputs": {
+  "elo_diff": -4.9671,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 0.9,
+  "win_pct_last10_diff": 0.0,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -67.5401,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -1.1325,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "UTA",
+  "elo": 1351.3,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -0.9,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Markkanen, Lauri",
+    "status": "Out",
+    "avg_minutes": 30.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.9
+   },
+   {
+    "player": "Jackson Jr., Jaren",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Mykhailiuk, Svi",
+    "status": "Out",
+    "avg_minutes": 20.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 20.0
+   },
+   {
+    "player": "Green, Josh",
+    "status": "Out",
+    "avg_minutes": 19.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.8
+   },
+   {
+    "player": "Bufkin, Kobe",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Aidoo, Jonas",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Ingram, Harrison",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.02,
+    "exp_missing_minutes": 1.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MIL",
+  "elo": 1356.2,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -1.8,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Markovic, Bogoljub",
+    "status": "Out",
+    "avg_minutes": 4.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.3
+   },
+   {
+    "player": "Jakucionis, Kasparas",
+    "status": "Probable",
+    "avg_minutes": 17.6,
+    "p_play": 0.905,
+    "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "Jones, Kam",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Ryan, Cormac",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
