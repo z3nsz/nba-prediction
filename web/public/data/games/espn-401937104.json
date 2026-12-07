@@ -1,0 +1,115 @@
+{
+ "id": "espn-401937104",
+ "computed_et": "2026-12-07T09:07",
+ "final": false,
+ "report": "2026-12-07_09_00AM",
+ "cutoff_et": "2026-12-07T18:30",
+ "elo_home_win_prob": 0.69,
+ "inputs": {
+  "elo_diff": 39.1888,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 1.4,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -13.8944,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -9.4216,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "TOR",
+  "elo": 1489.6,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -0.9,
+  "rest_days": 5.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Barrett, RJ",
+    "status": "Questionable",
+    "avg_minutes": 34.1,
+    "p_play": 0.45,
+    "exp_missing_minutes": 18.7
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   }
+  ]
+ },
+ "away": {
+  "team": "CHA",
+  "elo": 1450.4,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -2.3,
+  "rest_days": 5.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Steinbach, Hannes",
+    "status": "Out",
+    "avg_minutes": 11.5,
+    "p_play": 0.001,
+    "exp_missing_minutes": 11.5
+   },
+   {
+    "player": "White, Coby",
+    "status": "Questionable",
+    "avg_minutes": 23.6,
+    "p_play": 0.658,
+    "exp_missing_minutes": 8.1
+   },
+   {
+    "player": "McNeeley, Liam",
+    "status": "Out",
+    "avg_minutes": 8.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Hall, PJ",
+    "status": "Out",
+    "avg_minutes": 6.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Knueppel, Kon",
+    "status": "Out",
+    "avg_minutes": 6.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Ajayi, Michael",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Boswell, Kylan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
