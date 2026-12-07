@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-06T20:01",
+ "updated_et": "2026-12-06T22:19",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -14,11 +14,11 @@
   ]
  },
  "record": {
-  "games": 328,
-  "correct": 206,
-  "accuracy": 0.628,
-  "log_loss": 0.6325,
-  "brier": 0.2223
+  "games": 332,
+  "correct": 208,
+  "accuracy": 0.6265,
+  "log_loss": 0.6349,
+  "brier": 0.2233
  },
  "games": [
   {
@@ -8305,8 +8305,8 @@
    "p_home": 0.5032,
    "final": true,
    "report": "2026-12-06_05_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 105,
+   "away_score": 118,
    "contributions": {
     "elo_diff": -0.0462,
     "home_court": 0.2167,
@@ -8330,8 +8330,8 @@
    "p_home": 0.7987,
    "final": true,
    "report": "2026-12-06_05_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 112,
+   "away_score": 115,
    "contributions": {
     "elo_diff": 1.2193,
     "home_court": 0.2167,
@@ -8355,8 +8355,8 @@
    "p_home": 0.5651,
    "final": true,
    "report": "2026-12-06_06_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 105,
+   "away_score": 104,
    "contributions": {
     "elo_diff": 0.9282,
     "home_court": 0.2167,
@@ -8380,8 +8380,8 @@
    "p_home": 0.3771,
    "final": true,
    "report": "2026-12-06_06_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 113,
+   "away_score": 117,
    "contributions": {
     "elo_diff": -0.2736,
     "home_court": 0.2167,
