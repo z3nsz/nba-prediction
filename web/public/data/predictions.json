@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-06T18:01",
+ "updated_et": "2026-12-06T20:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -14,11 +14,11 @@
   ]
  },
  "record": {
-  "games": 327,
+  "games": 328,
   "correct": 206,
-  "accuracy": 0.63,
-  "log_loss": 0.632,
-  "brier": 0.2221
+  "accuracy": 0.628,
+  "log_loss": 0.6325,
+  "brier": 0.2223
  },
  "games": [
   {
@@ -8280,8 +8280,8 @@
    "p_home": 0.4523,
    "final": true,
    "report": "2026-12-06_04_00PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 136,
+   "away_score": 109,
    "contributions": {
     "elo_diff": -0.0243,
     "home_court": 0.2167,
@@ -8403,8 +8403,8 @@
    "home": "DEN",
    "away": "SAC",
    "p_home": 0.8326,
-   "final": false,
-   "report": "2026-12-06_06_00PM",
+   "final": true,
+   "report": "2026-12-06_08_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
