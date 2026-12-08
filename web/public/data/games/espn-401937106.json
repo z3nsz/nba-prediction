@@ -1,8 +1,8 @@
 {
  "id": "espn-401937106",
- "computed_et": "2026-12-07T09:07",
- "final": false,
- "report": "2026-12-07_09_00AM",
+ "computed_et": "2026-12-07T22:46",
+ "final": true,
+ "report": "2026-12-07_07_00PM",
  "cutoff_et": "2026-12-07T19:00",
  "elo_home_win_prob": 0.488,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -15.4651,
+  "exp_missing_minutes_diff": -45.2139,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 3.9843,
-  "exp_stars_missing_diff": 0.1813
+  "exp_missing_value_diff": 4.0489,
+  "exp_stars_missing_diff": 0.0334
  },
  "home": {
   "team": "NOP",
@@ -28,6 +28,20 @@
   "back_to_back": false,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Matkovic, Karlo",
+    "status": "Out",
+    "avg_minutes": 16.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.0
+   },
+   {
+    "player": "Mathurin, Bennedict",
+    "status": "Out",
+    "avg_minutes": 14.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.5
+   },
    {
     "player": "Pierre Jr., Jaron",
     "status": "Out",
@@ -55,20 +69,6 @@
     "avg_minutes": 4.5,
     "p_play": 0.0,
     "exp_missing_minutes": 4.5
-   },
-   {
-    "player": "Mathurin, Bennedict",
-    "status": "Questionable",
-    "avg_minutes": 14.5,
-    "p_play": 0.785,
-    "exp_missing_minutes": 3.1
-   },
-   {
-    "player": "Matkovic, Karlo",
-    "status": "Probable",
-    "avg_minutes": 16.0,
-    "p_play": 0.905,
-    "exp_missing_minutes": 1.5
    }
   ]
  },
@@ -91,10 +91,17 @@
    },
    {
     "player": "Curry, Stephen",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 26.1,
-    "p_play": 0.819,
-    "exp_missing_minutes": 4.7
+    "p_play": 0.967,
+    "exp_missing_minutes": 0.9
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
    },
    {
     "player": "Moody, Moses",
@@ -105,13 +112,6 @@
    },
    {
     "player": "Porzingis, Kristaps",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
-    "player": "Butler III, Jimmy",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
