@@ -1,0 +1,115 @@
+{
+ "id": "espn-401937080",
+ "computed_et": "2026-12-08T10:24",
+ "final": false,
+ "report": "2026-12-08_10_15AM",
+ "cutoff_et": "2026-12-08T20:30",
+ "elo_home_win_prob": 0.382,
+ "inputs": {
+  "elo_diff": -183.7822,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -2.6,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -92.0227,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -5.6388,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MEM",
+  "elo": 1520.9,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 4.3,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Boozer, Cameron",
+    "status": "Out",
+    "avg_minutes": 30.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.3
+   },
+   {
+    "player": "Jerome, Ty",
+    "status": "Questionable",
+    "avg_minutes": 29.0,
+    "p_play": 0.428,
+    "exp_missing_minutes": 16.6
+   },
+   {
+    "player": "Jackson, GG",
+    "status": "Out",
+    "avg_minutes": 15.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Grant, Jerami",
+    "status": "Questionable",
+    "avg_minutes": 21.9,
+    "p_play": 0.529,
+    "exp_missing_minutes": 10.3
+   },
+   {
+    "player": "Coward, Cedric",
+    "status": "Questionable",
+    "avg_minutes": 28.9,
+    "p_play": 0.656,
+    "exp_missing_minutes": 10.0
+   },
+   {
+    "player": "Pippen Jr., Scotty",
+    "status": "Questionable",
+    "avg_minutes": 16.0,
+    "p_play": 0.581,
+    "exp_missing_minutes": 6.7
+   },
+   {
+    "player": "Lopez, Karim",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Saunders, Richie",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "SAS",
+  "elo": 1704.6,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 6.9,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Harris, Tobias",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Quaintance, Jayden",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
