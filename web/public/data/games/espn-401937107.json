@@ -1,8 +1,8 @@
 {
  "id": "espn-401937107",
- "computed_et": "2026-12-10T15:46",
- "final": false,
- "report": "2026-12-10_03_45PM",
+ "computed_et": "2026-12-10T18:01",
+ "final": true,
+ "report": "2026-12-10_06_00PM",
  "cutoff_et": "2026-12-10T18:00",
  "elo_home_win_prob": 0.49,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 8.0749,
+  "exp_missing_minutes_diff": 12.2323,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 0.0026,
+  "exp_missing_value_diff": -0.0241,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -84,10 +84,10 @@
   "injuries": [
    {
     "player": "Anunoby, OG",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 34.1,
-    "p_play": 0.122,
-    "exp_missing_minutes": 30.0
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.1
    },
    {
     "player": "Clarkson, Jordan",
