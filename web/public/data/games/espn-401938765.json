@@ -1,0 +1,122 @@
+{
+ "id": "espn-401938765",
+ "computed_et": "2026-12-10T15:46",
+ "final": false,
+ "report": "2026-12-10_03_45PM",
+ "cutoff_et": "2026-12-10T19:00",
+ "elo_home_win_prob": 0.488,
+ "inputs": {
+  "elo_diff": -108.0797,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -7.0,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 38.1133,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 3.5408,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "DAL",
+  "elo": 1464.4,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -2.9,
+  "rest_days": 6.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "de Larrea, Sergio",
+    "status": "Out",
+    "avg_minutes": 11.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Washington, P.J.",
+    "status": "Questionable",
+    "avg_minutes": 30.9,
+    "p_play": 0.637,
+    "exp_missing_minutes": 11.2
+   },
+   {
+    "player": "Clayton Jr., Walter",
+    "status": "Questionable",
+    "avg_minutes": 17.3,
+    "p_play": 0.54,
+    "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Martin, Caleb",
+    "status": "Available",
+    "avg_minutes": 22.0,
+    "p_play": 0.987,
+    "exp_missing_minutes": 0.3
+   },
+   {
+    "player": "Biberovic, Tarik",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "POR",
+  "elo": 1572.5,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 4.1,
+  "rest_days": 5.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Lillard, Damian",
+    "status": "Out",
+    "avg_minutes": 29.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.8
+   },
+   {
+    "player": "Holiday, Jrue",
+    "status": "Out",
+    "avg_minutes": 28.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.2
+   },
+   {
+    "player": "Krejci, Vit",
+    "status": "Out",
+    "avg_minutes": 11.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.3
+   },
+   {
+    "player": "Sharpe, Shaedon",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Yang, Hansen",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

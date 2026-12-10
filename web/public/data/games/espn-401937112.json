@@ -1,0 +1,101 @@
+{
+ "id": "espn-401937112",
+ "computed_et": "2026-12-10T15:46",
+ "final": false,
+ "report": "2026-12-10_03_45PM",
+ "cutoff_et": "2026-12-10T19:00",
+ "elo_home_win_prob": 0.426,
+ "inputs": {
+  "elo_diff": -151.4812,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -4.6,
+  "win_pct_last10_diff": 0.0,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 27.598,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 13.0526,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MIL",
+  "elo": 1342.4,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -3.8,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Trent Jr., Gary",
+    "status": "Out",
+    "avg_minutes": 11.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.7
+   }
+  ]
+ },
+ "away": {
+  "team": "TOR",
+  "elo": 1493.9,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 0.8,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Barrett, RJ",
+    "status": "Questionable",
+    "avg_minutes": 34.1,
+    "p_play": 0.45,
+    "exp_missing_minutes": 18.7
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   },
+   {
+    "player": "Smith, Malachi",
+    "status": "Out",
+    "avg_minutes": 6.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.4
+   },
+   {
+    "player": "Bradley, Jaden",
+    "status": "Out",
+    "avg_minutes": 5.6,
+    "p_play": 0.001,
+    "exp_missing_minutes": 5.6
+   },
+   {
+    "player": "McCullar Jr., Kevin",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

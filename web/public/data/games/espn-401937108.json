@@ -1,0 +1,122 @@
+{
+ "id": "espn-401937108",
+ "computed_et": "2026-12-10T15:46",
+ "final": false,
+ "report": "2026-12-10_03_45PM",
+ "cutoff_et": "2026-12-10T18:00",
+ "elo_home_win_prob": 0.817,
+ "inputs": {
+  "elo_diff": 159.9224,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 3.7,
+  "win_pct_last10_diff": 0.2,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 23.7118,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -3.8093,
+  "exp_stars_missing_diff": -0.9999
+ },
+ "home": {
+  "team": "ORL",
+  "elo": 1542.5,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 3.0,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Banchero, Paolo",
+    "status": "Out",
+    "avg_minutes": 33.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.5
+   },
+   {
+    "player": "Castleton, Colin",
+    "status": "Out",
+    "avg_minutes": 3.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.5
+   },
+   {
+    "player": "Bitadze, Goga",
+    "status": "Available",
+    "avg_minutes": 15.9,
+    "p_play": 0.912,
+    "exp_missing_minutes": 1.4
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "CHI",
+  "elo": 1382.6,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -0.7,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wilson, Caleb",
+    "status": "Out",
+    "avg_minutes": 30.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Sellers, Jaylin",
+    "status": "Out",
+    "avg_minutes": 11.9,
+    "p_play": 0.063,
+    "exp_missing_minutes": 11.1
+   },
+   {
+    "player": "Awaka, Tobe",
+    "status": "Out",
+    "avg_minutes": 10.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.0
+   },
+   {
+    "player": "Swain, Dailyn",
+    "status": "Out",
+    "avg_minutes": 9.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.4
+   },
+   {
+    "player": "Giddey, Josh",
+    "status": "Available",
+    "avg_minutes": 28.6,
+    "p_play": 0.97,
+    "exp_missing_minutes": 0.9
+   }
+  ]
+ }
+}

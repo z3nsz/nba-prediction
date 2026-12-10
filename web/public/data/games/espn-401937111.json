@@ -1,0 +1,108 @@
+{
+ "id": "espn-401937111",
+ "computed_et": "2026-12-10T15:46",
+ "final": false,
+ "report": "2026-12-10_03_45PM",
+ "cutoff_et": "2026-12-10T18:30",
+ "elo_home_win_prob": 0.707,
+ "inputs": {
+  "elo_diff": 53.1958,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 6.6,
+  "win_pct_last10_diff": 0.4,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 22.486,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -5.1276,
+  "exp_stars_missing_diff": -0.3518
+ },
+ "home": {
+  "team": "MIA",
+  "elo": 1553.1,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 3.7,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Antetokounmpo, Giannis",
+    "status": "Questionable",
+    "avg_minutes": 32.5,
+    "p_play": 0.648,
+    "exp_missing_minutes": 11.4
+   },
+   {
+    "player": "Donaldson, Tre",
+    "status": "Out",
+    "avg_minutes": 1.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "Thompson, Klay",
+    "status": "Available",
+    "avg_minutes": 24.7,
+    "p_play": 0.96,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Goldin, Vladislav",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "CLE",
+  "elo": 1499.9,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -2.9,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Thomas, Meleek",
+    "status": "Doubtful",
+    "avg_minutes": 22.8,
+    "p_play": 0.019,
+    "exp_missing_minutes": 22.3
+   },
+   {
+    "player": "Porter Jr., Craig",
+    "status": "Out",
+    "avg_minutes": 10.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.3
+   },
+   {
+    "player": "Diop, Khalifa",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Mobley, Evan",
+    "status": "Probable",
+    "avg_minutes": 32.1,
+    "p_play": 0.941,
+    "exp_missing_minutes": 1.9
+   },
+   {
+    "player": "Tomlin, Nae'Qwan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
