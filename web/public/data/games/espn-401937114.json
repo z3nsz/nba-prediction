@@ -1,8 +1,8 @@
 {
  "id": "espn-401937114",
- "computed_et": "2026-12-10T19:01",
+ "computed_et": "2026-12-10T20:01",
  "final": false,
- "report": "2026-12-10_07_00PM",
+ "report": "2026-12-10_08_00PM",
  "cutoff_et": "2026-12-10T21:00",
  "elo_home_win_prob": 0.527,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 35.8645,
+  "exp_missing_minutes_diff": 41.1472,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": -4.141,
+  "exp_missing_value_diff": -4.2075,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -30,10 +30,17 @@
   "injuries": [
    {
     "player": "Payton II, Gary",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 14.3,
-    "p_play": 0.57,
-    "exp_missing_minutes": 6.1
+    "p_play": 0.94,
+    "exp_missing_minutes": 0.9
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
    },
    {
     "player": "Moody, Moses",
@@ -44,13 +51,6 @@
    },
    {
     "player": "Porzingis, Kristaps",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
-    "player": "Butler III, Jimmy",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
