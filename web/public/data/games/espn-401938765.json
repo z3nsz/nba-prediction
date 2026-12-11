@@ -1,8 +1,8 @@
 {
  "id": "espn-401938765",
- "computed_et": "2026-12-10T18:31",
- "final": false,
- "report": "2026-12-10_06_30PM",
+ "computed_et": "2026-12-10T19:01",
+ "final": true,
+ "report": "2026-12-10_07_00PM",
  "cutoff_et": "2026-12-10T19:00",
  "elo_home_win_prob": 0.488,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 38.1133,
+  "exp_missing_minutes_diff": 53.7176,
   "starters_out_diff": 2.0,
-  "exp_missing_value_diff": 3.5408,
+  "exp_missing_value_diff": 2.6624,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -36,18 +36,18 @@
     "exp_missing_minutes": 11.7
    },
    {
-    "player": "Washington, P.J.",
-    "status": "Questionable",
-    "avg_minutes": 30.9,
-    "p_play": 0.637,
-    "exp_missing_minutes": 11.2
+    "player": "Clayton Jr., Walter",
+    "status": "Available",
+    "avg_minutes": 17.3,
+    "p_play": 0.879,
+    "exp_missing_minutes": 2.1
    },
    {
-    "player": "Clayton Jr., Walter",
-    "status": "Questionable",
-    "avg_minutes": 17.3,
-    "p_play": 0.54,
-    "exp_missing_minutes": 8.0
+    "player": "Washington, P.J.",
+    "status": "Available",
+    "avg_minutes": 30.9,
+    "p_play": 0.952,
+    "exp_missing_minutes": 1.5
    },
    {
     "player": "Martin, Caleb",
