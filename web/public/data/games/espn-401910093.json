@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910093",
+ "computed_et": "2026-12-12T02:02",
+ "final": false,
+ "report": "2026-12-11_11_45PM",
+ "cutoff_et": "2026-12-12T19:00",
+ "elo_home_win_prob": 0.632,
+ "inputs": {
+  "elo_diff": -6.3691,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -4.0,
+  "win_pct_last10_diff": -0.2,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -5.276,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.3539,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "CLE",
+  "elo": 1483.3,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -8.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Thomas, Meleek",
+    "status": "Questionable",
+    "avg_minutes": 22.8,
+    "p_play": 0.365,
+    "exp_missing_minutes": 14.5
+   },
+   {
+    "player": "Porter Jr., Craig",
+    "status": "Questionable",
+    "avg_minutes": 10.3,
+    "p_play": 0.274,
+    "exp_missing_minutes": 7.5
+   },
+   {
+    "player": "Diop, Khalifa",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Udeh Jr., Ernest",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Tomlin, Nae'Qwan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "GSW",
+  "elo": 1489.6,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -4.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Melton, De'Anthony",
+    "status": "Questionable",
+    "avg_minutes": 23.3,
+    "p_play": 0.637,
+    "exp_missing_minutes": 8.5
+   },
+   {
+    "player": "Green, Draymond",
+    "status": "Questionable",
+    "avg_minutes": 25.4,
+    "p_play": 0.766,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Bassey, Charles",
+    "status": "Questionable",
+    "avg_minutes": 17.3,
+    "p_play": 0.695,
+    "exp_missing_minutes": 5.3
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Moody, Moses",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Porzingis, Kristaps",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
