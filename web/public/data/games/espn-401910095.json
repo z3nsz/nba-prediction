@@ -1,8 +1,8 @@
 {
  "id": "espn-401910095",
- "computed_et": "2026-12-12T02:02",
- "final": false,
- "report": "2026-12-11_11_45PM",
+ "computed_et": "2026-12-13T00:35",
+ "final": true,
+ "report": "2026-12-12_08_00PM",
  "cutoff_et": "2026-12-12T20:00",
  "elo_home_win_prob": 0.461,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.6,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 61.5123,
+  "exp_missing_minutes_diff": 97.5991,
   "starters_out_diff": 2.0,
-  "exp_missing_value_diff": 10.7359,
+  "exp_missing_value_diff": 10.5237,
   "exp_stars_missing_diff": 0.9999
  },
  "home": {
@@ -30,10 +30,24 @@
   "injuries": [
    {
     "player": "Kennard, Luke",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 17.2,
-    "p_play": 0.007,
-    "exp_missing_minutes": 17.1
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.2
+   },
+   {
+    "player": "Reath, Duop",
+    "status": "Out",
+    "avg_minutes": 4.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.7
+   },
+   {
+    "player": "Timme, Drew",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
    },
    {
     "player": "Williams, Mark",
@@ -69,18 +83,25 @@
     "exp_missing_minutes": 28.5
    },
    {
+    "player": "Shannon Jr, Terrence",
+    "status": "Out",
+    "avg_minutes": 24.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 24.7
+   },
+   {
     "player": "Beringer, Joan",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 18.0,
-    "p_play": 0.511,
-    "exp_missing_minutes": 8.8
+    "p_play": 0.056,
+    "exp_missing_minutes": 17.0
    },
    {
     "player": "Clark, Jaylen",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 13.6,
-    "p_play": 0.593,
-    "exp_missing_minutes": 5.5
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.6
    },
    {
     "player": "Zikarsky, Rocco",

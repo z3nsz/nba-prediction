@@ -1,8 +1,8 @@
 {
  "id": "espn-401910097",
- "computed_et": "2026-12-12T02:02",
- "final": false,
- "report": "2026-12-11_11_45PM",
+ "computed_et": "2026-12-13T00:35",
+ "final": true,
+ "report": "2026-12-12_09_00PM",
  "cutoff_et": "2026-12-12T21:00",
  "elo_home_win_prob": 0.586,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": -2.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -6.9585,
+  "exp_missing_minutes_diff": -7.537,
   "starters_out_diff": -2.0,
-  "exp_missing_value_diff": -4.589,
+  "exp_missing_value_diff": -4.6334,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -30,10 +30,10 @@
   "injuries": [
    {
     "player": "Lillard, Damian",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 29.8,
-    "p_play": 0.019,
-    "exp_missing_minutes": 29.2
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.8
    },
    {
     "player": "Holiday, Jrue",
@@ -58,9 +58,9 @@
    },
    {
     "player": "Yang, Hansen",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 0.0,
-    "p_play": 0.32,
+    "p_play": 0.403,
     "exp_missing_minutes": 0.0
    }
   ]
@@ -97,10 +97,17 @@
     "exp_missing_minutes": 11.0
    },
    {
-    "player": "Castro, Rafael",
-    "status": "Doubtful",
+    "player": "Gueye, Mouhamed",
+    "status": "Out",
     "avg_minutes": 0.0,
-    "p_play": 0.019,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Castro, Rafael",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
@@ -112,16 +119,9 @@
    },
    {
     "player": "Wilson, Jalen",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 0.0,
-    "p_play": 0.365,
-    "exp_missing_minutes": 0.0
-   },
-   {
-    "player": "Gueye, Mouhamed",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
+    "p_play": 0.603,
     "exp_missing_minutes": 0.0
    }
   ]

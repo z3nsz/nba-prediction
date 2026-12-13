@@ -1,0 +1,115 @@
+{
+ "id": "espn-401910100",
+ "computed_et": "2026-12-13T00:35",
+ "final": false,
+ "report": "2026-12-12_11_45PM",
+ "cutoff_et": "2026-12-13T16:00",
+ "elo_home_win_prob": 0.323,
+ "inputs": {
+  "elo_diff": -228.725,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -4.9,
+  "win_pct_last10_diff": -0.2,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 63.8005,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 13.423,
+  "exp_stars_missing_diff": 0.7192
+ },
+ "home": {
+  "team": "IND",
+  "elo": 1428.4,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 0.1,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Jackson, Quenton",
+    "status": "Out",
+    "avg_minutes": 21.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 21.0
+   },
+   {
+    "player": "Sheppard, Ben",
+    "status": "Out",
+    "avg_minutes": 12.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 12.0
+   },
+   {
+    "player": "Haliburton, Tyrese",
+    "status": "Questionable",
+    "avg_minutes": 27.9,
+    "p_play": 0.719,
+    "exp_missing_minutes": 7.8
+   },
+   {
+    "player": "Furphy, Johnny",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "DET",
+  "elo": 1657.1,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 5.0,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Cunningham, Cade",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Reed, Paul",
+    "status": "Out",
+    "avg_minutes": 25.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.2
+   },
+   {
+    "player": "Duren, Jalen",
+    "status": "Out",
+    "avg_minutes": 19.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.0
+   },
+   {
+    "player": "Green, Javonte",
+    "status": "Out",
+    "avg_minutes": 18.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.5
+   },
+   {
+    "player": "Prince, Taurean",
+    "status": "Out",
+    "avg_minutes": 7.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Onyenso, Ugonna",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

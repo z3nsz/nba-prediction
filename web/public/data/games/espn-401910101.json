@@ -1,0 +1,79 @@
+{
+ "id": "espn-401910101",
+ "computed_et": "2026-12-13T00:35",
+ "final": false,
+ "report": "2026-12-12_11_45PM",
+ "cutoff_et": "2026-12-13T17:00",
+ "elo_home_win_prob": 0.276,
+ "inputs": {
+  "elo_diff": -267.7358,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -7.6,
+  "win_pct_last10_diff": -0.2,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -86.6467,
+  "starters_out_diff": -2.0,
+  "exp_missing_value_diff": -3.0733,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "CHI",
+  "elo": 1397.1,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 0.9,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wilson, Caleb",
+    "status": "Out",
+    "avg_minutes": 30.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Powell, Norman",
+    "status": "Out",
+    "avg_minutes": 29.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.3
+   },
+   {
+    "player": "Sellers, Jaylin",
+    "status": "Out",
+    "avg_minutes": 11.9,
+    "p_play": 0.059,
+    "exp_missing_minutes": 11.2
+   },
+   {
+    "player": "Awaka, Tobe",
+    "status": "Out",
+    "avg_minutes": 10.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.0
+   },
+   {
+    "player": "Miller, Leonard",
+    "status": "Questionable",
+    "avg_minutes": 13.5,
+    "p_play": 0.593,
+    "exp_missing_minutes": 5.5
+   }
+  ]
+ },
+ "away": {
+  "team": "HOU",
+  "elo": 1664.8,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 1.0,
+  "point_diff_last10": 8.5,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": []
+ }
+}
