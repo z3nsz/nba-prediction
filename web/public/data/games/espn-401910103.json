@@ -1,8 +1,8 @@
 {
  "id": "espn-401910103",
- "computed_et": "2026-12-13T16:01",
+ "computed_et": "2026-12-13T17:01",
  "final": false,
- "report": "2026-12-13_04_00PM",
+ "report": "2026-12-13_05_00PM",
  "cutoff_et": "2026-12-13T20:00",
  "elo_home_win_prob": 0.561,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 7.9346,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.3115,
+  "exp_missing_minutes_diff": -11.9846,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 2.5213,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -29,18 +29,18 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Murray, Keegan",
+    "status": "Out",
+    "avg_minutes": 32.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.3
+   },
+   {
     "player": "Mogbo, Jonathan",
     "status": "Out",
     "avg_minutes": 14.2,
     "p_play": 0.0,
     "exp_missing_minutes": 14.2
-   },
-   {
-    "player": "Murray, Keegan",
-    "status": "Questionable",
-    "avg_minutes": 32.3,
-    "p_play": 0.617,
-    "exp_missing_minutes": 12.3
    },
    {
     "player": "Pedulla, Sean",
