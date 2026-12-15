@@ -1,8 +1,8 @@
 {
  "id": "espn-401910109",
- "computed_et": "2026-12-14T04:07",
- "final": false,
- "report": "2026-12-13_11_45PM",
+ "computed_et": "2026-12-15T06:21",
+ "final": true,
+ "report": "2026-12-14_07_00PM",
  "cutoff_et": "2026-12-14T19:00",
  "elo_home_win_prob": 0.819,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 2.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 9.6978,
+  "exp_missing_minutes_diff": 50.7893,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -4.8556,
+  "exp_missing_value_diff": -4.5224,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -30,10 +30,10 @@
   "injuries": [
    {
     "player": "Irving, Kyrie",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 31.3,
-    "p_play": 0.014,
-    "exp_missing_minutes": 30.9
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.3
    },
    {
     "player": "de Larrea, Sergio",
@@ -44,24 +44,24 @@
    },
    {
     "player": "Lawal, Tobi",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 4.6,
-    "p_play": 0.426,
-    "exp_missing_minutes": 2.7
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.6
    },
    {
     "player": "Howard, Jett",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 3.8,
-    "p_play": 0.32,
-    "exp_missing_minutes": 2.6
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.7
    },
    {
     "player": "Cisse, Moussa",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 3.6,
-    "p_play": 0.426,
-    "exp_missing_minutes": 2.1
+    "p_play": 0.881,
+    "exp_missing_minutes": 0.4
    },
    {
     "player": "Martin, Caleb",
@@ -97,6 +97,20 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Jaquez Jr., Jaime",
+    "status": "Out",
+    "avg_minutes": 27.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.7
+   },
+   {
+    "player": "Kuzma, Kyle",
+    "status": "Out",
+    "avg_minutes": 27.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.4
+   },
+   {
     "player": "Turner, Myles",
     "status": "Out",
     "avg_minutes": 26.2,
@@ -111,13 +125,6 @@
     "exp_missing_minutes": 16.8
    },
    {
-    "player": "Kuzma, Kyle",
-    "status": "Questionable",
-    "avg_minutes": 27.4,
-    "p_play": 0.556,
-    "exp_missing_minutes": 12.2
-   },
-   {
     "player": "Markovic, Bogoljub",
     "status": "Out",
     "avg_minutes": 4.3,
@@ -126,10 +133,10 @@
    },
    {
     "player": "Trent Jr., Gary",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 11.7,
-    "p_play": 0.968,
-    "exp_missing_minutes": 0.4
+    "p_play": 0.96,
+    "exp_missing_minutes": 0.5
    },
    {
     "player": "Jones, Kam",

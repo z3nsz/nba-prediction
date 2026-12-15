@@ -1,8 +1,8 @@
 {
  "id": "espn-401910105",
- "computed_et": "2026-12-14T04:07",
- "final": false,
- "report": "2026-12-13_11_45PM",
+ "computed_et": "2026-12-15T06:21",
+ "final": true,
+ "report": "2026-12-14_06_00PM",
  "cutoff_et": "2026-12-14T18:00",
  "elo_home_win_prob": 0.892,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 0.0,
+  "exp_missing_minutes_diff": -14.5823,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_value_diff": -13.4786,
+  "exp_stars_missing_diff": -1.0
  },
  "home": {
   "team": "DET",
@@ -26,8 +26,51 @@
   "point_diff_last10": 2.3,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Cunningham, Cade",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Reed, Paul",
+    "status": "Out",
+    "avg_minutes": 25.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.2
+   },
+   {
+    "player": "Duren, Jalen",
+    "status": "Out",
+    "avg_minutes": 19.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.0
+   },
+   {
+    "player": "Green, Javonte",
+    "status": "Out",
+    "avg_minutes": 18.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.5
+   },
+   {
+    "player": "Prince, Taurean",
+    "status": "Out",
+    "avg_minutes": 7.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Onyenso, Ugonna",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
  },
  "away": {
   "team": "BKN",
@@ -37,7 +80,50 @@
   "point_diff_last10": -2.1,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Murphy III, Trey",
+    "status": "Out",
+    "avg_minutes": 33.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.0
+   },
+   {
+    "player": "Traore, Nolan",
+    "status": "Out",
+    "avg_minutes": 22.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 22.3
+   },
+   {
+    "player": "Wagner, Moritz",
+    "status": "Out",
+    "avg_minutes": 17.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.1
+   },
+   {
+    "player": "Powell, Drake",
+    "status": "Out",
+    "avg_minutes": 7.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.2
+   },
+   {
+    "player": "Saraf, Ben",
+    "status": "Out",
+    "avg_minutes": 6.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.5
+   },
+   {
+    "player": "Jefferson, Joshua",
+    "status": "Out",
+    "avg_minutes": 4.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.0
+   }
+  ]
  }
 }

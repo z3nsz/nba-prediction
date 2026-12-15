@@ -1,8 +1,8 @@
 {
  "id": "espn-401910108",
- "computed_et": "2026-12-14T04:07",
- "final": false,
- "report": "2026-12-13_11_45PM",
+ "computed_et": "2026-12-15T06:21",
+ "final": true,
+ "report": "2026-12-14_07_00PM",
  "cutoff_et": "2026-12-14T19:00",
  "elo_home_win_prob": 0.411,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": -1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_minutes_diff": -63.6651,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -0.3021,
+  "exp_stars_missing_diff": 0.009
  },
  "home": {
   "team": "CHI",
@@ -26,8 +26,37 @@
   "point_diff_last10": -1.3,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wilson, Caleb",
+    "status": "Out",
+    "avg_minutes": 30.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Miller, Leonard",
+    "status": "Out",
+    "avg_minutes": 13.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.5
+   },
+   {
+    "player": "Sellers, Jaylin",
+    "status": "Out",
+    "avg_minutes": 11.9,
+    "p_play": 0.056,
+    "exp_missing_minutes": 11.2
+   },
+   {
+    "player": "Awaka, Tobe",
+    "status": "Out",
+    "avg_minutes": 10.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.0
+   }
+  ]
  },
  "away": {
   "team": "MIA",
@@ -41,10 +70,10 @@
   "injuries": [
    {
     "player": "Larsson, Pelle",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 27.8,
-    "p_play": 0.426,
-    "exp_missing_minutes": 16.0
+    "p_play": 0.948,
+    "exp_missing_minutes": 1.4
    },
    {
     "player": "Antetokounmpo, Giannis",

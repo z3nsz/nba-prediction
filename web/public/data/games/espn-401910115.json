@@ -1,0 +1,101 @@
+{
+ "id": "espn-401910115",
+ "computed_et": "2026-12-15T06:21",
+ "final": false,
+ "report": "2026-12-14_11_45PM",
+ "cutoff_et": "2026-12-15T19:00",
+ "elo_home_win_prob": 0.3,
+ "inputs": {
+  "elo_diff": -247.482,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -20.2,
+  "win_pct_last10_diff": -0.6,
+  "win_pct_last5_diff": -0.6,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 77.8803,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 1.3811,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "CLE",
+  "elo": 1469.1,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -11.0,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Diop, Khalifa",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Udeh Jr., Ernest",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Tomlin, Nae'Qwan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "SAS",
+  "elo": 1716.6,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 9.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Fox, De'Aaron",
+    "status": "Out",
+    "avg_minutes": 29.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.8
+   },
+   {
+    "player": "Johnson, Keldon",
+    "status": "Out",
+    "avg_minutes": 23.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.3
+   },
+   {
+    "player": "Kornet, Luke",
+    "status": "Out",
+    "avg_minutes": 14.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.9
+   },
+   {
+    "player": "Harper, Dylan",
+    "status": "Questionable",
+    "avg_minutes": 30.1,
+    "p_play": 0.57,
+    "exp_missing_minutes": 13.0
+   },
+   {
+    "player": "Quaintance, Jayden",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

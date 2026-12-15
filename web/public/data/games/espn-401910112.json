@@ -1,8 +1,8 @@
 {
  "id": "espn-401910112",
- "computed_et": "2026-12-14T04:07",
- "final": false,
- "report": "2026-12-13_11_45PM",
+ "computed_et": "2026-12-15T06:21",
+ "final": true,
+ "report": "2026-12-14_08_00PM",
  "cutoff_et": "2026-12-14T20:00",
  "elo_home_win_prob": 0.468,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 49.899,
+  "exp_missing_minutes_diff": 38.4328,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 5.1226,
+  "exp_missing_value_diff": 6.2814,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -36,11 +36,32 @@
     "exp_missing_minutes": 17.2
    },
    {
+    "player": "Reath, Duop",
+    "status": "Out",
+    "avg_minutes": 4.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.7
+   },
+   {
+    "player": "Peat, Koa",
+    "status": "Out",
+    "avg_minutes": 4.4,
+    "p_play": 0.001,
+    "exp_missing_minutes": 4.4
+   },
+   {
     "player": "Maluach, Khaman",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 19.4,
-    "p_play": 0.426,
-    "exp_missing_minutes": 11.1
+    "p_play": 0.807,
+    "exp_missing_minutes": 3.8
+   },
+   {
+    "player": "Spencer, Pat",
+    "status": "Out",
+    "avg_minutes": 3.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.4
    },
    {
     "player": "Williams, Mark",
@@ -84,16 +105,16 @@
    },
    {
     "player": "Dort, Luguentz",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 24.5,
-    "p_play": 0.68,
-    "exp_missing_minutes": 7.8
+    "p_play": 0.936,
+    "exp_missing_minutes": 1.6
    },
    {
     "player": "Castro, Rafael",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 0.0,
-    "p_play": 0.019,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
