@@ -1,0 +1,115 @@
+{
+ "id": "espn-401910128",
+ "computed_et": "2026-12-16T01:57",
+ "final": false,
+ "report": "2026-12-15_11_45PM",
+ "cutoff_et": "2026-12-16T19:30",
+ "elo_home_win_prob": 0.915,
+ "inputs": {
+  "elo_diff": 313.0706,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 15.1,
+  "win_pct_last10_diff": 0.3,
+  "win_pct_last5_diff": 0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 74.479,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -5.1614,
+  "exp_stars_missing_diff": -0.3544
+ },
+ "home": {
+  "team": "HOU",
+  "elo": 1636.0,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 7.4,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Sengun, Alperen",
+    "status": "Questionable",
+    "avg_minutes": 33.3,
+    "p_play": 0.646,
+    "exp_missing_minutes": 11.8
+   },
+   {
+    "player": "Copeland, Quadir",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Phillips, Julian",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.016,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MIL",
+  "elo": 1322.9,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -7.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Jaquez Jr., Jaime",
+    "status": "Out",
+    "avg_minutes": 27.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.7
+   },
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Jakucionis, Kasparas",
+    "status": "Out",
+    "avg_minutes": 16.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.8
+   },
+   {
+    "player": "Ament, Nate",
+    "status": "Questionable",
+    "avg_minutes": 19.1,
+    "p_play": 0.512,
+    "exp_missing_minutes": 9.3
+   },
+   {
+    "player": "Markovic, Bogoljub",
+    "status": "Out",
+    "avg_minutes": 4.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.3
+   },
+   {
+    "player": "Kuzma, Kyle",
+    "status": "Probable",
+    "avg_minutes": 27.4,
+    "p_play": 0.93,
+    "exp_missing_minutes": 1.9
+   },
+   {
+    "player": "Jones, Kam",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

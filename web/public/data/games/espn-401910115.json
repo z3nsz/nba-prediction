@@ -1,8 +1,8 @@
 {
  "id": "espn-401910115",
- "computed_et": "2026-12-15T06:21",
- "final": false,
- "report": "2026-12-14_11_45PM",
+ "computed_et": "2026-12-16T01:57",
+ "final": true,
+ "report": "2026-12-15_07_00PM",
  "cutoff_et": "2026-12-15T19:00",
  "elo_home_win_prob": 0.3,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.6,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 77.8803,
-  "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 1.3811,
+  "exp_missing_minutes_diff": 79.901,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 1.5286,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -28,6 +28,13 @@
   "back_to_back": false,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Mobley, Evan",
+    "status": "Questionable",
+    "avg_minutes": 31.9,
+    "p_play": 0.525,
+    "exp_missing_minutes": 15.1
+   },
    {
     "player": "Diop, Khalifa",
     "status": "Out",
@@ -62,6 +69,13 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Harper, Dylan",
+    "status": "Out",
+    "avg_minutes": 30.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.1
+   },
+   {
     "player": "Fox, De'Aaron",
     "status": "Out",
     "avg_minutes": 29.8,
@@ -81,13 +95,6 @@
     "avg_minutes": 14.9,
     "p_play": 0.0,
     "exp_missing_minutes": 14.9
-   },
-   {
-    "player": "Harper, Dylan",
-    "status": "Questionable",
-    "avg_minutes": 30.1,
-    "p_play": 0.57,
-    "exp_missing_minutes": 13.0
    },
    {
     "player": "Quaintance, Jayden",
