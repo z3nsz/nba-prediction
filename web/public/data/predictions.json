@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-16T17:09",
+ "updated_et": "2026-12-16T18:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -9578,8 +9578,8 @@
    "home": "BOS",
    "away": "WAS",
    "p_home": 0.8848,
-   "final": false,
-   "report": "2026-12-16_05_00PM",
+   "final": true,
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9602,9 +9602,9 @@
    "tip_off_et": "2026-12-16T19:00",
    "home": "CHA",
    "away": "LAC",
-   "p_home": 0.5521,
-   "final": false,
-   "report": "2026-12-16_05_00PM",
+   "p_home": 0.5471,
+   "final": true,
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9615,9 +9615,9 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": -0.0362,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.0479,
+    "exp_missing_minutes_diff": -0.0772,
     "starters_out_diff": 0.0,
-    "exp_missing_value_diff": -0.0077,
+    "exp_missing_value_diff": 0.0013,
     "exp_stars_missing_diff": 0.0
    }
   },
@@ -9627,9 +9627,9 @@
    "tip_off_et": "2026-12-16T19:00",
    "home": "DET",
    "away": "PHX",
-   "p_home": 0.5613,
-   "final": false,
-   "report": "2026-12-16_05_00PM",
+   "p_home": 0.5707,
+   "final": true,
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9640,9 +9640,9 @@
     "win_pct_last5_diff": -0.0,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.3011,
+    "exp_missing_minutes_diff": -0.2981,
     "starters_out_diff": -0.0303,
-    "exp_missing_value_diff": -0.2359,
+    "exp_missing_value_diff": -0.201,
     "exp_stars_missing_diff": -0.039
    }
   },
@@ -9653,8 +9653,8 @@
    "home": "IND",
    "away": "GSW",
    "p_home": 0.5694,
-   "final": false,
-   "report": "2026-12-16_05_00PM",
+   "final": true,
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9678,8 +9678,8 @@
    "home": "ORL",
    "away": "CLE",
    "p_home": 0.5698,
-   "final": false,
-   "report": "2026-12-16_05_00PM",
+   "final": true,
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9704,7 +9704,7 @@
    "away": "DAL",
    "p_home": 0.4024,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9729,7 +9729,7 @@
    "away": "SAS",
    "p_home": 0.4062,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9754,7 +9754,7 @@
    "away": "UTA",
    "p_home": 0.5593,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9779,7 +9779,7 @@
    "away": "MIA",
    "p_home": 0.3673,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9804,7 +9804,7 @@
    "away": "NYK",
    "p_home": 0.2946,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9829,7 +9829,7 @@
    "away": "SAC",
    "p_home": 0.7594,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9854,7 +9854,7 @@
    "away": "MIL",
    "p_home": 0.8918,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -9879,7 +9879,7 @@
    "away": "LAL",
    "p_home": 0.4086,
    "final": false,
-   "report": "2026-12-16_05_00PM",
+   "report": "2026-12-16_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
