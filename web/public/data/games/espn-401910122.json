@@ -1,8 +1,8 @@
 {
  "id": "espn-401910122",
- "computed_et": "2026-12-16T01:57",
+ "computed_et": "2026-12-16T17:09",
  "final": false,
- "report": "2026-12-15_11_45PM",
+ "report": "2026-12-16_05_00PM",
  "cutoff_et": "2026-12-16T18:30",
  "elo_home_win_prob": 0.486,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 3.8376,
+  "exp_missing_minutes_diff": -8.7231,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 2.1415,
+  "exp_missing_value_diff": 0.3955,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -65,10 +65,10 @@
    },
    {
     "player": "Sharpe, Day'Ron",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 25.4,
-    "p_play": 0.905,
-    "exp_missing_minutes": 2.4
+    "p_play": 0.849,
+    "exp_missing_minutes": 3.8
    }
   ]
  },
@@ -84,31 +84,38 @@
   "injuries": [
    {
     "player": "Washington, P.J.",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 30.6,
-    "p_play": 0.069,
-    "exp_missing_minutes": 28.5
-   },
-   {
-    "player": "Irving, Kyrie",
-    "status": "Questionable",
-    "avg_minutes": 31.3,
-    "p_play": 0.347,
-    "exp_missing_minutes": 20.4
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.6
    },
    {
     "player": "de Larrea, Sergio",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 11.8,
-    "p_play": 0.019,
-    "exp_missing_minutes": 11.5
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Out",
+    "avg_minutes": 4.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.6
    },
    {
     "player": "Howard, Jett",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 3.8,
-    "p_play": 0.32,
-    "exp_missing_minutes": 2.6
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.7
+   },
+   {
+    "player": "Irving, Kyrie",
+    "status": "Available",
+    "avg_minutes": 31.3,
+    "p_play": 0.963,
+    "exp_missing_minutes": 1.2
    },
    {
     "player": "Martin, Caleb",
