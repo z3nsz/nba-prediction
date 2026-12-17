@@ -1,8 +1,8 @@
 {
  "id": "espn-401910132",
- "computed_et": "2026-12-17T13:57",
+ "computed_et": "2026-12-17T18:01",
  "final": false,
- "report": "2026-12-17_01_45PM",
+ "report": "2026-12-17_06_00PM",
  "cutoff_et": "2026-12-17T20:00",
  "elo_home_win_prob": 0.609,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 28.402,
-  "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 9.1877,
+  "exp_missing_minutes_diff": -38.8351,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 13.3408,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -29,18 +29,32 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Hachimura, Rui",
+    "status": "Out",
+    "avg_minutes": 29.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.5
+   },
+   {
+    "player": "Jones Jr., Derrick",
+    "status": "Out",
+    "avg_minutes": 27.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.5
+   },
+   {
+    "player": "Dunn, Kris",
+    "status": "Out",
+    "avg_minutes": 23.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.4
+   },
+   {
     "player": "Jones, Spencer",
     "status": "Out",
     "avg_minutes": 17.7,
     "p_play": 0.0,
     "exp_missing_minutes": 17.7
-   },
-   {
-    "player": "Hopkins, Bryce",
-    "status": "Out",
-    "avg_minutes": 13.4,
-    "p_play": 0.0,
-    "exp_missing_minutes": 13.4
    },
    {
     "player": "Whitmore, Cam",
@@ -50,11 +64,18 @@
     "exp_missing_minutes": 8.0
    },
    {
+    "player": "Hopkins, Bryce",
+    "status": "Available",
+    "avg_minutes": 13.4,
+    "p_play": 0.807,
+    "exp_missing_minutes": 2.6
+   },
+   {
     "player": "Holmes II, DaRon",
-    "status": "Out",
+    "status": "Available",
     "avg_minutes": 2.8,
-    "p_play": 0.0,
-    "exp_missing_minutes": 2.8
+    "p_play": 0.839,
+    "exp_missing_minutes": 0.5
    }
   ]
  },
