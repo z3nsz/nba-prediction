@@ -3778,22 +3778,36 @@ espn-401910129,2026-12-16,MIN,"Edwards, Anthony",Out,2026-12-16_08_30PM,True
 espn-401910129,2026-12-16,MIN,"Hyland, Bones",Questionable,2026-12-16_08_30PM,True
 espn-401910129,2026-12-16,MIN,"Shannon Jr, Terrence",Out,2026-12-16_08_30PM,True
 espn-401910129,2026-12-16,MIN,"Zikarsky, Rocco",Available,2026-12-16_08_30PM,True
-espn-401910130,2026-12-17,POR,"Holiday, Jrue",Doubtful,2026-12-16_11_45PM,False
-espn-401910130,2026-12-17,POR,"Krejci, Vit",Out,2026-12-16_11_45PM,False
-espn-401910130,2026-12-17,POR,"Lillard, Damian",Out,2026-12-16_11_45PM,False
-espn-401910130,2026-12-17,POR,"Sharpe, Shaedon",Out,2026-12-16_11_45PM,False
-espn-401910130,2026-12-17,POR,"Yang, Hansen",Out,2026-12-16_11_45PM,False
-espn-401910131,2026-12-17,PHI,"Brown, Jaylen",Questionable,2026-12-16_11_45PM,False
-espn-401910131,2026-12-17,PHI,"Hukporti, Ariel",Out,2026-12-16_11_45PM,False
-espn-401910131,2026-12-17,PHI,"Philon Jr., Labaron",Questionable,2026-12-16_11_45PM,False
-espn-401910131,2026-12-17,PHI,"Wade, Dean",Questionable,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"Castro, Rafael",Doubtful,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"Gueye, Mouhamed",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"Johnson, Jalen",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"McCollum, CJ",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"Newell, Asa",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,ATL,"Veesaar, Henri",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,DEN,"Holmes II, DaRon",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,DEN,"Hopkins, Bryce",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,DEN,"Jones, Spencer",Out,2026-12-16_11_45PM,False
-espn-401910132,2026-12-17,DEN,"Whitmore, Cam",Out,2026-12-16_11_45PM,False
+espn-401910130,2026-12-17,POR,"Holiday, Jrue",Doubtful,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,POR,"Krejci, Vit",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,POR,"Lillard, Damian",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,POR,"Sharpe, Shaedon",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,POR,"Yang, Hansen",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,IND,"Furphy, Johnny",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,IND,"Haliburton, Tyrese",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,IND,"Jackson, Quenton",Out,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,IND,"McConnell, T.J.",Questionable,2026-12-17_01_45PM,False
+espn-401910130,2026-12-17,IND,"Sheppard, Ben",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Biberovic, Tarik",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"de Larrea, Sergio",Doubtful,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Howard, Jett",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Irving, Kyrie",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Lawal, Tobi",Questionable,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Lively II, Dereck",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Martin, Caleb",Available,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,DAL,"Washington, P.J.",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,PHI,"Brown, Jaylen",Questionable,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,PHI,"Hukporti, Ariel",Out,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,PHI,"Philon Jr., Labaron",Probable,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,PHI,"Wade, Dean",Questionable,2026-12-17_01_45PM,False
+espn-401910131,2026-12-17,PHI,"Walker, Jabari",Questionable,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"Castro, Rafael",Doubtful,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"Gueye, Mouhamed",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"Johnson, Jalen",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"McCollum, CJ",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"Newell, Asa",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,ATL,"Veesaar, Henri",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,DEN,"Holmes II, DaRon",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,DEN,"Hopkins, Bryce",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,DEN,"Jones, Spencer",Out,2026-12-17_01_45PM,False
+espn-401910132,2026-12-17,DEN,"Whitmore, Cam",Out,2026-12-17_01_45PM,False
