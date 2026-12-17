@@ -1,8 +1,8 @@
 {
  "id": "espn-401910125",
- "computed_et": "2026-12-16T18:31",
- "final": false,
- "report": "2026-12-16_06_30PM",
+ "computed_et": "2026-12-16T19:01",
+ "final": true,
+ "report": "2026-12-16_07_00PM",
  "cutoff_et": "2026-12-16T19:00",
  "elo_home_win_prob": 0.559,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -76.0993,
+  "exp_missing_minutes_diff": -81.538,
   "starters_out_diff": -2.0,
-  "exp_missing_value_diff": -7.4198,
+  "exp_missing_value_diff": -7.021,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -51,10 +51,10 @@
    },
    {
     "player": "Post, Quinten",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 9.1,
-    "p_play": 0.596,
-    "exp_missing_minutes": 3.7
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.1
    },
    {
     "player": "Lopez, Karim",
