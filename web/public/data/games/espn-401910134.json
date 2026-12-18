@@ -1,0 +1,80 @@
+{
+ "id": "espn-401910134",
+ "computed_et": "2026-12-18T03:07",
+ "final": false,
+ "report": "2026-12-17_11_45PM",
+ "cutoff_et": "2026-12-18T19:00",
+ "elo_home_win_prob": 0.817,
+ "inputs": {
+  "elo_diff": 159.9171,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 10.4,
+  "win_pct_last10_diff": 0.6,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 30.3403,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -0.9453,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MIA",
+  "elo": 1573.1,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.6,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Larsson, Pelle",
+    "status": "Available",
+    "avg_minutes": 27.9,
+    "p_play": 0.95,
+    "exp_missing_minutes": 1.4
+   }
+  ]
+ },
+ "away": {
+  "team": "LAC",
+  "elo": 1413.2,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.0,
+  "point_diff_last10": -6.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Gordon, Aaron",
+    "status": "Out",
+    "avg_minutes": 28.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.2
+   },
+   {
+    "player": "Nnaji, Zeke",
+    "status": "Out",
+    "avg_minutes": 3.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.6
+   },
+   {
+    "player": "Beal, Bradley",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Miller, Jordan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "espn-401910143",
+ "computed_et": "2026-12-18T03:07",
+ "final": false,
+ "report": "2026-12-17_11_45PM",
+ "cutoff_et": "2026-12-18T19:00",
+ "elo_home_win_prob": 0.74,
+ "inputs": {
+  "elo_diff": 81.4304,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 10.1,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -17.1952,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -1.4704,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "NOP",
+  "elo": 1360.7,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -0.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Matkovic, Karlo",
+    "status": "Out",
+    "avg_minutes": 16.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.0
+   },
+   {
+    "player": "Mathurin, Bennedict",
+    "status": "Out",
+    "avg_minutes": 14.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.5
+   },
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Out",
+    "avg_minutes": 14.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.1
+   },
+   {
+    "player": "McGowens, Bryce",
+    "status": "Questionable",
+    "avg_minutes": 14.5,
+    "p_play": 0.256,
+    "exp_missing_minutes": 10.8
+   },
+   {
+    "player": "Johnson, AJ",
+    "status": "Out",
+    "avg_minutes": 6.1,
+    "p_play": 0.018,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   }
+  ]
+ },
+ "away": {
+  "team": "SAC",
+  "elo": 1279.3,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -10.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Murray, Keegan",
+    "status": "Out",
+    "avg_minutes": 31.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.0
+   },
+   {
+    "player": "Mogbo, Jonathan",
+    "status": "Out",
+    "avg_minutes": 14.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.2
+   },
+   {
+    "player": "Karaban, Alex",
+    "status": "Out",
+    "avg_minutes": 8.8,
+    "p_play": 0.001,
+    "exp_missing_minutes": 8.8
+   },
+   {
+    "player": "Pedulla, Sean",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Simmons, Ben",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

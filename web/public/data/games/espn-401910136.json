@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910136",
+ "computed_et": "2026-12-18T03:07",
+ "final": false,
+ "report": "2026-12-17_11_45PM",
+ "cutoff_et": "2026-12-18T18:30",
+ "elo_home_win_prob": 0.933,
+ "inputs": {
+  "elo_diff": 358.1382,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 14.8,
+  "win_pct_last10_diff": 0.4,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 12.1372,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -2.6553,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "BOS",
+  "elo": 1706.6,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 1.0,
+  "point_diff_last10": 9.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Pritchard, Payton",
+    "status": "Questionable",
+    "avg_minutes": 28.3,
+    "p_play": 0.356,
+    "exp_missing_minutes": 18.2
+   },
+   {
+    "player": "Scheierman, Baylor",
+    "status": "Questionable",
+    "avg_minutes": 19.6,
+    "p_play": 0.512,
+    "exp_missing_minutes": 9.6
+   },
+   {
+    "player": "Carter, Devin",
+    "status": "Out",
+    "avg_minutes": 6.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.5
+   },
+   {
+    "player": "Mitchell, Dillon",
+    "status": "Out",
+    "avg_minutes": 4.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.0
+   },
+   {
+    "player": "Williams, Amari",
+    "status": "Out",
+    "avg_minutes": 3.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.0
+   },
+   {
+    "player": "Cenac Jr., Christopher",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.001,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "UTA",
+  "elo": 1348.5,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -5.1,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Peterson, Darryn",
+    "status": "Out",
+    "avg_minutes": 30.6,
+    "p_play": 0.001,
+    "exp_missing_minutes": 30.6
+   },
+   {
+    "player": "Green, Josh",
+    "status": "Out",
+    "avg_minutes": 19.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 19.8
+   },
+   {
+    "player": "Bufkin, Kobe",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Aidoo, Jonas",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Ingram, Harrison",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.02,
+    "exp_missing_minutes": 1.0
+   }
+  ]
+ }
+}

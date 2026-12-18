@@ -1,0 +1,115 @@
+{
+ "id": "espn-401910138",
+ "computed_et": "2026-12-18T03:07",
+ "final": false,
+ "report": "2026-12-17_11_45PM",
+ "cutoff_et": "2026-12-18T18:30",
+ "elo_home_win_prob": 0.77,
+ "inputs": {
+  "elo_diff": 109.6303,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 12.4,
+  "win_pct_last10_diff": 0.3,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -90.9472,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -8.2987,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "DET",
+  "elo": 1602.8,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": 2.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Cunningham, Cade",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Reed, Paul",
+    "status": "Doubtful",
+    "avg_minutes": 25.2,
+    "p_play": 0.019,
+    "exp_missing_minutes": 24.7
+   },
+   {
+    "player": "Green, Javonte",
+    "status": "Doubtful",
+    "avg_minutes": 18.5,
+    "p_play": 0.016,
+    "exp_missing_minutes": 18.2
+   },
+   {
+    "player": "Joe, Isaiah",
+    "status": "Questionable",
+    "avg_minutes": 25.9,
+    "p_play": 0.445,
+    "exp_missing_minutes": 14.4
+   },
+   {
+    "player": "Prince, Taurean",
+    "status": "Out",
+    "avg_minutes": 7.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Onyenso, Ugonna",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "CLE",
+  "elo": 1493.2,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -10.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Austin, Zack",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Diop, Khalifa",
+    "status": "Out",
+    "avg_minutes": 2.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Udeh Jr., Ernest",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Tomlin, Nae'Qwan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

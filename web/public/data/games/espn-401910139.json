@@ -1,0 +1,136 @@
+{
+ "id": "espn-401910139",
+ "computed_et": "2026-12-18T03:07",
+ "final": false,
+ "report": "2026-12-17_11_45PM",
+ "cutoff_et": "2026-12-18T18:00",
+ "elo_home_win_prob": 0.639,
+ "inputs": {
+  "elo_diff": -1.146,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 0.0,
+  "win_pct_last10_diff": -0.2,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -79.2175,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -13.3223,
+  "exp_stars_missing_diff": -0.8189
+ },
+ "home": {
+  "team": "TOR",
+  "elo": 1482.8,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 0.3,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 35.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Battle, Jamison",
+    "status": "Questionable",
+    "avg_minutes": 20.2,
+    "p_play": 0.427,
+    "exp_missing_minutes": 11.6
+   },
+   {
+    "player": "Murray-Boyles, Collin",
+    "status": "Questionable",
+    "avg_minutes": 23.5,
+    "p_play": 0.509,
+    "exp_missing_minutes": 11.6
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   },
+   {
+    "player": "Bradley, Jaden",
+    "status": "Out",
+    "avg_minutes": 5.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.3
+   },
+   {
+    "player": "McCullar Jr., Kevin",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "GSW",
+  "elo": 1484.0,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 0.3,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Melton, De'Anthony",
+    "status": "Questionable",
+    "avg_minutes": 23.4,
+    "p_play": 0.637,
+    "exp_missing_minutes": 8.5
+   },
+   {
+    "player": "Green, Draymond",
+    "status": "Questionable",
+    "avg_minutes": 25.8,
+    "p_play": 0.789,
+    "exp_missing_minutes": 5.4
+   },
+   {
+    "player": "Curry, Stephen",
+    "status": "Questionable",
+    "avg_minutes": 27.4,
+    "p_play": 0.819,
+    "exp_missing_minutes": 5.0
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Moody, Moses",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Porzingis, Kristaps",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
