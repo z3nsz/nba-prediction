@@ -1,8 +1,8 @@
 {
  "id": "espn-401910138",
- "computed_et": "2026-12-18T03:07",
+ "computed_et": "2026-12-18T13:47",
  "final": false,
- "report": "2026-12-17_11_45PM",
+ "report": "2026-12-18_01_45PM",
  "cutoff_et": "2026-12-18T18:30",
  "elo_home_win_prob": 0.77,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -90.9472,
+  "exp_missing_minutes_diff": -94.3567,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -8.2987,
+  "exp_missing_value_diff": -7.8007,
   "exp_stars_missing_diff": -1.0
  },
  "home": {
@@ -37,17 +37,17 @@
    },
    {
     "player": "Reed, Paul",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 25.2,
-    "p_play": 0.019,
-    "exp_missing_minutes": 24.7
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.2
    },
    {
     "player": "Green, Javonte",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 18.5,
-    "p_play": 0.016,
-    "exp_missing_minutes": 18.2
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.5
    },
    {
     "player": "Joe, Isaiah",
@@ -62,6 +62,13 @@
     "avg_minutes": 7.0,
     "p_play": 0.0,
     "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Jones, Isaac",
+    "status": "Out",
+    "avg_minutes": 2.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.6
    },
    {
     "player": "Onyenso, Ugonna",
