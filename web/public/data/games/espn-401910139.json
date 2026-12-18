@@ -1,8 +1,8 @@
 {
  "id": "espn-401910139",
- "computed_et": "2026-12-18T13:47",
- "final": false,
- "report": "2026-12-18_01_45PM",
+ "computed_et": "2026-12-18T18:01",
+ "final": true,
+ "report": "2026-12-18_06_00PM",
  "cutoff_et": "2026-12-18T18:00",
  "elo_home_win_prob": 0.639,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -58.9134,
+  "exp_missing_minutes_diff": -44.1692,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -15.9682,
+  "exp_missing_value_diff": -15.8319,
   "exp_stars_missing_diff": -0.8189
  },
  "home": {
@@ -44,17 +44,10 @@
    },
    {
     "player": "Battle, Jamison",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 20.2,
-    "p_play": 0.427,
-    "exp_missing_minutes": 11.6
-   },
-   {
-    "player": "Murray-Boyles, Collin",
-    "status": "Questionable",
-    "avg_minutes": 23.5,
-    "p_play": 0.509,
-    "exp_missing_minutes": 11.6
+    "p_play": 0.0,
+    "exp_missing_minutes": 20.2
    },
    {
     "player": "Jackson-Davis, Trayce",
@@ -69,6 +62,13 @@
     "avg_minutes": 5.3,
     "p_play": 0.0,
     "exp_missing_minutes": 5.3
+   },
+   {
+    "player": "Murray-Boyles, Collin",
+    "status": "Available",
+    "avg_minutes": 23.5,
+    "p_play": 0.869,
+    "exp_missing_minutes": 3.1
    },
    {
     "player": "McCullar Jr., Kevin",
@@ -98,10 +98,10 @@
    },
    {
     "player": "Melton, De'Anthony",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 23.4,
-    "p_play": 0.637,
-    "exp_missing_minutes": 8.5
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.4
    },
    {
     "player": "Curry, Stephen",

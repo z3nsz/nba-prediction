@@ -1,8 +1,8 @@
 {
  "id": "espn-401910135",
- "computed_et": "2026-12-18T13:47",
- "final": false,
- "report": "2026-12-18_01_45PM",
+ "computed_et": "2026-12-18T18:01",
+ "final": true,
+ "report": "2026-12-18_06_00PM",
  "cutoff_et": "2026-12-18T18:00",
  "elo_home_win_prob": 0.297,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 3.6996,
+  "exp_missing_minutes_diff": 6.8269,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": -4.7932,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_value_diff": -14.4257,
+  "exp_stars_missing_diff": -1.0
  },
  "home": {
   "team": "WAS",
@@ -29,6 +29,13 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Davis, Anthony",
+    "status": "Out",
+    "avg_minutes": 34.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.7
+   },
+   {
     "player": "Champagnie, Justin",
     "status": "Out",
     "avg_minutes": 18.5,
@@ -37,10 +44,10 @@
    },
    {
     "player": "Sarr, Alex",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 26.2,
-    "p_play": 0.512,
-    "exp_missing_minutes": 12.8
+    "p_play": 0.869,
+    "exp_missing_minutes": 3.4
    },
    {
     "player": "Okpara, Felix",
@@ -82,6 +89,13 @@
   "back_to_back": false,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Shamet, Landry",
+    "status": "Out",
+    "avg_minutes": 28.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.4
+   },
    {
     "player": "McBride, Miles",
     "status": "Out",
