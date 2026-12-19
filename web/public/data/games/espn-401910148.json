@@ -1,8 +1,8 @@
 {
  "id": "espn-401910148",
- "computed_et": "2026-12-19T13:16",
+ "computed_et": "2026-12-19T17:01",
  "final": false,
- "report": "2026-12-19_01_15PM",
+ "report": "2026-12-19_05_00PM",
  "cutoff_et": "2026-12-19T20:00",
  "elo_home_win_prob": 0.504,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_minutes_diff": 10.0208,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 13.0751,
+  "exp_stars_missing_diff": 1.0
  },
  "home": {
   "team": "DEN",
@@ -36,25 +36,11 @@
     "exp_missing_minutes": 18.0
    },
    {
-    "player": "Hachimura, Rui",
-    "status": "Questionable",
-    "avg_minutes": 29.5,
-    "p_play": 0.415,
-    "exp_missing_minutes": 17.3
-   },
-   {
-    "player": "Jones Jr., Derrick",
-    "status": "Questionable",
-    "avg_minutes": 27.5,
-    "p_play": 0.507,
-    "exp_missing_minutes": 13.6
-   },
-   {
-    "player": "Dunn, Kris",
-    "status": "Questionable",
-    "avg_minutes": 23.4,
-    "p_play": 0.593,
-    "exp_missing_minutes": 9.5
+    "player": "Hopkins, Bryce",
+    "status": "Out",
+    "avg_minutes": 13.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.4
    },
    {
     "player": "Whitmore, Cam",
@@ -62,6 +48,34 @@
     "avg_minutes": 8.0,
     "p_play": 0.0,
     "exp_missing_minutes": 8.0
+   },
+   {
+    "player": "Holmes II, DaRon",
+    "status": "Out",
+    "avg_minutes": 2.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.8
+   },
+   {
+    "player": "Jones Jr., Derrick",
+    "status": "Available",
+    "avg_minutes": 27.5,
+    "p_play": 0.906,
+    "exp_missing_minutes": 2.6
+   },
+   {
+    "player": "Dunn, Kris",
+    "status": "Available",
+    "avg_minutes": 23.4,
+    "p_play": 0.903,
+    "exp_missing_minutes": 2.3
+   },
+   {
+    "player": "Hachimura, Rui",
+    "status": "Available",
+    "avg_minutes": 29.5,
+    "p_play": 0.934,
+    "exp_missing_minutes": 1.9
    }
   ]
  },
@@ -73,7 +87,43 @@
   "point_diff_last10": 5.0,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Doncic, Luka",
+    "status": "Out",
+    "avg_minutes": 36.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 36.4
+   },
+   {
+    "player": "Thybulle, Matisse",
+    "status": "Questionable",
+    "avg_minutes": 23.5,
+    "p_play": 0.406,
+    "exp_missing_minutes": 13.9
+   },
+   {
+    "player": "Thiero, Adou",
+    "status": "Questionable",
+    "avg_minutes": 8.8,
+    "p_play": 0.512,
+    "exp_missing_minutes": 4.3
+   },
+   {
+    "player": "James, Bronny",
+    "status": "Out",
+    "avg_minutes": 2.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.6
+   },
+   {
+    "player": "Grimes, Quentin",
+    "status": "Available",
+    "avg_minutes": 29.2,
+    "p_play": 0.934,
+    "exp_missing_minutes": 1.9
+   }
+  ]
  }
 }

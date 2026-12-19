@@ -1,8 +1,8 @@
 {
  "id": "espn-401910147",
- "computed_et": "2026-12-19T13:16",
+ "computed_et": "2026-12-19T17:01",
  "final": false,
- "report": "2026-12-19_01_15PM",
+ "report": "2026-12-19_05_00PM",
  "cutoff_et": "2026-12-19T19:00",
  "elo_home_win_prob": 0.715,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": 37.5511,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 0.6811,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -44,10 +44,17 @@
    },
    {
     "player": "de Larrea, Sergio",
-    "status": "Questionable",
+    "status": "Doubtful",
     "avg_minutes": 11.8,
-    "p_play": 0.512,
-    "exp_missing_minutes": 5.7
+    "p_play": 0.019,
+    "exp_missing_minutes": 11.5
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Doubtful",
+    "avg_minutes": 4.6,
+    "p_play": 0.019,
+    "exp_missing_minutes": 4.5
    },
    {
     "player": "Howard, Jett",
@@ -65,9 +72,9 @@
    },
    {
     "player": "Biberovic, Tarik",
-    "status": "Doubtful",
+    "status": "Out",
     "avg_minutes": 0.0,
-    "p_play": 0.019,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
@@ -87,7 +94,78 @@
   "point_diff_last10": 1.7,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wilson, Caleb",
+    "status": "Out",
+    "avg_minutes": 30.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Smith, Jalen",
+    "status": "Doubtful",
+    "avg_minutes": 25.5,
+    "p_play": 0.019,
+    "exp_missing_minutes": 25.0
+   },
+   {
+    "player": "Powell, Norman",
+    "status": "Questionable",
+    "avg_minutes": 29.4,
+    "p_play": 0.483,
+    "exp_missing_minutes": 15.2
+   },
+   {
+    "player": "Sellers, Jaylin",
+    "status": "Out",
+    "avg_minutes": 11.9,
+    "p_play": 0.048,
+    "exp_missing_minutes": 11.3
+   },
+   {
+    "player": "Jones, Tre",
+    "status": "Questionable",
+    "avg_minutes": 20.3,
+    "p_play": 0.445,
+    "exp_missing_minutes": 11.2
+   },
+   {
+    "player": "Awaka, Tobe",
+    "status": "Out",
+    "avg_minutes": 10.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.0
+   },
+   {
+    "player": "Essengue, Noa",
+    "status": "Questionable",
+    "avg_minutes": 13.5,
+    "p_play": 0.512,
+    "exp_missing_minutes": 6.6
+   },
+   {
+    "player": "Peterson, Drew",
+    "status": "Out",
+    "avg_minutes": 5.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.0
+   },
+   {
+    "player": "Williams, Patrick",
+    "status": "Probable",
+    "avg_minutes": 19.9,
+    "p_play": 0.902,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Giddey, Josh",
+    "status": "Probable",
+    "avg_minutes": 28.7,
+    "p_play": 0.932,
+    "exp_missing_minutes": 1.9
+   }
+  ]
  }
 }
