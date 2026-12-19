@@ -1,8 +1,8 @@
 {
  "id": "espn-401910137",
- "computed_et": "2026-12-18T18:01",
- "final": false,
- "report": "2026-12-18_06_00PM",
+ "computed_et": "2026-12-18T20:59",
+ "final": true,
+ "report": "2026-12-18_06_30PM",
  "cutoff_et": "2026-12-18T18:30",
  "elo_home_win_prob": 0.413,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 6.8081,
-  "starters_out_diff": 2.0,
-  "exp_missing_value_diff": 15.9393,
+  "exp_missing_minutes_diff": 21.137,
+  "starters_out_diff": 3.0,
+  "exp_missing_value_diff": 15.6221,
   "exp_stars_missing_diff": 1.9999
  },
  "home": {
@@ -105,10 +105,10 @@
    },
    {
     "player": "Carter Jr., Wendell",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 31.5,
-    "p_play": 0.455,
-    "exp_missing_minutes": 17.1
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.5
    },
    {
     "player": "Bitadze, Goga",
@@ -116,6 +116,13 @@
     "avg_minutes": 18.1,
     "p_play": 0.926,
     "exp_missing_minutes": 1.3
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
    },
    {
     "player": "Nelson, Izaiyah",
@@ -126,13 +133,6 @@
    },
    {
     "player": "Penda, Noah",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
-    "player": "Isaac, Jonathan",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,

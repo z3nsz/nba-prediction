@@ -1,8 +1,8 @@
 {
  "id": "espn-401910143",
- "computed_et": "2026-12-18T18:01",
- "final": false,
- "report": "2026-12-18_06_00PM",
+ "computed_et": "2026-12-18T20:59",
+ "final": true,
+ "report": "2026-12-18_07_00PM",
  "cutoff_et": "2026-12-18T19:00",
  "elo_home_win_prob": 0.74,
  "inputs": {
@@ -111,14 +111,14 @@
     "exp_missing_minutes": 8.8
    },
    {
-    "player": "Simmons, Ben",
+    "player": "Pedulla, Sean",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
     "exp_missing_minutes": 0.0
    },
    {
-    "player": "Pedulla, Sean",
+    "player": "Simmons, Ben",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
