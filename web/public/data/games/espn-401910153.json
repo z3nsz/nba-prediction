@@ -1,0 +1,108 @@
+{
+ "id": "espn-401910153",
+ "computed_et": "2026-12-20T01:08",
+ "final": false,
+ "report": "2026-12-19_11_45PM",
+ "cutoff_et": "2026-12-20T17:00",
+ "elo_home_win_prob": 0.898,
+ "inputs": {
+  "elo_diff": 278.0858,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 15.2,
+  "win_pct_last10_diff": 0.6,
+  "win_pct_last5_diff": 0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 37.3727,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -5.138,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MIA",
+  "elo": 1576.4,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 5.4,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wiggins, Andrew",
+    "status": "Questionable",
+    "avg_minutes": 24.1,
+    "p_play": 0.565,
+    "exp_missing_minutes": 10.5
+   },
+   {
+    "player": "Johnson, Keshad",
+    "status": "Out",
+    "avg_minutes": 3.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.3
+   },
+   {
+    "player": "Mitchell, Davion",
+    "status": "Probable",
+    "avg_minutes": 35.5,
+    "p_play": 0.921,
+    "exp_missing_minutes": 2.8
+   },
+   {
+    "player": "Goldin, Vladislav",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "SAC",
+  "elo": 1298.4,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -9.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Murray, Keegan",
+    "status": "Out",
+    "avg_minutes": 31.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.0
+   },
+   {
+    "player": "Mogbo, Jonathan",
+    "status": "Out",
+    "avg_minutes": 14.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.2
+   },
+   {
+    "player": "Karaban, Alex",
+    "status": "Out",
+    "avg_minutes": 8.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.8
+   },
+   {
+    "player": "Pedulla, Sean",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Simmons, Ben",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

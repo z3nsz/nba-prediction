@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910151",
+ "computed_et": "2026-12-20T01:08",
+ "final": false,
+ "report": "2026-12-19_11_45PM",
+ "cutoff_et": "2026-12-20T15:00",
+ "elo_home_win_prob": 0.625,
+ "inputs": {
+  "elo_diff": -10.9745,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 1.0,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -21.4569,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -7.4426,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "MEM",
+  "elo": 1508.9,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -0.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Boozer, Cameron",
+    "status": "Doubtful",
+    "avg_minutes": 30.3,
+    "p_play": 0.019,
+    "exp_missing_minutes": 29.7
+   },
+   {
+    "player": "Jerome, Ty",
+    "status": "Out",
+    "avg_minutes": 29.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.0
+   },
+   {
+    "player": "Jackson, GG",
+    "status": "Out",
+    "avg_minutes": 15.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Post, Quinten",
+    "status": "Out",
+    "avg_minutes": 9.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.1
+   },
+   {
+    "player": "Lopez, Karim",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Saunders, Richie",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "PHX",
+  "elo": 1519.9,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -1.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Brooks, Dillon",
+    "status": "Doubtful",
+    "avg_minutes": 29.1,
+    "p_play": 0.008,
+    "exp_missing_minutes": 28.9
+   },
+   {
+    "player": "Gillespie, Collin",
+    "status": "Out",
+    "avg_minutes": 25.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.7
+   },
+   {
+    "player": "Kennard, Luke",
+    "status": "Questionable",
+    "avg_minutes": 17.2,
+    "p_play": 0.678,
+    "exp_missing_minutes": 5.5
+   },
+   {
+    "player": "Peat, Koa",
+    "status": "Out",
+    "avg_minutes": 4.4,
+    "p_play": 0.001,
+    "exp_missing_minutes": 4.4
+   },
+   {
+    "player": "Williams, Mark",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

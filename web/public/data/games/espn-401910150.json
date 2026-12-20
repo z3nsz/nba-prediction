@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910150",
+ "computed_et": "2026-12-20T01:08",
+ "final": false,
+ "report": "2026-12-19_11_45PM",
+ "cutoff_et": "2026-12-20T14:30",
+ "elo_home_win_prob": 0.4,
+ "inputs": {
+  "elo_diff": -170.4093,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -9.8,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -91.986,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -13.8684,
+  "exp_stars_missing_diff": -0.9999
+ },
+ "home": {
+  "team": "TOR",
+  "elo": 1486.6,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 1.1,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 35.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Shead, Jamal",
+    "status": "Questionable",
+    "avg_minutes": 23.2,
+    "p_play": 0.427,
+    "exp_missing_minutes": 13.3
+   },
+   {
+    "player": "Battle, Jamison",
+    "status": "Questionable",
+    "avg_minutes": 20.2,
+    "p_play": 0.427,
+    "exp_missing_minutes": 11.6
+   },
+   {
+    "player": "Poeltl, Jakob",
+    "status": "Questionable",
+    "avg_minutes": 25.9,
+    "p_play": 0.63,
+    "exp_missing_minutes": 9.6
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   },
+   {
+    "player": "Bradley, Jaden",
+    "status": "Out",
+    "avg_minutes": 5.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.3
+   }
+  ]
+ },
+ "away": {
+  "team": "HOU",
+  "elo": 1657.0,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 10.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Adams, Steven",
+    "status": "Out",
+    "avg_minutes": 13.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.5
+   },
+   {
+    "player": "Thornton, Bruce",
+    "status": "Out",
+    "avg_minutes": 4.0,
+    "p_play": 0.001,
+    "exp_missing_minutes": 4.0
+   },
+   {
+    "player": "Copeland, Quadir",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Phillips, Julian",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.016,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
