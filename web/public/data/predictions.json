@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-19T19:48",
+ "updated_et": "2026-12-19T20:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -10353,8 +10353,8 @@
    "home": "DEN",
    "away": "LAL",
    "p_home": 0.6012,
-   "final": false,
-   "report": "2026-12-19_07_45PM",
+   "final": true,
+   "report": "2026-12-19_08_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
