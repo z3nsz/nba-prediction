@@ -1,8 +1,8 @@
 {
  "id": "espn-401910163",
- "computed_et": "2026-12-21T17:00",
+ "computed_et": "2026-12-21T18:01",
  "final": false,
- "report": "2026-12-21_05_00PM",
+ "report": "2026-12-21_06_00PM",
  "cutoff_et": "2026-12-21T18:30",
  "elo_home_win_prob": 0.808,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": -1.0,
-  "exp_missing_minutes_diff": 75.0121,
+  "exp_missing_minutes_diff": 78.8173,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": -1.104,
+  "exp_missing_value_diff": -0.0325,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -29,13 +29,6 @@
   "report_known": true,
   "injuries": [
    {
-    "player": "Wiggins, Andrew",
-    "status": "Questionable",
-    "avg_minutes": 24.1,
-    "p_play": 0.565,
-    "exp_missing_minutes": 10.5
-   },
-   {
     "player": "Johnson, Keshad",
     "status": "Out",
     "avg_minutes": 3.3,
@@ -48,6 +41,13 @@
     "avg_minutes": 1.8,
     "p_play": 0.0,
     "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "Wiggins, Andrew",
+    "status": "Available",
+    "avg_minutes": 24.1,
+    "p_play": 0.965,
+    "exp_missing_minutes": 0.8
    },
    {
     "player": "Goldin, Vladislav",
@@ -97,13 +97,6 @@
     "exp_missing_minutes": 10.0
    },
    {
-    "player": "Essengue, Noa",
-    "status": "Questionable",
-    "avg_minutes": 13.5,
-    "p_play": 0.512,
-    "exp_missing_minutes": 6.6
-   },
-   {
     "player": "Peterson, Drew",
     "status": "Out",
     "avg_minutes": 5.0,
@@ -111,11 +104,18 @@
     "exp_missing_minutes": 5.0
    },
    {
+    "player": "Essengue, Noa",
+    "status": "Available",
+    "avg_minutes": 13.5,
+    "p_play": 0.879,
+    "exp_missing_minutes": 1.6
+   },
+   {
     "player": "Claxton, Nic",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 21.1,
-    "p_play": 0.932,
-    "exp_missing_minutes": 1.4
+    "p_play": 0.974,
+    "exp_missing_minutes": 0.5
    }
   ]
  }
