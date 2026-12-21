@@ -1,8 +1,8 @@
 {
  "id": "espn-401910165",
- "computed_et": "2026-12-21T02:48",
+ "computed_et": "2026-12-21T17:00",
  "final": false,
- "report": "2026-12-20_11_45PM",
+ "report": "2026-12-21_05_00PM",
  "cutoff_et": "2026-12-21T19:00",
  "elo_home_win_prob": 0.418,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": -6.1703,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 9.3828,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -26,8 +26,65 @@
   "point_diff_last10": -2.8,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Porter Jr., Michael",
+    "status": "Questionable",
+    "avg_minutes": 33.5,
+    "p_play": 0.483,
+    "exp_missing_minutes": 17.3
+   },
+   {
+    "player": "Matkovic, Karlo",
+    "status": "Out",
+    "avg_minutes": 16.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.0
+   },
+   {
+    "player": "Mathurin, Bennedict",
+    "status": "Out",
+    "avg_minutes": 14.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.5
+   },
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Out",
+    "avg_minutes": 14.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.1
+   },
+   {
+    "player": "Watford, Trendon",
+    "status": "Questionable",
+    "avg_minutes": 17.2,
+    "p_play": 0.556,
+    "exp_missing_minutes": 7.7
+   },
+   {
+    "player": "Johnson, AJ",
+    "status": "Out",
+    "avg_minutes": 6.1,
+    "p_play": 0.017,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   }
+  ]
  },
  "away": {
   "team": "MEM",
@@ -37,7 +94,57 @@
   "point_diff_last10": -1.6,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Jerome, Ty",
+    "status": "Out",
+    "avg_minutes": 29.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.0
+   },
+   {
+    "player": "Jackson, GG",
+    "status": "Out",
+    "avg_minutes": 15.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Boozer, Cameron",
+    "status": "Questionable",
+    "avg_minutes": 30.3,
+    "p_play": 0.512,
+    "exp_missing_minutes": 14.8
+   },
+   {
+    "player": "Post, Quinten",
+    "status": "Out",
+    "avg_minutes": 9.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.1
+   },
+   {
+    "player": "Stewart, Isaiah",
+    "status": "Questionable",
+    "avg_minutes": 19.2,
+    "p_play": 0.578,
+    "exp_missing_minutes": 8.1
+   },
+   {
+    "player": "Lopez, Karim",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Saunders, Richie",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
  }
 }
