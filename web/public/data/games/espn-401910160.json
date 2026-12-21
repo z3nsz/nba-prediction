@@ -1,0 +1,79 @@
+{
+ "id": "espn-401910160",
+ "computed_et": "2026-12-21T02:48",
+ "final": false,
+ "report": "2026-12-20_11_45PM",
+ "cutoff_et": "2026-12-21T18:00",
+ "elo_home_win_prob": 0.536,
+ "inputs": {
+  "elo_diff": -74.599,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -3.6,
+  "win_pct_last10_diff": 0.0,
+  "win_pct_last5_diff": -0.2,
+  "rest_days_diff": -2.0,
+  "back_to_back_diff": -1.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "CLE",
+  "elo": 1491.4,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -7.4,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ },
+ "away": {
+  "team": "NYK",
+  "elo": 1566.0,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -3.8,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Brunson, Jalen",
+    "status": "Out",
+    "avg_minutes": 35.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 35.2
+   },
+   {
+    "player": "Shamet, Landry",
+    "status": "Out",
+    "avg_minutes": 28.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.4
+   },
+   {
+    "player": "McBride, Miles",
+    "status": "Out",
+    "avg_minutes": 18.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.0
+   },
+   {
+    "player": "Diawara, Mohamed",
+    "status": "Out",
+    "avg_minutes": 11.1,
+    "p_play": 0.001,
+    "exp_missing_minutes": 11.1
+   },
+   {
+    "player": "Clarkson, Jordan",
+    "status": "Out",
+    "avg_minutes": 9.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.6
+   }
+  ]
+ }
+}
