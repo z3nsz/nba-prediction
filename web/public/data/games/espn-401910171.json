@@ -1,0 +1,164 @@
+{
+ "id": "espn-401910171",
+ "computed_et": "2026-12-22T05:42",
+ "final": false,
+ "report": "2026-12-21_11_45PM",
+ "cutoff_et": "2026-12-22T21:30",
+ "elo_home_win_prob": 0.62,
+ "inputs": {
+  "elo_diff": -14.9481,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -6.2,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": -1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 45.2801,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 0.5275,
+  "exp_stars_missing_diff": -0.1637
+ },
+ "home": {
+  "team": "GSW",
+  "elo": 1490.7,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -0.5,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Horford, Al",
+    "status": "Questionable",
+    "avg_minutes": 16.4,
+    "p_play": 0.274,
+    "exp_missing_minutes": 11.9
+   },
+   {
+    "player": "Melton, De'Anthony",
+    "status": "Questionable",
+    "avg_minutes": 23.4,
+    "p_play": 0.598,
+    "exp_missing_minutes": 9.4
+   },
+   {
+    "player": "Payton II, Gary",
+    "status": "Questionable",
+    "avg_minutes": 14.8,
+    "p_play": 0.571,
+    "exp_missing_minutes": 6.3
+   },
+   {
+    "player": "Green, Draymond",
+    "status": "Questionable",
+    "avg_minutes": 25.8,
+    "p_play": 0.789,
+    "exp_missing_minutes": 5.4
+   },
+   {
+    "player": "Curry, Stephen",
+    "status": "Questionable",
+    "avg_minutes": 28.1,
+    "p_play": 0.836,
+    "exp_missing_minutes": 4.6
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Moody, Moses",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Porzingis, Kristaps",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "DAL",
+  "elo": 1505.6,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 5.7,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Irving, Kyrie",
+    "status": "Out",
+    "avg_minutes": 30.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Washington, P.J.",
+    "status": "Out",
+    "avg_minutes": 30.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.6
+   },
+   {
+    "player": "Marshall, Naji",
+    "status": "Questionable",
+    "avg_minutes": 23.0,
+    "p_play": 0.397,
+    "exp_missing_minutes": 13.9
+   },
+   {
+    "player": "Howard, Jett",
+    "status": "Out",
+    "avg_minutes": 3.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.7
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Questionable",
+    "avg_minutes": 4.6,
+    "p_play": 0.427,
+    "exp_missing_minutes": 2.7
+   },
+   {
+    "player": "de Larrea, Sergio",
+    "status": "Probable",
+    "avg_minutes": 11.8,
+    "p_play": 0.905,
+    "exp_missing_minutes": 1.1
+   },
+   {
+    "player": "Martin, Caleb",
+    "status": "Available",
+    "avg_minutes": 23.1,
+    "p_play": 0.988,
+    "exp_missing_minutes": 0.3
+   },
+   {
+    "player": "Biberovic, Tarik",
+    "status": "Doubtful",
+    "avg_minutes": 0.0,
+    "p_play": 0.019,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
