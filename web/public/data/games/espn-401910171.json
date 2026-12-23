@@ -1,8 +1,8 @@
 {
  "id": "espn-401910171",
- "computed_et": "2026-12-22T21:11",
- "final": false,
- "report": "2026-12-22_09_00PM",
+ "computed_et": "2026-12-22T21:31",
+ "final": true,
+ "report": "2026-12-22_09_30PM",
  "cutoff_et": "2026-12-22T21:30",
  "elo_home_win_prob": 0.62,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -2.2938,
+  "exp_missing_minutes_diff": -19.8687,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": -5.9443,
+  "exp_missing_value_diff": -5.7211,
   "exp_stars_missing_diff": -1.0
  },
  "home": {
@@ -43,18 +43,18 @@
     "exp_missing_minutes": 25.7
    },
    {
+    "player": "Melton, De'Anthony",
+    "status": "Out",
+    "avg_minutes": 23.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.4
+   },
+   {
     "player": "Horford, Al",
     "status": "Out",
     "avg_minutes": 16.4,
     "p_play": 0.0,
     "exp_missing_minutes": 16.4
-   },
-   {
-    "player": "Melton, De'Anthony",
-    "status": "Questionable",
-    "avg_minutes": 23.4,
-    "p_play": 0.598,
-    "exp_missing_minutes": 9.4
    },
    {
     "player": "Bassey, Charles",
@@ -119,10 +119,17 @@
    },
    {
     "player": "Marshall, Naji",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 23.0,
-    "p_play": 0.397,
-    "exp_missing_minutes": 13.9
+    "p_play": 0.69,
+    "exp_missing_minutes": 7.1
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Out",
+    "avg_minutes": 4.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.6
    },
    {
     "player": "Howard, Jett",
@@ -132,18 +139,11 @@
     "exp_missing_minutes": 3.7
    },
    {
-    "player": "Lawal, Tobi",
-    "status": "Questionable",
-    "avg_minutes": 4.6,
-    "p_play": 0.427,
-    "exp_missing_minutes": 2.7
-   },
-   {
     "player": "de Larrea, Sergio",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 11.8,
-    "p_play": 0.905,
-    "exp_missing_minutes": 1.1
+    "p_play": 0.807,
+    "exp_missing_minutes": 2.3
    },
    {
     "player": "Martin, Caleb",
