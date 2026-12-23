@@ -1,8 +1,8 @@
 {
  "id": "espn-401910181",
- "computed_et": "2026-12-23T02:06",
+ "computed_et": "2026-12-23T14:54",
  "final": false,
- "report": "2026-12-22_11_45PM",
+ "report": "2026-12-23_02_45PM",
  "cutoff_et": "2026-12-23T19:00",
  "elo_home_win_prob": 0.259,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -9.7622,
-  "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 11.2967,
+  "exp_missing_minutes_diff": -21.0544,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 9.81,
   "exp_stars_missing_diff": 0.9999
  },
  "home": {
@@ -29,6 +29,13 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Herro, Tyler",
+    "status": "Out",
+    "avg_minutes": 31.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.6
+   },
+   {
     "player": "Jaquez Jr., Jaime",
     "status": "Out",
     "avg_minutes": 27.7,
@@ -41,13 +48,6 @@
     "avg_minutes": 26.2,
     "p_play": 0.0,
     "exp_missing_minutes": 26.2
-   },
-   {
-    "player": "Herro, Tyler",
-    "status": "Questionable",
-    "avg_minutes": 31.6,
-    "p_play": 0.513,
-    "exp_missing_minutes": 15.4
    },
    {
     "player": "LeVert, Caris",
@@ -84,10 +84,10 @@
    },
    {
     "player": "Shannon Jr, Terrence",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 24.7,
-    "p_play": 0.285,
-    "exp_missing_minutes": 17.7
+    "p_play": 0.0,
+    "exp_missing_minutes": 24.7
    },
    {
     "player": "Beringer, Joan",
@@ -105,10 +105,10 @@
    },
    {
     "player": "Evans, Isaiah",
-    "status": "Out",
+    "status": "Available",
     "avg_minutes": 3.1,
-    "p_play": 0.001,
-    "exp_missing_minutes": 3.1
+    "p_play": 0.673,
+    "exp_missing_minutes": 1.0
    },
    {
     "player": "DiVincenzo, Donte",

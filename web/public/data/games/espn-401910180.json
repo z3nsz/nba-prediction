@@ -1,8 +1,8 @@
 {
  "id": "espn-401910180",
- "computed_et": "2026-12-23T02:06",
+ "computed_et": "2026-12-23T14:54",
  "final": false,
- "report": "2026-12-22_11_45PM",
+ "report": "2026-12-23_02_45PM",
  "cutoff_et": "2026-12-23T19:00",
  "elo_home_win_prob": 0.67,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
+  "exp_missing_minutes_diff": 16.289,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_value_diff": 9.7491,
+  "exp_stars_missing_diff": 0.9999
  },
  "home": {
   "team": "MEM",
@@ -36,18 +36,18 @@
     "exp_missing_minutes": 29.0
    },
    {
-    "player": "Wells, Jaylen",
-    "status": "Doubtful",
-    "avg_minutes": 25.2,
-    "p_play": 0.016,
-    "exp_missing_minutes": 24.8
-   },
-   {
     "player": "Jackson, GG",
     "status": "Out",
     "avg_minutes": 15.0,
     "p_play": 0.0,
     "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Wells, Jaylen",
+    "status": "Questionable",
+    "avg_minutes": 25.2,
+    "p_play": 0.427,
+    "exp_missing_minutes": 14.4
    },
    {
     "player": "Coward, Cedric",
@@ -87,7 +87,50 @@
   "point_diff_last10": -3.1,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 35.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Battle, Jamison",
+    "status": "Questionable",
+    "avg_minutes": 20.4,
+    "p_play": 0.427,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Poeltl, Jakob",
+    "status": "Questionable",
+    "avg_minutes": 25.9,
+    "p_play": 0.63,
+    "exp_missing_minutes": 9.6
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   },
+   {
+    "player": "Bradley, Jaden",
+    "status": "Out",
+    "avg_minutes": 5.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.3
+   }
+  ]
  }
 }
