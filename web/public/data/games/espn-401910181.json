@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910181",
+ "computed_et": "2026-12-23T02:06",
+ "final": false,
+ "report": "2026-12-22_11_45PM",
+ "cutoff_et": "2026-12-23T19:00",
+ "elo_home_win_prob": 0.259,
+ "inputs": {
+  "elo_diff": -282.8556,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -13.4,
+  "win_pct_last10_diff": -0.4,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -9.7622,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": 11.2967,
+  "exp_stars_missing_diff": 0.9999
+ },
+ "home": {
+  "team": "MIL",
+  "elo": 1304.7,
+  "win_pct_last10": 0.2,
+  "win_pct_last5": 0.0,
+  "point_diff_last10": -11.5,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Jaquez Jr., Jaime",
+    "status": "Out",
+    "avg_minutes": 27.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.7
+   },
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Herro, Tyler",
+    "status": "Questionable",
+    "avg_minutes": 31.6,
+    "p_play": 0.513,
+    "exp_missing_minutes": 15.4
+   },
+   {
+    "player": "LeVert, Caris",
+    "status": "Out",
+    "avg_minutes": 11.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.0
+   },
+   {
+    "player": "Ament, Nate",
+    "status": "Questionable",
+    "avg_minutes": 19.1,
+    "p_play": 0.512,
+    "exp_missing_minutes": 9.3
+   }
+  ]
+ },
+ "away": {
+  "team": "MIN",
+  "elo": 1587.6,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 1.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Edwards, Anthony",
+    "status": "Out",
+    "avg_minutes": 33.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.7
+   },
+   {
+    "player": "Shannon Jr, Terrence",
+    "status": "Questionable",
+    "avg_minutes": 24.7,
+    "p_play": 0.285,
+    "exp_missing_minutes": 17.7
+   },
+   {
+    "player": "Beringer, Joan",
+    "status": "Out",
+    "avg_minutes": 17.6,
+    "p_play": 0.046,
+    "exp_missing_minutes": 16.8
+   },
+   {
+    "player": "Hyland, Bones",
+    "status": "Questionable",
+    "avg_minutes": 18.0,
+    "p_play": 0.526,
+    "exp_missing_minutes": 8.5
+   },
+   {
+    "player": "Evans, Isaiah",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.001,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "DiVincenzo, Donte",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

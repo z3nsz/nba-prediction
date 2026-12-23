@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910175",
+ "computed_et": "2026-12-23T02:06",
+ "final": false,
+ "report": "2026-12-22_11_45PM",
+ "cutoff_et": "2026-12-23T18:30",
+ "elo_home_win_prob": 0.835,
+ "inputs": {
+  "elo_diff": 181.7216,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 16.0,
+  "win_pct_last10_diff": 0.5,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 83.5667,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 3.5705,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "BOS",
+  "elo": 1710.3,
+  "win_pct_last10": 0.9,
+  "win_pct_last5": 1.0,
+  "point_diff_last10": 10.1,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Carter, Devin",
+    "status": "Questionable",
+    "avg_minutes": 6.5,
+    "p_play": 0.512,
+    "exp_missing_minutes": 3.2
+   },
+   {
+    "player": "Mitchell, Dillon",
+    "status": "Questionable",
+    "avg_minutes": 4.0,
+    "p_play": 0.512,
+    "exp_missing_minutes": 2.0
+   },
+   {
+    "player": "Williams, Amari",
+    "status": "Questionable",
+    "avg_minutes": 3.0,
+    "p_play": 0.512,
+    "exp_missing_minutes": 1.5
+   },
+   {
+    "player": "Queta, Neemias",
+    "status": "Probable",
+    "avg_minutes": 23.4,
+    "p_play": 0.941,
+    "exp_missing_minutes": 1.4
+   },
+   {
+    "player": "Cenac Jr., Christopher",
+    "status": "Questionable",
+    "avg_minutes": 0.0,
+    "p_play": 0.512,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "POR",
+  "elo": 1528.5,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -5.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Morant, Ja",
+    "status": "Doubtful",
+    "avg_minutes": 30.0,
+    "p_play": 0.006,
+    "exp_missing_minutes": 29.8
+   },
+   {
+    "player": "Lillard, Damian",
+    "status": "Out",
+    "avg_minutes": 29.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.8
+   },
+   {
+    "player": "Krejci, Vit",
+    "status": "Out",
+    "avg_minutes": 11.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.3
+   },
+   {
+    "player": "Youngblood, Chris",
+    "status": "Out",
+    "avg_minutes": 10.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 10.4
+   },
+   {
+    "player": "Williams III, Robert",
+    "status": "Questionable",
+    "avg_minutes": 16.2,
+    "p_play": 0.371,
+    "exp_missing_minutes": 10.2
+   },
+   {
+    "player": "Sharpe, Shaedon",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
