@@ -1,8 +1,8 @@
 {
  "id": "espn-401910179",
- "computed_et": "2026-12-23T18:01",
- "final": false,
- "report": "2026-12-23_06_00PM",
+ "computed_et": "2026-12-23T18:31",
+ "final": true,
+ "report": "2026-12-23_06_30PM",
  "cutoff_et": "2026-12-23T18:30",
  "elo_home_win_prob": 0.439,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -11.3466,
+  "exp_missing_minutes_diff": -32.1376,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -11.3985,
+  "exp_missing_value_diff": -9.6783,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -77,17 +77,17 @@
    },
    {
     "player": "Eason, Tari",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 24.1,
-    "p_play": 0.502,
-    "exp_missing_minutes": 12.0
+    "p_play": 0.94,
+    "exp_missing_minutes": 1.5
    },
    {
     "player": "Smart, Marcus",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 22.3,
-    "p_play": 0.48,
-    "exp_missing_minutes": 11.6
+    "p_play": 0.94,
+    "exp_missing_minutes": 1.3
    }
   ]
  }

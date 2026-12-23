@@ -1,8 +1,8 @@
 {
  "id": "espn-401910175",
- "computed_et": "2026-12-23T18:01",
- "final": false,
- "report": "2026-12-23_06_00PM",
+ "computed_et": "2026-12-23T18:31",
+ "final": true,
+ "report": "2026-12-23_06_30PM",
  "cutoff_et": "2026-12-23T18:30",
  "elo_home_win_prob": 0.835,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.6,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 82.2001,
+  "exp_missing_minutes_diff": 67.9006,
   "starters_out_diff": 2.0,
-  "exp_missing_value_diff": 3.8359,
+  "exp_missing_value_diff": 2.4049,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -29,11 +29,11 @@
   "report_known": true,
   "injuries": [
    {
-    "player": "Carter, Devin",
-    "status": "Questionable",
-    "avg_minutes": 6.5,
-    "p_play": 0.512,
-    "exp_missing_minutes": 3.2
+    "player": "Queta, Neemias",
+    "status": "Available",
+    "avg_minutes": 23.4,
+    "p_play": 0.626,
+    "exp_missing_minutes": 8.7
    },
    {
     "player": "Williams, Amari",
@@ -44,23 +44,23 @@
    },
    {
     "player": "Mitchell, Dillon",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 4.0,
-    "p_play": 0.512,
+    "p_play": 0.504,
     "exp_missing_minutes": 2.0
    },
    {
-    "player": "Queta, Neemias",
-    "status": "Probable",
-    "avg_minutes": 23.4,
-    "p_play": 0.941,
-    "exp_missing_minutes": 1.4
+    "player": "Carter, Devin",
+    "status": "Available",
+    "avg_minutes": 6.5,
+    "p_play": 0.849,
+    "exp_missing_minutes": 1.0
    },
    {
     "player": "Cenac Jr., Christopher",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 0.0,
-    "p_play": 0.512,
+    "p_play": 0.504,
     "exp_missing_minutes": 0.0
    }
   ]
@@ -105,10 +105,10 @@
    },
    {
     "player": "Williams III, Robert",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 16.2,
-    "p_play": 0.371,
-    "exp_missing_minutes": 10.2
+    "p_play": 0.932,
+    "exp_missing_minutes": 1.1
    },
    {
     "player": "Sharpe, Shaedon",
