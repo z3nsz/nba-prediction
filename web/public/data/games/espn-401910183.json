@@ -1,8 +1,8 @@
 {
  "id": "espn-401910183",
- "computed_et": "2026-12-23T19:01",
- "final": false,
- "report": "2026-12-23_07_00PM",
+ "computed_et": "2026-12-23T20:01",
+ "final": true,
+ "report": "2026-12-23_08_00PM",
  "cutoff_et": "2026-12-23T20:00",
  "elo_home_win_prob": 0.742,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 42.6971,
+  "exp_missing_minutes_diff": 23.2687,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": 2.0087,
+  "exp_missing_value_diff": 1.1787,
   "exp_stars_missing_diff": 1.0
  },
  "home": {
@@ -90,11 +90,11 @@
     "exp_missing_minutes": 21.0
    },
    {
-    "player": "Oubre Jr., Kelly",
-    "status": "Questionable",
-    "avg_minutes": 26.3,
-    "p_play": 0.372,
-    "exp_missing_minutes": 16.5
+    "player": "Smith, Braden",
+    "status": "Out",
+    "avg_minutes": 14.3,
+    "p_play": 0.001,
+    "exp_missing_minutes": 14.3
    },
    {
     "player": "Sheppard, Ben",
@@ -105,31 +105,31 @@
    },
    {
     "player": "Zubac, Ivica",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 26.0,
-    "p_play": 0.661,
-    "exp_missing_minutes": 8.8
-   },
-   {
-    "player": "McConnell, T.J.",
-    "status": "Questionable",
-    "avg_minutes": 14.9,
-    "p_play": 0.616,
-    "exp_missing_minutes": 5.7
-   },
-   {
-    "player": "Smith, Braden",
-    "status": "Questionable",
-    "avg_minutes": 14.3,
-    "p_play": 0.652,
-    "exp_missing_minutes": 5.0
+    "p_play": 0.884,
+    "exp_missing_minutes": 3.0
    },
    {
     "player": "Furphy, Johnny",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 8.5,
-    "p_play": 0.456,
-    "exp_missing_minutes": 4.6
+    "p_play": 0.804,
+    "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "McConnell, T.J.",
+    "status": "Available",
+    "avg_minutes": 14.9,
+    "p_play": 0.894,
+    "exp_missing_minutes": 1.6
+   },
+   {
+    "player": "Oubre Jr., Kelly",
+    "status": "Available",
+    "avg_minutes": 26.3,
+    "p_play": 0.975,
+    "exp_missing_minutes": 0.7
    }
   ]
  }
