@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25T13:31",
+ "updated_et": "2026-12-25T14:43",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -11379,7 +11379,7 @@
    "away": "PHI",
    "p_home": 0.655,
    "final": false,
-   "report": "2026-12-25_01_30PM",
+   "report": "2026-12-25_02_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11402,9 +11402,9 @@
    "tip_off_et": "2026-12-25T20:00",
    "home": "MIN",
    "away": "OKC",
-   "p_home": 0.567,
+   "p_home": 0.5399,
    "final": false,
-   "report": "2026-12-25_01_30PM",
+   "report": "2026-12-25_02_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11415,9 +11415,9 @@
     "win_pct_last5_diff": 0.0032,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": 0.0894,
-    "starters_out_diff": 0.0606,
-    "exp_missing_value_diff": -0.1116,
+    "exp_missing_minutes_diff": -0.0056,
+    "starters_out_diff": 0.0303,
+    "exp_missing_value_diff": -0.0959,
     "exp_stars_missing_diff": -0.039
    }
   },
@@ -11429,7 +11429,7 @@
    "away": "DEN",
    "p_home": 0.4179,
    "final": false,
-   "report": "2026-12-25_01_30PM",
+   "report": "2026-12-25_02_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
