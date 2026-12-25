@@ -1,8 +1,8 @@
 {
  "id": "espn-401909097",
- "computed_et": "2026-12-25T00:49",
- "final": false,
- "report": "2026-12-24_11_45PM",
+ "computed_et": "2026-12-25T11:01",
+ "final": true,
+ "report": "2026-12-25_11_00AM",
  "cutoff_et": "2026-12-25T11:00",
  "elo_home_win_prob": 0.378,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -10.608,
+  "exp_missing_minutes_diff": -4.9777,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 5.6775,
+  "exp_missing_value_diff": 5.3129,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -51,10 +51,10 @@
    },
    {
     "player": "Clarkson, Jordan",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 9.6,
-    "p_play": 0.366,
-    "exp_missing_minutes": 6.1
+    "p_play": 0.952,
+    "exp_missing_minutes": 0.5
    }
   ]
  },
