@@ -1,8 +1,8 @@
 {
  "id": "espn-401909101",
- "computed_et": "2026-12-25T14:43",
+ "computed_et": "2026-12-25T16:01",
  "final": false,
- "report": "2026-12-25_02_30PM",
+ "report": "2026-12-25_04_00PM",
  "cutoff_et": "2026-12-25T21:30",
  "elo_home_win_prob": 0.468,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 26.2557,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": -4.7801,
+  "exp_missing_minutes_diff": 55.6297,
+  "starters_out_diff": 1.0,
+  "exp_missing_value_diff": -6.2583,
   "exp_stars_missing_diff": -0.1562
  },
  "home": {
@@ -82,6 +82,13 @@
   "back_to_back": false,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Hachimura, Rui",
+    "status": "Out",
+    "avg_minutes": 29.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.4
+   },
    {
     "player": "DeRozan, DeMar",
     "status": "Out",

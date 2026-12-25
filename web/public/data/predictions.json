@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25T14:43",
+ "updated_et": "2026-12-25T16:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -14,11 +14,11 @@
   ]
  },
  "record": {
-  "games": 449,
-  "correct": 288,
-  "accuracy": 0.6414,
-  "log_loss": 0.6341,
-  "brier": 0.2225
+  "games": 450,
+  "correct": 289,
+  "accuracy": 0.6422,
+  "log_loss": 0.6338,
+  "brier": 0.2223
  },
  "games": [
   {
@@ -11330,8 +11330,8 @@
    "p_home": 0.3861,
    "final": true,
    "report": "2026-12-25_11_00AM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 91,
+   "away_score": 93,
    "contributions": {
     "elo_diff": -0.9131,
     "home_court": 0.2167,
@@ -11377,9 +11377,9 @@
    "tip_off_et": "2026-12-25T17:00",
    "home": "LAL",
    "away": "PHI",
-   "p_home": 0.655,
-   "final": false,
-   "report": "2026-12-25_02_30PM",
+   "p_home": 0.6553,
+   "final": true,
+   "report": "2026-12-25_04_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11390,9 +11390,9 @@
     "win_pct_last5_diff": -0.0096,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.0328,
+    "exp_missing_minutes_diff": -0.0308,
     "starters_out_diff": 0.0,
-    "exp_missing_value_diff": -0.1349,
+    "exp_missing_value_diff": -0.1358,
     "exp_stars_missing_diff": -0.039
    }
   },
@@ -11404,7 +11404,7 @@
    "away": "OKC",
    "p_home": 0.5399,
    "final": false,
-   "report": "2026-12-25_02_30PM",
+   "report": "2026-12-25_04_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11427,9 +11427,9 @@
    "tip_off_et": "2026-12-25T22:30",
    "home": "GSW",
    "away": "DEN",
-   "p_home": 0.4179,
+   "p_home": 0.4529,
    "final": false,
-   "report": "2026-12-25_02_30PM",
+   "report": "2026-12-25_04_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11440,9 +11440,9 @@
     "win_pct_last5_diff": 0.0064,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": 0.125,
-    "starters_out_diff": 0.0,
-    "exp_missing_value_diff": -0.0905,
+    "exp_missing_minutes_diff": 0.2649,
+    "starters_out_diff": 0.0303,
+    "exp_missing_value_diff": -0.1185,
     "exp_stars_missing_diff": -0.0061
    }
   }

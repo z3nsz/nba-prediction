@@ -1,8 +1,8 @@
 {
  "id": "espn-401909099",
- "computed_et": "2026-12-25T14:43",
- "final": false,
- "report": "2026-12-25_02_30PM",
+ "computed_et": "2026-12-25T16:01",
+ "final": true,
+ "report": "2026-12-25_04_00PM",
  "cutoff_et": "2026-12-25T16:00",
  "elo_home_win_prob": 0.792,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.6,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -6.8859,
+  "exp_missing_minutes_diff": -6.4619,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": -7.1275,
+  "exp_missing_value_diff": -7.1741,
   "exp_stars_missing_diff": -1.0
  },
  "home": {
@@ -70,10 +70,10 @@
    },
    {
     "player": "Bona, Adem",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 14.5,
-    "p_play": 0.933,
-    "exp_missing_minutes": 1.0
+    "p_play": 0.903,
+    "exp_missing_minutes": 1.4
    },
    {
     "player": "James, LeBron",
