@@ -1,0 +1,94 @@
+{
+ "id": "espn-401909099",
+ "computed_et": "2026-12-25T00:49",
+ "final": false,
+ "report": "2026-12-24_11_45PM",
+ "cutoff_et": "2026-12-25T16:00",
+ "elo_home_win_prob": 0.792,
+ "inputs": {
+  "elo_diff": 132.5901,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 14.4,
+  "win_pct_last10_diff": 0.4,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -6.8859,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -7.1275,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "LAL",
+  "elo": 1623.5,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 1.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Doncic, Luka",
+    "status": "Out",
+    "avg_minutes": 35.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 35.8
+   },
+   {
+    "player": "Thiero, Adou",
+    "status": "Available",
+    "avg_minutes": 9.3,
+    "p_play": 0.754,
+    "exp_missing_minutes": 2.3
+   },
+   {
+    "player": "Grimes, Quentin",
+    "status": "Available",
+    "avg_minutes": 28.9,
+    "p_play": 0.94,
+    "exp_missing_minutes": 1.7
+   }
+  ]
+ },
+ "away": {
+  "team": "PHI",
+  "elo": 1490.9,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -12.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Embiid, Joel",
+    "status": "Out",
+    "avg_minutes": 31.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.8
+   },
+   {
+    "player": "Bona, Adem",
+    "status": "Probable",
+    "avg_minutes": 14.5,
+    "p_play": 0.933,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "James, LeBron",
+    "status": "Probable",
+    "avg_minutes": 32.9,
+    "p_play": 0.995,
+    "exp_missing_minutes": 0.2
+   },
+   {
+    "player": "Hukporti, Ariel",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

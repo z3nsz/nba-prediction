@@ -1,0 +1,108 @@
+{
+ "id": "espn-401909101",
+ "computed_et": "2026-12-25T00:49",
+ "final": false,
+ "report": "2026-12-24_11_45PM",
+ "cutoff_et": "2026-12-25T21:30",
+ "elo_home_win_prob": 0.468,
+ "inputs": {
+  "elo_diff": -122.0176,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -2.7,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 26.2557,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -4.7801,
+  "exp_stars_missing_diff": -0.1562
+ },
+ "home": {
+  "team": "GSW",
+  "elo": 1469.8,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": 0.0,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Melton, De'Anthony",
+    "status": "Out",
+    "avg_minutes": 23.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.4
+   },
+   {
+    "player": "Curry, Stephen",
+    "status": "Questionable",
+    "avg_minutes": 28.2,
+    "p_play": 0.844,
+    "exp_missing_minutes": 4.4
+   },
+   {
+    "player": "Green, Draymond",
+    "status": "Probable",
+    "avg_minutes": 26.0,
+    "p_play": 0.953,
+    "exp_missing_minutes": 1.2
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Moody, Moses",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Porzingis, Kristaps",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "DEN",
+  "elo": 1591.8,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 2.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "DeRozan, DeMar",
+    "status": "Out",
+    "avg_minutes": 20.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 20.7
+   },
+   {
+    "player": "Brazile, Trevon",
+    "status": "Out",
+    "avg_minutes": 18.0,
+    "p_play": 0.001,
+    "exp_missing_minutes": 18.0
+   },
+   {
+    "player": "Jones, Spencer",
+    "status": "Out",
+    "avg_minutes": 16.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.6
+   }
+  ]
+ }
+}
