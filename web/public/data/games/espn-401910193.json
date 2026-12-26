@@ -1,8 +1,8 @@
 {
  "id": "espn-401910193",
- "computed_et": "2026-12-26T12:01",
+ "computed_et": "2026-12-26T13:46",
  "final": false,
- "report": "2026-12-26_12_00PM",
+ "report": "2026-12-26_01_45PM",
  "cutoff_et": "2026-12-26T19:00",
  "elo_home_win_prob": 0.66,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -33.9293,
+  "exp_missing_minutes_diff": -25.3161,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -0.7197,
+  "exp_missing_value_diff": -0.7262,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -43,11 +43,11 @@
     "exp_missing_minutes": 30.6
    },
    {
-    "player": "Marshall, Naji",
-    "status": "Questionable",
-    "avg_minutes": 22.6,
-    "p_play": 0.371,
-    "exp_missing_minutes": 14.2
+    "player": "Lawal, Tobi",
+    "status": "Doubtful",
+    "avg_minutes": 4.6,
+    "p_play": 0.019,
+    "exp_missing_minutes": 4.5
    },
    {
     "player": "Howard, Jett",
@@ -57,11 +57,11 @@
     "exp_missing_minutes": 3.7
    },
    {
-    "player": "Lawal, Tobi",
-    "status": "Questionable",
-    "avg_minutes": 4.6,
-    "p_play": 0.427,
-    "exp_missing_minutes": 2.6
+    "player": "Marshall, Naji",
+    "status": "Probable",
+    "avg_minutes": 22.6,
+    "p_play": 0.836,
+    "exp_missing_minutes": 3.7
    },
    {
     "player": "Martin, Caleb",
@@ -72,9 +72,9 @@
    },
    {
     "player": "Biberovic, Tarik",
-    "status": "Questionable",
+    "status": "Probable",
     "avg_minutes": 0.0,
-    "p_play": 0.427,
+    "p_play": 0.905,
     "exp_missing_minutes": 0.0
    },
    {
