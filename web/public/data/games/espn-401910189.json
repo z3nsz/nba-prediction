@@ -1,8 +1,8 @@
 {
  "id": "espn-401910189",
- "computed_et": "2026-12-26T14:31",
- "final": false,
- "report": "2026-12-26_02_30PM",
+ "computed_et": "2026-12-26T16:01",
+ "final": true,
+ "report": "2026-12-26_04_00PM",
  "cutoff_et": "2026-12-26T16:00",
  "elo_home_win_prob": 0.462,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -20.0217,
+  "exp_missing_minutes_diff": 3.6633,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": 3.9561,
+  "exp_missing_value_diff": 2.5888,
   "exp_stars_missing_diff": 1.0
  },
  "home": {
@@ -104,11 +104,25 @@
     "exp_missing_minutes": 21.0
    },
    {
+    "player": "Smith, Braden",
+    "status": "Out",
+    "avg_minutes": 14.3,
+    "p_play": 0.001,
+    "exp_missing_minutes": 14.3
+   },
+   {
     "player": "Sheppard, Ben",
     "status": "Out",
     "avg_minutes": 12.0,
     "p_play": 0.0,
     "exp_missing_minutes": 12.0
+   },
+   {
+    "player": "Brown, Kobe",
+    "status": "Out",
+    "avg_minutes": 9.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.4
    }
   ]
  }
