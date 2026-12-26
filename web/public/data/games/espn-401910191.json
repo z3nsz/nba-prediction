@@ -1,0 +1,136 @@
+{
+ "id": "espn-401910191",
+ "computed_et": "2026-12-26T07:51",
+ "final": false,
+ "report": "2026-12-25_11_45PM",
+ "cutoff_et": "2026-12-26T18:00",
+ "elo_home_win_prob": 0.706,
+ "inputs": {
+  "elo_diff": 52.028,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 12.5,
+  "win_pct_last10_diff": 0.2,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 1.172,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 5.1726,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "ORL",
+  "elo": 1519.0,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 6.2,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wagner, Franz",
+    "status": "Out",
+    "avg_minutes": 35.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 35.6
+   },
+   {
+    "player": "Banchero, Paolo",
+    "status": "Out",
+    "avg_minutes": 33.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.5
+   },
+   {
+    "player": "Bitadze, Goga",
+    "status": "Out",
+    "avg_minutes": 18.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.9
+   },
+   {
+    "player": "Richardson, Jase",
+    "status": "Questionable",
+    "avg_minutes": 14.5,
+    "p_play": 0.513,
+    "exp_missing_minutes": 7.1
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "TOR",
+  "elo": 1467.0,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -6.3,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 35.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Battle, Jamison",
+    "status": "Questionable",
+    "avg_minutes": 20.4,
+    "p_play": 0.427,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Poeltl, Jakob",
+    "status": "Questionable",
+    "avg_minutes": 25.9,
+    "p_play": 0.63,
+    "exp_missing_minutes": 9.6
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   },
+   {
+    "player": "Bradley, Jaden",
+    "status": "Out",
+    "avg_minutes": 5.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.3
+   }
+  ]
+ }
+}

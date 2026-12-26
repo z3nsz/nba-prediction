@@ -1,0 +1,129 @@
+{
+ "id": "espn-401910193",
+ "computed_et": "2026-12-26T07:51",
+ "final": false,
+ "report": "2026-12-25_11_45PM",
+ "cutoff_et": "2026-12-26T19:00",
+ "elo_home_win_prob": 0.66,
+ "inputs": {
+  "elo_diff": 15.1831,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 5.5,
+  "win_pct_last10_diff": 0.0,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -33.9293,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -0.7197,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "DAL",
+  "elo": 1524.0,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 5.0,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Irving, Kyrie",
+    "status": "Out",
+    "avg_minutes": 30.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Washington, P.J.",
+    "status": "Out",
+    "avg_minutes": 30.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.6
+   },
+   {
+    "player": "Marshall, Naji",
+    "status": "Questionable",
+    "avg_minutes": 22.6,
+    "p_play": 0.371,
+    "exp_missing_minutes": 14.2
+   },
+   {
+    "player": "Howard, Jett",
+    "status": "Out",
+    "avg_minutes": 3.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.7
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Questionable",
+    "avg_minutes": 4.6,
+    "p_play": 0.427,
+    "exp_missing_minutes": 2.6
+   },
+   {
+    "player": "Martin, Caleb",
+    "status": "Available",
+    "avg_minutes": 23.5,
+    "p_play": 0.988,
+    "exp_missing_minutes": 0.3
+   },
+   {
+    "player": "Biberovic, Tarik",
+    "status": "Questionable",
+    "avg_minutes": 0.0,
+    "p_play": 0.427,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "PHX",
+  "elo": 1508.8,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": -0.5,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Brooks, Dillon",
+    "status": "Out",
+    "avg_minutes": 29.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.1
+   },
+   {
+    "player": "Gillespie, Collin",
+    "status": "Questionable",
+    "avg_minutes": 25.7,
+    "p_play": 0.427,
+    "exp_missing_minutes": 14.7
+   },
+   {
+    "player": "Peat, Koa",
+    "status": "Out",
+    "avg_minutes": 4.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.4
+   },
+   {
+    "player": "Williams, Mark",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
