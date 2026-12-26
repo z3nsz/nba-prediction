@@ -1,8 +1,8 @@
 {
  "id": "espn-401910193",
- "computed_et": "2026-12-26T16:01",
+ "computed_et": "2026-12-26T17:01",
  "final": false,
- "report": "2026-12-26_04_00PM",
+ "report": "2026-12-26_05_00PM",
  "cutoff_et": "2026-12-26T19:00",
  "elo_home_win_prob": 0.66,
  "inputs": {
@@ -71,17 +71,17 @@
     "exp_missing_minutes": 0.3
    },
    {
-    "player": "Lively II, Dereck",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
-   },
-   {
     "player": "Biberovic, Tarik",
     "status": "Probable",
     "avg_minutes": 0.0,
     "p_play": 0.905,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
     "exp_missing_minutes": 0.0
    }
   ]

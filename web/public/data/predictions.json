@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-26T16:01",
+ "updated_et": "2026-12-26T17:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -11528,8 +11528,8 @@
    "home": "BKN",
    "away": "NOP",
    "p_home": 0.5929,
-   "final": false,
-   "report": "2026-12-26_04_00PM",
+   "final": true,
+   "report": "2026-12-26_05_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11554,7 +11554,7 @@
    "away": "TOR",
    "p_home": 0.6354,
    "final": false,
-   "report": "2026-12-26_04_00PM",
+   "report": "2026-12-26_05_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11579,7 +11579,7 @@
    "away": "DET",
    "p_home": 0.4933,
    "final": false,
-   "report": "2026-12-26_04_00PM",
+   "report": "2026-12-26_05_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11604,7 +11604,7 @@
    "away": "PHX",
    "p_home": 0.5505,
    "final": false,
-   "report": "2026-12-26_04_00PM",
+   "report": "2026-12-26_05_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11629,7 +11629,7 @@
    "away": "MEM",
    "p_home": 0.4192,
    "final": false,
-   "report": "2026-12-26_04_00PM",
+   "report": "2026-12-26_05_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
