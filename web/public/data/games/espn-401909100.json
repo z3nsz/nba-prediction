@@ -1,8 +1,8 @@
 {
  "id": "espn-401909100",
- "computed_et": "2026-12-25T16:01",
- "final": false,
- "report": "2026-12-25_04_00PM",
+ "computed_et": "2026-12-25T19:01",
+ "final": true,
+ "report": "2026-12-25_07_00PM",
  "cutoff_et": "2026-12-25T19:00",
  "elo_home_win_prob": 0.661,
  "inputs": {
@@ -65,9 +65,9 @@
    },
    {
     "player": "DiVincenzo, Donte",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 0.0,
-    "p_play": 0.597,
+    "p_play": 0.943,
     "exp_missing_minutes": 0.0
    }
   ]
