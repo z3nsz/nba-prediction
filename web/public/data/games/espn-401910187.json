@@ -1,8 +1,8 @@
 {
  "id": "espn-401910187",
- "computed_et": "2026-12-26T07:51",
- "final": false,
- "report": "2026-12-25_11_45PM",
+ "computed_et": "2026-12-26T12:01",
+ "final": true,
+ "report": "2026-12-26_12_00PM",
  "cutoff_et": "2026-12-26T12:00",
  "elo_home_win_prob": 0.366,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 16.0732,
-  "starters_out_diff": 1.0,
-  "exp_missing_value_diff": -2.616,
-  "exp_stars_missing_diff": -0.1866
+  "exp_missing_minutes_diff": -39.8152,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -8.75,
+  "exp_stars_missing_diff": -1.0
  },
  "home": {
   "team": "WAS",
@@ -29,6 +29,20 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Davis, Anthony",
+    "status": "Out",
+    "avg_minutes": 34.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.6
+   },
+   {
+    "player": "George, Kyshawn",
+    "status": "Out",
+    "avg_minutes": 33.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.8
+   },
+   {
     "player": "Champagnie, Justin",
     "status": "Out",
     "avg_minutes": 18.5,
@@ -36,18 +50,11 @@
     "exp_missing_minutes": 18.5
    },
    {
-    "player": "George, Kyshawn",
+    "player": "Ayton, Deandre",
     "status": "Questionable",
-    "avg_minutes": 33.8,
-    "p_play": 0.618,
-    "exp_missing_minutes": 12.9
-   },
-   {
-    "player": "Davis, Anthony",
-    "status": "Questionable",
-    "avg_minutes": 34.6,
-    "p_play": 0.813,
-    "exp_missing_minutes": 6.5
+    "avg_minutes": 12.8,
+    "p_play": 0.465,
+    "exp_missing_minutes": 6.9
    },
    {
     "player": "Vukcevic, Tristan",
