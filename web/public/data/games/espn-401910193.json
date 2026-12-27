@@ -1,8 +1,8 @@
 {
  "id": "espn-401910193",
- "computed_et": "2026-12-26T18:01",
- "final": false,
- "report": "2026-12-26_06_00PM",
+ "computed_et": "2026-12-26T19:01",
+ "final": true,
+ "report": "2026-12-26_07_00PM",
  "cutoff_et": "2026-12-26T19:00",
  "elo_home_win_prob": 0.66,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -25.3161,
+  "exp_missing_minutes_diff": -25.9299,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -0.7262,
+  "exp_missing_value_diff": -0.9576,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -105,10 +105,10 @@
    },
    {
     "player": "Gillespie, Collin",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 25.7,
-    "p_play": 0.427,
-    "exp_missing_minutes": 14.7
+    "p_play": 0.719,
+    "exp_missing_minutes": 7.2
    },
    {
     "player": "Peat, Koa",
@@ -116,6 +116,20 @@
     "avg_minutes": 4.4,
     "p_play": 0.0,
     "exp_missing_minutes": 4.4
+   },
+   {
+    "player": "Spencer, Pat",
+    "status": "Out",
+    "avg_minutes": 3.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.9
+   },
+   {
+    "player": "Timme, Drew",
+    "status": "Out",
+    "avg_minutes": 3.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.0
    },
    {
     "player": "Williams, Mark",
