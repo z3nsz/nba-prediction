@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-26T21:28",
+ "updated_et": "2026-12-26T21:31",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -11628,8 +11628,8 @@
    "home": "LAC",
    "away": "MEM",
    "p_home": 0.4192,
-   "final": false,
-   "report": "2026-12-26_09_15PM",
+   "final": true,
+   "report": "2026-12-26_09_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
