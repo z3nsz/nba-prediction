@@ -1,8 +1,8 @@
 {
  "id": "espn-401910197",
- "computed_et": "2026-12-27T04:22",
+ "computed_et": "2026-12-27T13:49",
  "final": false,
- "report": "2026-12-26_11_45PM",
+ "report": "2026-12-27_01_45PM",
  "cutoff_et": "2026-12-27T17:00",
  "elo_home_win_prob": 0.664,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
+  "exp_missing_minutes_diff": 93.7165,
+  "starters_out_diff": 2.0,
+  "exp_missing_value_diff": 2.3534,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -37,7 +37,36 @@
   "point_diff_last10": 5.4,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Reid, Naz",
+    "status": "Out",
+    "avg_minutes": 33.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.2
+   },
+   {
+    "player": "Diabate, Moussa",
+    "status": "Out",
+    "avg_minutes": 29.6,
+    "p_play": 0.021,
+    "exp_missing_minutes": 29.0
+   },
+   {
+    "player": "White, Coby",
+    "status": "Out",
+    "avg_minutes": 25.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.5
+   },
+   {
+    "player": "Knueppel, Kon",
+    "status": "Out",
+    "avg_minutes": 6.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.0
+   }
+  ]
  }
 }

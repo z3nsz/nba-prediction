@@ -1,8 +1,8 @@
 {
  "id": "espn-401910204",
- "computed_et": "2026-12-27T04:22",
+ "computed_et": "2026-12-27T13:49",
  "final": false,
- "report": "2026-12-26_11_45PM",
+ "report": "2026-12-27_01_45PM",
  "cutoff_et": "2026-12-27T19:30",
  "elo_home_win_prob": 0.486,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 2.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 118.9926,
+  "exp_missing_minutes_diff": 121.4925,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 7.3156,
+  "exp_missing_value_diff": 7.5638,
   "exp_stars_missing_diff": 0.9633
  },
  "home": {
@@ -123,6 +123,13 @@
     "avg_minutes": 32.1,
     "p_play": 0.621,
     "exp_missing_minutes": 12.2
+   },
+   {
+    "player": "Zikarsky, Rocco",
+    "status": "Out",
+    "avg_minutes": 2.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 2.5
    }
   ]
  }

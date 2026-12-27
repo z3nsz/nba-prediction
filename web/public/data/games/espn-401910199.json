@@ -1,8 +1,8 @@
 {
  "id": "espn-401910199",
- "computed_et": "2026-12-27T04:22",
+ "computed_et": "2026-12-27T13:49",
  "final": false,
- "report": "2026-12-26_11_45PM",
+ "report": "2026-12-27_01_45PM",
  "cutoff_et": "2026-12-27T17:00",
  "elo_home_win_prob": 0.866,
  "inputs": {
@@ -13,10 +13,10 @@
   "win_pct_last5_diff": 0.6,
   "rest_days_diff": -3.0,
   "back_to_back_diff": -1.0,
-  "exp_missing_minutes_diff": 0.0,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 0.0,
-  "exp_stars_missing_diff": 0.0
+  "exp_missing_minutes_diff": -9.4873,
+  "starters_out_diff": -2.0,
+  "exp_missing_value_diff": -13.3588,
+  "exp_stars_missing_diff": -1.9999
  },
  "home": {
   "team": "ORL",
@@ -26,8 +26,65 @@
   "point_diff_last10": 6.4,
   "rest_days": 1.0,
   "back_to_back": true,
-  "report_known": false,
-  "injuries": []
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Wagner, Franz",
+    "status": "Out",
+    "avg_minutes": 35.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 35.6
+   },
+   {
+    "player": "Banchero, Paolo",
+    "status": "Out",
+    "avg_minutes": 33.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.5
+   },
+   {
+    "player": "Bitadze, Goga",
+    "status": "Out",
+    "avg_minutes": 18.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.9
+   },
+   {
+    "player": "Richardson, Jase",
+    "status": "Out",
+    "avg_minutes": 14.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.5
+   },
+   {
+    "player": "Porter Jr., Kevin",
+    "status": "Questionable",
+    "avg_minutes": 17.1,
+    "p_play": 0.478,
+    "exp_missing_minutes": 8.9
+   },
+   {
+    "player": "Isaac, Jonathan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Nelson, Izaiyah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Penda, Noah",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
  },
  "away": {
   "team": "MIL",
@@ -68,13 +125,6 @@
     "exp_missing_minutes": 17.9
    },
    {
-    "player": "Ware, Kel'el",
-    "status": "Questionable",
-    "avg_minutes": 23.4,
-    "p_play": 0.427,
-    "exp_missing_minutes": 13.4
-   },
-   {
     "player": "Jones, Kam",
     "status": "Out",
     "avg_minutes": 1.0,
@@ -83,10 +133,17 @@
    },
    {
     "player": "LeVert, Caris",
-    "status": "Probable",
+    "status": "Available",
     "avg_minutes": 11.0,
-    "p_play": 0.96,
-    "exp_missing_minutes": 0.4
+    "p_play": 0.936,
+    "exp_missing_minutes": 0.7
+   },
+   {
+    "player": "Ware, Kel'el",
+    "status": "Available",
+    "avg_minutes": 23.4,
+    "p_play": 0.971,
+    "exp_missing_minutes": 0.7
    }
   ]
  }
