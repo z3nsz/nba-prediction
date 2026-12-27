@@ -1,0 +1,43 @@
+{
+ "id": "espn-401910201",
+ "computed_et": "2026-12-27T04:22",
+ "final": false,
+ "report": "2026-12-26_11_45PM",
+ "cutoff_et": "2026-12-27T18:00",
+ "elo_home_win_prob": 0.758,
+ "inputs": {
+  "elo_diff": 98.0446,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 3.9,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "DET",
+  "elo": 1610.8,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -2.7,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ },
+ "away": {
+  "team": "POR",
+  "elo": 1512.8,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -6.6,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ }
+}

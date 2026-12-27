@@ -1,0 +1,65 @@
+{
+ "id": "espn-401910198",
+ "computed_et": "2026-12-27T04:22",
+ "final": false,
+ "report": "2026-12-26_11_45PM",
+ "cutoff_et": "2026-12-27T17:00",
+ "elo_home_win_prob": 0.793,
+ "inputs": {
+  "elo_diff": 133.7082,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -6.0,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 1.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "NYK",
+  "elo": 1526.9,
+  "win_pct_last10": 0.3,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -2.7,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "McBride, Miles",
+    "status": "Out",
+    "avg_minutes": 18.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 18.0
+   },
+   {
+    "player": "Shamet, Landry",
+    "status": "Questionable",
+    "avg_minutes": 28.4,
+    "p_play": 0.507,
+    "exp_missing_minutes": 14.0
+   },
+   {
+    "player": "Diawara, Mohamed",
+    "status": "Out",
+    "avg_minutes": 11.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.1
+   }
+  ]
+ },
+ "away": {
+  "team": "BKN",
+  "elo": 1393.2,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 3.3,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ }
+}

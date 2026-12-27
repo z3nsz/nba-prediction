@@ -1,0 +1,93 @@
+{
+ "id": "espn-401910199",
+ "computed_et": "2026-12-27T04:22",
+ "final": false,
+ "report": "2026-12-26_11_45PM",
+ "cutoff_et": "2026-12-27T17:00",
+ "elo_home_win_prob": 0.866,
+ "inputs": {
+  "elo_diff": 223.8022,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 19.4,
+  "win_pct_last10_diff": 0.5,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": -3.0,
+  "back_to_back_diff": -1.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "ORL",
+  "elo": 1524.4,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 6.4,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ },
+ "away": {
+  "team": "MIL",
+  "elo": 1300.6,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.0,
+  "point_diff_last10": -13.0,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Kuzma, Kyle",
+    "status": "Out",
+    "avg_minutes": 27.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.8
+   },
+   {
+    "player": "Jaquez Jr., Jaime",
+    "status": "Out",
+    "avg_minutes": 27.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.7
+   },
+   {
+    "player": "Turner, Myles",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
+   },
+   {
+    "player": "Dieng, Ousmane",
+    "status": "Out",
+    "avg_minutes": 17.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.9
+   },
+   {
+    "player": "Ware, Kel'el",
+    "status": "Questionable",
+    "avg_minutes": 23.4,
+    "p_play": 0.427,
+    "exp_missing_minutes": 13.4
+   },
+   {
+    "player": "Jones, Kam",
+    "status": "Out",
+    "avg_minutes": 1.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "LeVert, Caris",
+    "status": "Probable",
+    "avg_minutes": 11.0,
+    "p_play": 0.96,
+    "exp_missing_minutes": 0.4
+   }
+  ]
+ }
+}

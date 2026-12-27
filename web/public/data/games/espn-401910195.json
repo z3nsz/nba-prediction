@@ -1,0 +1,136 @@
+{
+ "id": "espn-401910195",
+ "computed_et": "2026-12-27T04:22",
+ "final": false,
+ "report": "2026-12-26_11_45PM",
+ "cutoff_et": "2026-12-27T14:30",
+ "elo_home_win_prob": 0.738,
+ "inputs": {
+  "elo_diff": 80.2511,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 5.5,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 2.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": 193.4928,
+  "starters_out_diff": 4.0,
+  "exp_missing_value_diff": 15.3287,
+  "exp_stars_missing_diff": 1.0
+ },
+ "home": {
+  "team": "HOU",
+  "elo": 1668.0,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 8.4,
+  "rest_days": 4.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Copeland, Quadir",
+    "status": "Out",
+    "avg_minutes": 5.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.0
+   },
+   {
+    "player": "Thornton, Bruce",
+    "status": "Out",
+    "avg_minutes": 4.1,
+    "p_play": 0.001,
+    "exp_missing_minutes": 4.1
+   },
+   {
+    "player": "Phillips, Julian",
+    "status": "Out",
+    "avg_minutes": 3.0,
+    "p_play": 0.016,
+    "exp_missing_minutes": 3.0
+   },
+   {
+    "player": "Smith Jr., Jabari",
+    "status": "Probable",
+    "avg_minutes": 31.4,
+    "p_play": 0.921,
+    "exp_missing_minutes": 2.5
+   }
+  ]
+ },
+ "away": {
+  "team": "OKC",
+  "elo": 1587.8,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 2.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Gilgeous-Alexander, Shai",
+    "status": "Out",
+    "avg_minutes": 34.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.6
+   },
+   {
+    "player": "Williams, Jalen",
+    "status": "Out",
+    "avg_minutes": 31.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.7
+   },
+   {
+    "player": "Holmgren, Chet",
+    "status": "Out",
+    "avg_minutes": 30.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.0
+   },
+   {
+    "player": "Mitchell, Ajay",
+    "status": "Out",
+    "avg_minutes": 28.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.9
+   },
+   {
+    "player": "Hartenstein, Isaiah",
+    "status": "Out",
+    "avg_minutes": 27.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 27.4
+   },
+   {
+    "player": "Caruso, Alex",
+    "status": "Out",
+    "avg_minutes": 21.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 21.9
+   },
+   {
+    "player": "Williams, Jaylin",
+    "status": "Out",
+    "avg_minutes": 17.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 17.2
+   },
+   {
+    "player": "Wallace, Cason",
+    "status": "Out",
+    "avg_minutes": 16.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.3
+   },
+   {
+    "player": "Sorber, Thomas",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
