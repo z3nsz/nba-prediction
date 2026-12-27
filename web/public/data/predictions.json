@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27T17:01",
+ "updated_et": "2026-12-27T18:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -14,11 +14,11 @@
   ]
  },
  "record": {
-  "games": 461,
+  "games": 462,
   "correct": 296,
-  "accuracy": 0.6421,
-  "log_loss": 0.636,
-  "brier": 0.2233
+  "accuracy": 0.6407,
+  "log_loss": 0.6394,
+  "brier": 0.2245
  },
  "games": [
   {
@@ -11655,8 +11655,8 @@
    "p_home": 0.8887,
    "final": true,
    "report": "2026-12-27_02_30PM",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 102,
+   "away_score": 119,
    "contributions": {
     "elo_diff": 0.3928,
     "home_court": 0.2167,
@@ -11802,9 +11802,9 @@
    "tip_off_et": "2026-12-27T19:00",
    "home": "DET",
    "away": "POR",
-   "p_home": 0.5887,
-   "final": false,
-   "report": "2026-12-27_05_00PM",
+   "p_home": 0.5856,
+   "final": true,
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11815,7 +11815,7 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.1216,
+    "exp_missing_minutes_diff": -0.1344,
     "starters_out_diff": 0.0,
     "exp_missing_value_diff": -0.1766,
     "exp_stars_missing_diff": -0.039
@@ -11827,9 +11827,9 @@
    "tip_off_et": "2026-12-27T19:00",
    "home": "SAS",
    "away": "ATL",
-   "p_home": 0.6717,
-   "final": false,
-   "report": "2026-12-27_05_00PM",
+   "p_home": 0.6901,
+   "final": true,
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11840,9 +11840,9 @@
     "win_pct_last5_diff": -0.0032,
     "rest_days_diff": 0.0362,
     "back_to_back_diff": 0.1956,
-    "exp_missing_minutes_diff": 0.0082,
+    "exp_missing_minutes_diff": 0.0733,
     "starters_out_diff": -0.0303,
-    "exp_missing_value_diff": -0.2213,
+    "exp_missing_value_diff": -0.2021,
     "exp_stars_missing_diff": -0.039
    }
   },
@@ -11854,7 +11854,7 @@
    "away": "IND",
    "p_home": 0.8058,
    "final": false,
-   "report": "2026-12-27_05_00PM",
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11879,7 +11879,7 @@
    "away": "MIN",
    "p_home": 0.6465,
    "final": false,
-   "report": "2026-12-27_05_00PM",
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11904,7 +11904,7 @@
    "away": "PHI",
    "p_home": 0.3347,
    "final": false,
-   "report": "2026-12-27_05_00PM",
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -11929,7 +11929,7 @@
    "away": "MEM",
    "p_home": 0.6349,
    "final": false,
-   "report": "2026-12-27_05_00PM",
+   "report": "2026-12-27_06_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
