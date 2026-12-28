@@ -1,8 +1,8 @@
 {
  "id": "espn-401910205",
- "computed_et": "2026-12-27T19:01",
+ "computed_et": "2026-12-27T19:31",
  "final": false,
- "report": "2026-12-27_07_00PM",
+ "report": "2026-12-27_07_30PM",
  "cutoff_et": "2026-12-27T20:00",
  "elo_home_win_prob": 0.419,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.2,
   "rest_days_diff": -1.0,
   "back_to_back_diff": -1.0,
-  "exp_missing_minutes_diff": -22.7889,
-  "starters_out_diff": 0.0,
-  "exp_missing_value_diff": 6.1974,
+  "exp_missing_minutes_diff": -51.1569,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": 2.3298,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -51,10 +51,10 @@
    },
    {
     "player": "Miller, Baba",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 12.4,
-    "p_play": 0.513,
-    "exp_missing_minutes": 6.0
+    "p_play": 0.001,
+    "exp_missing_minutes": 12.3
    },
    {
     "player": "Beal, Bradley",
@@ -91,10 +91,10 @@
    },
    {
     "player": "Embiid, Joel",
-    "status": "Doubtful",
+    "status": "Questionable",
     "avg_minutes": 31.8,
-    "p_play": 0.157,
-    "exp_missing_minutes": 26.8
+    "p_play": 0.85,
+    "exp_missing_minutes": 4.8
    },
    {
     "player": "Hukporti, Ariel",
