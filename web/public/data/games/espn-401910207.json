@@ -1,0 +1,108 @@
+{
+ "id": "espn-401910207",
+ "computed_et": "2026-12-28T06:12",
+ "final": false,
+ "report": "2026-12-27_11_45PM",
+ "cutoff_et": "2026-12-28T18:30",
+ "elo_home_win_prob": 0.8,
+ "inputs": {
+  "elo_diff": 141.1343,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -1.0,
+  "win_pct_last10_diff": 0.3,
+  "win_pct_last5_diff": 0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -69.5239,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -16.5713,
+  "exp_stars_missing_diff": -0.9999
+ },
+ "home": {
+  "team": "TOR",
+  "elo": 1461.5,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -6.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Barnes, Scottie",
+    "status": "Out",
+    "avg_minutes": 35.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Leonard, Kawhi",
+    "status": "Out",
+    "avg_minutes": 26.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.0
+   },
+   {
+    "player": "Key, Tyreke",
+    "status": "Out",
+    "avg_minutes": 18.0,
+    "p_play": 0.001,
+    "exp_missing_minutes": 18.0
+   },
+   {
+    "player": "Battle, Jamison",
+    "status": "Questionable",
+    "avg_minutes": 20.4,
+    "p_play": 0.427,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Jackson-Davis, Trayce",
+    "status": "Out",
+    "avg_minutes": 8.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 8.7
+   }
+  ]
+ },
+ "away": {
+  "team": "NOP",
+  "elo": 1320.4,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.0,
+  "point_diff_last10": -5.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Out",
+    "avg_minutes": 14.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.1
+   },
+   {
+    "player": "Johnson, AJ",
+    "status": "Out",
+    "avg_minutes": 6.1,
+    "p_play": 0.016,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "espn-401910209",
+ "computed_et": "2026-12-28T06:12",
+ "final": false,
+ "report": "2026-12-27_11_45PM",
+ "cutoff_et": "2026-12-28T20:00",
+ "elo_home_win_prob": 0.678,
+ "inputs": {
+  "elo_diff": 29.1435,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -3.3,
+  "win_pct_last10_diff": 0.0,
+  "win_pct_last5_diff": 0.2,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 1.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "PHX",
+  "elo": 1503.2,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -2.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Brooks, Dillon",
+    "status": "Out",
+    "avg_minutes": 29.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.1
+   },
+   {
+    "player": "Peat, Koa",
+    "status": "Out",
+    "avg_minutes": 4.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.4
+   },
+   {
+    "player": "Williams, Mark",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "GSW",
+  "elo": 1474.0,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 0.5,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ }
+}
