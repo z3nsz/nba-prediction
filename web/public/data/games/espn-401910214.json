@@ -1,0 +1,101 @@
+{
+ "id": "espn-401910214",
+ "computed_et": "2026-12-29T01:56",
+ "final": false,
+ "report": "2026-12-28_11_45PM",
+ "cutoff_et": "2026-12-29T19:00",
+ "elo_home_win_prob": 0.661,
+ "inputs": {
+  "elo_diff": 16.2963,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 8.4,
+  "win_pct_last10_diff": 0.1,
+  "win_pct_last5_diff": 0.4,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -68.2487,
+  "starters_out_diff": -2.0,
+  "exp_missing_value_diff": -0.4947,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "DAL",
+  "elo": 1529.7,
+  "win_pct_last10": 0.7,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 8.2,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Irving, Kyrie",
+    "status": "Out",
+    "avg_minutes": 30.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.7
+   },
+   {
+    "player": "Washington, P.J.",
+    "status": "Out",
+    "avg_minutes": 30.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.6
+   },
+   {
+    "player": "Lawal, Tobi",
+    "status": "Out",
+    "avg_minutes": 4.6,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.6
+   },
+   {
+    "player": "Howard, Jett",
+    "status": "Out",
+    "avg_minutes": 3.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.7
+   },
+   {
+    "player": "Martin, Caleb",
+    "status": "Available",
+    "avg_minutes": 23.9,
+    "p_play": 0.988,
+    "exp_missing_minutes": 0.3
+   },
+   {
+    "player": "Lively II, Dereck",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MIA",
+  "elo": 1513.4,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -0.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Donaldson, Tre",
+    "status": "Out",
+    "avg_minutes": 1.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "Goldin, Vladislav",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

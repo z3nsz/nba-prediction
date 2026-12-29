@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910213",
+ "computed_et": "2026-12-29T01:56",
+ "final": false,
+ "report": "2026-12-28_11_45PM",
+ "cutoff_et": "2026-12-29T18:00",
+ "elo_home_win_prob": 0.793,
+ "inputs": {
+  "elo_diff": 132.8376,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 19.2,
+  "win_pct_last10_diff": 0.5,
+  "win_pct_last5_diff": 0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -46.5562,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -1.003,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "IND",
+  "elo": 1497.2,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 7.3,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Haliburton, Tyrese",
+    "status": "Out",
+    "avg_minutes": 26.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.7
+   },
+   {
+    "player": "Jackson, Quenton",
+    "status": "Out",
+    "avg_minutes": 21.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 21.0
+   },
+   {
+    "player": "Sheppard, Ben",
+    "status": "Out",
+    "avg_minutes": 12.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 12.0
+   },
+   {
+    "player": "Walker, Jarace",
+    "status": "Questionable",
+    "avg_minutes": 15.9,
+    "p_play": 0.365,
+    "exp_missing_minutes": 10.1
+   },
+   {
+    "player": "Siakam, Pascal",
+    "status": "Questionable",
+    "avg_minutes": 31.5,
+    "p_play": 0.785,
+    "exp_missing_minutes": 6.8
+   }
+  ]
+ },
+ "away": {
+  "team": "LAC",
+  "elo": 1364.4,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -11.9,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Garland, Darius",
+    "status": "Questionable",
+    "avg_minutes": 31.1,
+    "p_play": 0.624,
+    "exp_missing_minutes": 11.7
+   },
+   {
+    "player": "Jackson, Isaiah",
+    "status": "Questionable",
+    "avg_minutes": 15.6,
+    "p_play": 0.56,
+    "exp_missing_minutes": 6.9
+   },
+   {
+    "player": "Miller, Baba",
+    "status": "Questionable",
+    "avg_minutes": 12.4,
+    "p_play": 0.513,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Martinelli, Nick",
+    "status": "Out",
+    "avg_minutes": 5.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.5
+   },
+   {
+    "player": "Beal, Bradley",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Miller, Jordan",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}

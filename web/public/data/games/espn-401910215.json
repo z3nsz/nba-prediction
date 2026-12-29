@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910215",
+ "computed_et": "2026-12-29T01:56",
+ "final": false,
+ "report": "2026-12-28_11_45PM",
+ "cutoff_et": "2026-12-29T19:00",
+ "elo_home_win_prob": 0.361,
+ "inputs": {
+  "elo_diff": -199.3256,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -5.5,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -2.0709,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -0.2677,
+  "exp_stars_missing_diff": 0.247
+ },
+ "home": {
+  "team": "MEM",
+  "elo": 1529.6,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": 5.1,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Jerome, Ty",
+    "status": "Out",
+    "avg_minutes": 29.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.0
+   },
+   {
+    "player": "Jackson, GG",
+    "status": "Out",
+    "avg_minutes": 15.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Murray, Kris",
+    "status": "Questionable",
+    "avg_minutes": 20.3,
+    "p_play": 0.445,
+    "exp_missing_minutes": 11.3
+   },
+   {
+    "player": "Post, Quinten",
+    "status": "Out",
+    "avg_minutes": 9.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 9.1
+   },
+   {
+    "player": "Lopez, Karim",
+    "status": "Out",
+    "avg_minutes": 3.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 3.1
+   },
+   {
+    "player": "Saunders, Richie",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "SAS",
+  "elo": 1728.9,
+  "win_pct_last10": 0.9,
+  "win_pct_last5": 1.0,
+  "point_diff_last10": 10.6,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Fox, De'Aaron",
+    "status": "Out",
+    "avg_minutes": 29.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 29.8
+   },
+   {
+    "player": "Johnson, Keldon",
+    "status": "Out",
+    "avg_minutes": 23.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.3
+   },
+   {
+    "player": "Wembanyama, Victor",
+    "status": "Questionable",
+    "avg_minutes": 31.9,
+    "p_play": 0.753,
+    "exp_missing_minutes": 7.9
+   },
+   {
+    "player": "McLaughlin, Jordan",
+    "status": "Questionable",
+    "avg_minutes": 11.0,
+    "p_play": 0.585,
+    "exp_missing_minutes": 4.5
+   },
+   {
+    "player": "Quaintance, Jayden",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
