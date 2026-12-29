@@ -1,8 +1,8 @@
 {
  "id": "espn-401910218",
- "computed_et": "2026-12-29T01:56",
+ "computed_et": "2026-12-29T16:09",
  "final": false,
- "report": "2026-12-28_11_45PM",
+ "report": "2026-12-29_04_00PM",
  "cutoff_et": "2026-12-29T21:00",
  "elo_home_win_prob": 0.298,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -55.1993,
-  "starters_out_diff": -1.0,
-  "exp_missing_value_diff": 8.5349,
+  "exp_missing_minutes_diff": -22.9627,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 11.7551,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -75,6 +75,13 @@
   "back_to_back": false,
   "report_known": true,
   "injuries": [
+   {
+    "player": "Brown, Jaylen",
+    "status": "Out",
+    "avg_minutes": 32.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 32.2
+   },
    {
     "player": "Embiid, Joel",
     "status": "Questionable",

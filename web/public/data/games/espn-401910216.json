@@ -1,8 +1,8 @@
 {
  "id": "espn-401910216",
- "computed_et": "2026-12-29T01:56",
+ "computed_et": "2026-12-29T16:09",
  "final": false,
- "report": "2026-12-28_11_45PM",
+ "report": "2026-12-29_04_00PM",
  "cutoff_et": "2026-12-29T19:00",
  "elo_home_win_prob": 0.916,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.8,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -41.5349,
+  "exp_missing_minutes_diff": -15.3105,
   "starters_out_diff": -3.0,
-  "exp_missing_value_diff": -6.6895,
+  "exp_missing_value_diff": -7.0365,
   "exp_stars_missing_diff": 0.0
  },
  "home": {
@@ -95,6 +95,13 @@
     "avg_minutes": 27.7,
     "p_play": 0.0,
     "exp_missing_minutes": 27.7
+   },
+   {
+    "player": "Rollins, Ryan",
+    "status": "Out",
+    "avg_minutes": 26.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 26.2
    },
    {
     "player": "Turner, Myles",
