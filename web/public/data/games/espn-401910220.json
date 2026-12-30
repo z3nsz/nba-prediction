@@ -1,8 +1,8 @@
 {
  "id": "espn-401910220",
- "computed_et": "2026-12-30T04:49",
+ "computed_et": "2026-12-30T15:40",
  "final": false,
- "report": "2026-12-29_11_45PM",
+ "report": "2026-12-30_03_30PM",
  "cutoff_et": "2026-12-30T18:00",
  "elo_home_win_prob": 0.908,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.6,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -41.2655,
-  "starters_out_diff": -1.0,
-  "exp_missing_value_diff": -10.0487,
+  "exp_missing_minutes_diff": -10.4847,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": -8.732,
   "exp_stars_missing_diff": -1.0
  },
  "home": {
@@ -83,18 +83,25 @@
   "report_known": true,
   "injuries": [
    {
+    "player": "Bey, Saddiq",
+    "status": "Out",
+    "avg_minutes": 28.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.4
+   },
+   {
+    "player": "Porter Jr., Michael",
+    "status": "Questionable",
+    "avg_minutes": 32.9,
+    "p_play": 0.502,
+    "exp_missing_minutes": 16.4
+   },
+   {
     "player": "Pierre Jr., Jaron",
     "status": "Out",
     "avg_minutes": 14.1,
     "p_play": 0.0,
     "exp_missing_minutes": 14.1
-   },
-   {
-    "player": "Bey, Saddiq",
-    "status": "Questionable",
-    "avg_minutes": 28.4,
-    "p_play": 0.507,
-    "exp_missing_minutes": 14.0
    },
    {
     "player": "Johnson, AJ",

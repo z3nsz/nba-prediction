@@ -1,8 +1,8 @@
 {
  "id": "espn-401910225",
- "computed_et": "2026-12-30T04:49",
+ "computed_et": "2026-12-30T15:40",
  "final": false,
- "report": "2026-12-29_11_45PM",
+ "report": "2026-12-30_03_30PM",
  "cutoff_et": "2026-12-30T21:00",
  "elo_home_win_prob": 0.415,
  "inputs": {
@@ -50,18 +50,18 @@
     "exp_missing_minutes": 23.4
    },
    {
+    "player": "Payton II, Gary",
+    "status": "Questionable",
+    "avg_minutes": 14.9,
+    "p_play": 0.571,
+    "exp_missing_minutes": 6.4
+   },
+   {
     "player": "Richard, Will",
     "status": "Questionable",
     "avg_minutes": 18.2,
     "p_play": 0.652,
     "exp_missing_minutes": 6.4
-   },
-   {
-    "player": "Porzingis, Kristaps",
-    "status": "Out",
-    "avg_minutes": 0.0,
-    "p_play": 0.0,
-    "exp_missing_minutes": 0.0
    },
    {
     "player": "Butler III, Jimmy",
@@ -72,6 +72,13 @@
    },
    {
     "player": "Moody, Moses",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Porzingis, Kristaps",
     "status": "Out",
     "avg_minutes": 0.0,
     "p_play": 0.0,
