@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29T18:01",
+ "updated_et": "2026-12-29T19:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -12128,8 +12128,8 @@
    "home": "DAL",
    "away": "MIA",
    "p_home": 0.4989,
-   "final": false,
-   "report": "2026-12-29_06_00PM",
+   "final": true,
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12152,9 +12152,9 @@
    "tip_off_et": "2026-12-29T20:00",
    "home": "MEM",
    "away": "SAS",
-   "p_home": 0.3366,
-   "final": false,
-   "report": "2026-12-29_06_00PM",
+   "p_home": 0.334,
+   "final": true,
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12165,9 +12165,9 @@
     "win_pct_last5_diff": 0.0064,
     "rest_days_diff": 0.0,
     "back_to_back_diff": 0.0,
-    "exp_missing_minutes_diff": -0.0099,
+    "exp_missing_minutes_diff": -0.069,
     "starters_out_diff": 0.0,
-    "exp_missing_value_diff": -0.0051,
+    "exp_missing_value_diff": 0.0423,
     "exp_stars_missing_diff": 0.0096
    }
   },
@@ -12178,8 +12178,8 @@
    "home": "OKC",
    "away": "MIL",
    "p_home": 0.8006,
-   "final": false,
-   "report": "2026-12-29_06_00PM",
+   "final": true,
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12204,7 +12204,7 @@
    "away": "BKN",
    "p_home": 0.6929,
    "final": false,
-   "report": "2026-12-29_06_00PM",
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12229,7 +12229,7 @@
    "away": "PHI",
    "p_home": 0.308,
    "final": false,
-   "report": "2026-12-29_06_00PM",
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12254,7 +12254,7 @@
    "away": "HOU",
    "p_home": 0.4656,
    "final": false,
-   "report": "2026-12-29_06_00PM",
+   "report": "2026-12-29_07_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {

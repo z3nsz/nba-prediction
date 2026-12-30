@@ -1,8 +1,8 @@
 {
  "id": "espn-401910215",
- "computed_et": "2026-12-29T18:01",
- "final": false,
- "report": "2026-12-29_06_00PM",
+ "computed_et": "2026-12-29T19:01",
+ "final": true,
+ "report": "2026-12-29_07_00PM",
  "cutoff_et": "2026-12-29T19:00",
  "elo_home_win_prob": 0.361,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.4,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -2.0709,
+  "exp_missing_minutes_diff": -14.501,
   "starters_out_diff": 0.0,
-  "exp_missing_value_diff": -0.2677,
+  "exp_missing_value_diff": 2.2346,
   "exp_stars_missing_diff": 0.247
  },
  "home": {
@@ -41,6 +41,13 @@
     "avg_minutes": 15.0,
     "p_play": 0.0,
     "exp_missing_minutes": 15.0
+   },
+   {
+    "player": "Mashack, Jahmai",
+    "status": "Out",
+    "avg_minutes": 11.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.8
    },
    {
     "player": "Murray, Kris",
@@ -105,10 +112,10 @@
    },
    {
     "player": "McLaughlin, Jordan",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 11.0,
-    "p_play": 0.585,
-    "exp_missing_minutes": 4.5
+    "p_play": 0.639,
+    "exp_missing_minutes": 4.0
    },
    {
     "player": "Quaintance, Jayden",
