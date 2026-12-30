@@ -1,0 +1,122 @@
+{
+ "id": "espn-401910220",
+ "computed_et": "2026-12-30T04:49",
+ "final": false,
+ "report": "2026-12-29_11_45PM",
+ "cutoff_et": "2026-12-30T18:00",
+ "elo_home_win_prob": 0.908,
+ "inputs": {
+  "elo_diff": 298.0726,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 5.8,
+  "win_pct_last10_diff": 0.4,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -41.2655,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -10.0487,
+  "exp_stars_missing_diff": -1.0
+ },
+ "home": {
+  "team": "DET",
+  "elo": 1614.3,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -0.6,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Cunningham, Cade",
+    "status": "Out",
+    "avg_minutes": 34.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 34.9
+   },
+   {
+    "player": "Collins, John",
+    "status": "Out",
+    "avg_minutes": 25.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.3
+   },
+   {
+    "player": "Duren, Jalen",
+    "status": "Questionable",
+    "avg_minutes": 18.3,
+    "p_play": 0.451,
+    "exp_missing_minutes": 10.1
+   },
+   {
+    "player": "Smith, Tolu",
+    "status": "Questionable",
+    "avg_minutes": 10.5,
+    "p_play": 0.256,
+    "exp_missing_minutes": 7.8
+   },
+   {
+    "player": "Prince, Taurean",
+    "status": "Out",
+    "avg_minutes": 7.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.0
+   },
+   {
+    "player": "Onyenso, Ugonna",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "NOP",
+  "elo": 1316.3,
+  "win_pct_last10": 0.1,
+  "win_pct_last5": 0.0,
+  "point_diff_last10": -6.4,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Pierre Jr., Jaron",
+    "status": "Out",
+    "avg_minutes": 14.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.1
+   },
+   {
+    "player": "Bey, Saddiq",
+    "status": "Questionable",
+    "avg_minutes": 28.4,
+    "p_play": 0.507,
+    "exp_missing_minutes": 14.0
+   },
+   {
+    "player": "Johnson, AJ",
+    "status": "Out",
+    "avg_minutes": 6.1,
+    "p_play": 0.016,
+    "exp_missing_minutes": 6.0
+   },
+   {
+    "player": "Reese, Julian",
+    "status": "Out",
+    "avg_minutes": 5.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 5.2
+   },
+   {
+    "player": "Dia, Malik",
+    "status": "Out",
+    "avg_minutes": 4.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 4.5
+   }
+  ]
+ }
+}
