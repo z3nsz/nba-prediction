@@ -1,8 +1,8 @@
 {
  "id": "espn-401910225",
- "computed_et": "2026-12-30T20:01",
- "final": false,
- "report": "2026-12-30_08_00PM",
+ "computed_et": "2026-12-30T21:01",
+ "final": true,
+ "report": "2026-12-30_09_00PM",
  "cutoff_et": "2026-12-30T21:00",
  "elo_home_win_prob": 0.415,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": -8.8875,
+  "exp_missing_minutes_diff": 7.2254,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 0.2033,
+  "exp_missing_value_diff": -0.3667,
   "exp_stars_missing_diff": -0.6459
  },
  "home": {
@@ -58,10 +58,10 @@
    },
    {
     "player": "Richard, Will",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 18.2,
-    "p_play": 0.652,
-    "exp_missing_minutes": 6.4
+    "p_play": 0.893,
+    "exp_missing_minutes": 2.0
    },
    {
     "player": "Butler III, Jimmy",
@@ -112,10 +112,10 @@
    },
    {
     "player": "Eason, Tari",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 24.3,
-    "p_play": 0.483,
-    "exp_missing_minutes": 12.5
+    "p_play": 0.0,
+    "exp_missing_minutes": 24.3
    },
    {
     "player": "Sengun, Alperen",

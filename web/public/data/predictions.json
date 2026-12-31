@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30T20:01",
+ "updated_et": "2026-12-30T21:01",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -12402,9 +12402,9 @@
    "tip_off_et": "2026-12-30T22:00",
    "home": "GSW",
    "away": "HOU",
-   "p_home": 0.4093,
-   "final": false,
-   "report": "2026-12-30_08_00PM",
+   "p_home": 0.4254,
+   "final": true,
+   "report": "2026-12-30_09_00PM",
    "home_score": null,
    "away_score": null,
    "contributions": {
@@ -12415,9 +12415,9 @@
     "win_pct_last5_diff": -0.0,
     "rest_days_diff": 0.0362,
     "back_to_back_diff": 0.1956,
-    "exp_missing_minutes_diff": -0.0423,
+    "exp_missing_minutes_diff": 0.0344,
     "starters_out_diff": 0.0303,
-    "exp_missing_value_diff": 0.0038,
+    "exp_missing_value_diff": -0.0069,
     "exp_stars_missing_diff": -0.0252
    }
   }
