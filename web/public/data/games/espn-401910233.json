@@ -1,0 +1,94 @@
+{
+ "id": "espn-401910233",
+ "computed_et": "2026-12-31T04:16",
+ "final": false,
+ "report": "2026-12-30_11_45PM",
+ "cutoff_et": "2026-12-31T19:00",
+ "elo_home_win_prob": 0.77,
+ "inputs": {
+  "elo_diff": 109.8604,
+  "home_court": 1.0,
+  "point_diff_last10_diff": 13.8,
+  "win_pct_last10_diff": 0.3,
+  "win_pct_last5_diff": 0.6,
+  "rest_days_diff": 0.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -105.166,
+  "starters_out_diff": -3.0,
+  "exp_missing_value_diff": -6.568,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "OKC",
+  "elo": 1614.5,
+  "win_pct_last10": 0.8,
+  "win_pct_last5": 0.8,
+  "point_diff_last10": 7.0,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Williams, Jalen",
+    "status": "Out",
+    "avg_minutes": 31.7,
+    "p_play": 0.0,
+    "exp_missing_minutes": 31.7
+   },
+   {
+    "player": "Holmgren, Chet",
+    "status": "Out",
+    "avg_minutes": 30.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 30.0
+   },
+   {
+    "player": "Mitchell, Ajay",
+    "status": "Out",
+    "avg_minutes": 28.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 28.9
+   },
+   {
+    "player": "Wallace, Cason",
+    "status": "Out",
+    "avg_minutes": 16.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 16.3
+   },
+   {
+    "player": "Sorber, Thomas",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "MIA",
+  "elo": 1504.6,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.2,
+  "point_diff_last10": -6.8,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Donaldson, Tre",
+    "status": "Out",
+    "avg_minutes": 1.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 1.7
+   },
+   {
+    "player": "Goldin, Vladislav",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ }
+}
