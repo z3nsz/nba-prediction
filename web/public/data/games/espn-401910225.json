@@ -1,8 +1,8 @@
 {
  "id": "espn-401910225",
- "computed_et": "2026-12-30T18:31",
+ "computed_et": "2026-12-30T19:01",
  "final": false,
- "report": "2026-12-30_06_30PM",
+ "report": "2026-12-30_07_00PM",
  "cutoff_et": "2026-12-30T21:00",
  "elo_home_win_prob": 0.415,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 1.0,
   "back_to_back_diff": 1.0,
-  "exp_missing_minutes_diff": -0.3646,
+  "exp_missing_minutes_diff": -8.8875,
   "starters_out_diff": 1.0,
-  "exp_missing_value_diff": 0.0364,
+  "exp_missing_value_diff": 0.2033,
   "exp_stars_missing_diff": -0.6459
  },
  "home": {
@@ -51,10 +51,10 @@
    },
    {
     "player": "Payton II, Gary",
-    "status": "Questionable",
+    "status": "Out",
     "avg_minutes": 14.9,
-    "p_play": 0.571,
-    "exp_missing_minutes": 6.4
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.9
    },
    {
     "player": "Richard, Will",
