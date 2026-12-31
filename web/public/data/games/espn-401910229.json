@@ -1,8 +1,8 @@
 {
  "id": "espn-401910229",
- "computed_et": "2026-12-31T04:16",
- "final": false,
- "report": "2026-12-30_11_45PM",
+ "computed_et": "2026-12-31T15:52",
+ "final": true,
+ "report": "2026-12-31_02_00PM",
  "cutoff_et": "2026-12-31T14:00",
  "elo_home_win_prob": 0.618,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": 0.0,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": 22.4416,
+  "exp_missing_minutes_diff": 26.7396,
   "starters_out_diff": 2.0,
-  "exp_missing_value_diff": 7.5176,
+  "exp_missing_value_diff": 8.0853,
   "exp_stars_missing_diff": 0.9999
  },
  "home": {
@@ -51,10 +51,10 @@
    },
    {
     "player": "McConnell, T.J.",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 15.1,
-    "p_play": 0.617,
-    "exp_missing_minutes": 5.8
+    "p_play": 0.901,
+    "exp_missing_minutes": 1.5
    }
   ]
  },
