@@ -1,8 +1,8 @@
 {
  "id": "espn-401910240",
- "computed_et": "2027-01-01T16:16",
+ "computed_et": "2027-01-01T18:31",
  "final": false,
- "report": "2027-01-01_04_15PM",
+ "report": "2027-01-01_06_30PM",
  "cutoff_et": "2027-01-01T20:30",
  "elo_home_win_prob": 0.183,
  "inputs": {
@@ -13,9 +13,9 @@
   "win_pct_last5_diff": -0.6,
   "rest_days_diff": 0.0,
   "back_to_back_diff": 0.0,
-  "exp_missing_minutes_diff": -65.9406,
+  "exp_missing_minutes_diff": -65.7937,
   "starters_out_diff": -1.0,
-  "exp_missing_value_diff": 9.3037,
+  "exp_missing_value_diff": 9.3031,
   "exp_stars_missing_diff": 1.0
  },
  "home": {
@@ -65,10 +65,10 @@
    },
    {
     "player": "Ingram, Harrison",
-    "status": "Questionable",
+    "status": "Available",
     "avg_minutes": 1.0,
-    "p_play": 0.356,
-    "exp_missing_minutes": 0.6
+    "p_play": 0.503,
+    "exp_missing_minutes": 0.5
    },
    {
     "player": "Aidoo, Jonas",
