@@ -1,0 +1,108 @@
+{
+ "id": "espn-401910248",
+ "computed_et": "2027-01-02T04:32",
+ "final": false,
+ "report": "2027-01-01_11_45PM",
+ "cutoff_et": "2027-01-02T19:30",
+ "elo_home_win_prob": 0.731,
+ "inputs": {
+  "elo_diff": 73.4927,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -3.5,
+  "win_pct_last10_diff": -0.1,
+  "win_pct_last5_diff": 0.0,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 0.0,
+  "exp_missing_minutes_diff": -23.6588,
+  "starters_out_diff": -1.0,
+  "exp_missing_value_diff": -5.1827,
+  "exp_stars_missing_diff": -0.0367
+ },
+ "home": {
+  "team": "GSW",
+  "elo": 1475.7,
+  "win_pct_last10": 0.4,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": -2.3,
+  "rest_days": 3.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Podziemski, Brandin",
+    "status": "Out",
+    "avg_minutes": 33.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.3
+   },
+   {
+    "player": "Melton, De'Anthony",
+    "status": "Out",
+    "avg_minutes": 23.4,
+    "p_play": 0.0,
+    "exp_missing_minutes": 23.4
+   },
+   {
+    "player": "Payton II, Gary",
+    "status": "Out",
+    "avg_minutes": 14.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 14.9
+   },
+   {
+    "player": "Curry, Stephen",
+    "status": "Probable",
+    "avg_minutes": 28.5,
+    "p_play": 0.963,
+    "exp_missing_minutes": 1.0
+   },
+   {
+    "player": "Butler III, Jimmy",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "BKN",
+  "elo": 1402.2,
+  "win_pct_last10": 0.5,
+  "win_pct_last5": 0.4,
+  "point_diff_last10": 1.2,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Traore, Nolan",
+    "status": "Out",
+    "avg_minutes": 22.3,
+    "p_play": 0.0,
+    "exp_missing_minutes": 22.3
+   },
+   {
+    "player": "Johnson, Chaney",
+    "status": "Out",
+    "avg_minutes": 13.1,
+    "p_play": 0.0,
+    "exp_missing_minutes": 13.1
+   },
+   {
+    "player": "Powell, Drake",
+    "status": "Out",
+    "avg_minutes": 7.2,
+    "p_play": 0.0,
+    "exp_missing_minutes": 7.2
+   },
+   {
+    "player": "Saraf, Ben",
+    "status": "Out",
+    "avg_minutes": 6.5,
+    "p_play": 0.0,
+    "exp_missing_minutes": 6.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "espn-401910245",
+ "computed_et": "2027-01-02T04:32",
+ "final": false,
+ "report": "2027-01-01_11_45PM",
+ "cutoff_et": "2027-01-02T18:30",
+ "elo_home_win_prob": 0.671,
+ "inputs": {
+  "elo_diff": 24.1203,
+  "home_court": 1.0,
+  "point_diff_last10_diff": -12.4,
+  "win_pct_last10_diff": -0.3,
+  "win_pct_last5_diff": -0.4,
+  "rest_days_diff": 1.0,
+  "back_to_back_diff": 1.0,
+  "exp_missing_minutes_diff": 0.0,
+  "starters_out_diff": 0.0,
+  "exp_missing_value_diff": 0.0,
+  "exp_stars_missing_diff": 0.0
+ },
+ "home": {
+  "team": "ATL",
+  "elo": 1580.7,
+  "win_pct_last10": 0.6,
+  "win_pct_last5": 0.6,
+  "point_diff_last10": -0.1,
+  "rest_days": 2.0,
+  "back_to_back": false,
+  "report_known": true,
+  "injuries": [
+   {
+    "player": "Johnson, Jalen",
+    "status": "Out",
+    "avg_minutes": 33.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 33.0
+   },
+   {
+    "player": "Wiggins, Aaron",
+    "status": "Out",
+    "avg_minutes": 25.8,
+    "p_play": 0.0,
+    "exp_missing_minutes": 25.8
+   },
+   {
+    "player": "Landale, Jock",
+    "status": "Out",
+    "avg_minutes": 15.9,
+    "p_play": 0.0,
+    "exp_missing_minutes": 15.9
+   },
+   {
+    "player": "Newell, Asa",
+    "status": "Out",
+    "avg_minutes": 11.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 11.0
+   },
+   {
+    "player": "Dennis, RayJ",
+    "status": "Questionable",
+    "avg_minutes": 11.5,
+    "p_play": 0.361,
+    "exp_missing_minutes": 7.4
+   },
+   {
+    "player": "Wilson, Jalen",
+    "status": "Questionable",
+    "avg_minutes": 10.8,
+    "p_play": 0.366,
+    "exp_missing_minutes": 6.8
+   },
+   {
+    "player": "Castro, Rafael",
+    "status": "Questionable",
+    "avg_minutes": 4.0,
+    "p_play": 0.427,
+    "exp_missing_minutes": 2.3
+   },
+   {
+    "player": "Gueye, Mouhamed",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   },
+   {
+    "player": "Veesaar, Henri",
+    "status": "Out",
+    "avg_minutes": 0.0,
+    "p_play": 0.0,
+    "exp_missing_minutes": 0.0
+   }
+  ]
+ },
+ "away": {
+  "team": "DAL",
+  "elo": 1556.6,
+  "win_pct_last10": 0.9,
+  "win_pct_last5": 1.0,
+  "point_diff_last10": 12.3,
+  "rest_days": 1.0,
+  "back_to_back": true,
+  "report_known": false,
+  "injuries": []
+ }
+}
