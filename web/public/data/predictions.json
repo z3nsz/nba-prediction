@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01T19:31",
+ "updated_et": "2027-01-01T20:31",
  "season": "2026-27",
  "model": {
   "description": "Final NBA model (logistic regression, no intercept), retrained on all six seasons",
@@ -12778,8 +12778,8 @@
    "home": "UTA",
    "away": "BOS",
    "p_home": 0.1678,
-   "final": false,
-   "report": "2027-01-01_07_30PM",
+   "final": true,
+   "report": "2027-01-01_08_30PM",
    "home_score": null,
    "away_score": null,
    "contributions": {

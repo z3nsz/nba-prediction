@@ -1,8 +1,8 @@
 {
  "id": "espn-401910240",
- "computed_et": "2027-01-01T19:31",
- "final": false,
- "report": "2027-01-01_07_30PM",
+ "computed_et": "2027-01-01T20:31",
+ "final": true,
+ "report": "2027-01-01_08_30PM",
  "cutoff_et": "2027-01-01T20:30",
  "elo_home_win_prob": 0.183,
  "inputs": {
